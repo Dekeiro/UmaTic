@@ -1,0 +1,19 @@
+id: alan-wake
+titulo: "Alan Wake"
+nomes_alternativos:
+  - "Alan Wake (2012)"
+
+traducoes:
+  - tipo: fa
+    componentes: [texto, legendas]
+    plataformas: [pc]
+    estagio: completa
+    status: lancada
+    equipe: Tribo Gamer (revisão de DIRECREEP)
+    versao: "1.0"
+    versao_jogo: todas as versões de PC
+    lancamento: 2024-07-23
+    link: https://www.nexusmods.com/alanwake/mods/3
+    fonte: nexusmods.com
+    verificado_em: 2026-12-02
+    observacoes: "Revisão da tradução da Tribo Gamer. Não vale para o Alan Wake Remastered."

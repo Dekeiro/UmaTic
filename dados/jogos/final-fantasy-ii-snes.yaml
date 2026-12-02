@@ -1,0 +1,19 @@
+id: final-fantasy-ii-snes
+titulo: "Final Fantasy II (SNES)"
+nomes_alternativos:
+  - "Final Fantasy IV"
+  - "Final Fantasy II"
+
+traducoes:
+  - tipo: fa
+    componentes: [texto]
+    plataformas: [snes]
+    estagio: completa
+    status: lancada
+    equipe: Hexagon
+    versao: "1.0"
+    lancamento: 2002-02-13
+    link: https://romhackers.org/traducoes/console/super-nes/final-fantasy-ii-hexagon/
+    fonte: romhackers.org
+    verificado_em: 2026-12-02
+    observacoes: "Versão americana do Final Fantasy IV japonês. O grupo Hexagon já foi encerrado."

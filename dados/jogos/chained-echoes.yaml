@@ -1,0 +1,14 @@
+id: chained-echoes
+titulo: "Chained Echoes"
+
+traducoes:
+  - tipo: fa
+    componentes: [texto]
+    plataformas: [pc, switch]
+    estagio: completa
+    status: lancada
+    equipe: PKG e Amianto Traduções
+    link: https://www.nexusmods.com/chainedechoes/mods/1
+    fonte: nexusmods.com
+    verificado_em: 2026-12-02
+    observacoes: "Versão refeita do zero pela PKG, com ajuda da Amianto Traduções. Funciona também na versão do Game Pass para PC."
