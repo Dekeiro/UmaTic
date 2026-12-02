@@ -2,6 +2,8 @@
 
 API aberta de catálogo de traduções PT-BR de jogos, oficiais e de fãs.
 
+> **Aviso:** este projeto é uma prova de conceito. Não sou desenvolvedor; o UmaTic nasceu como uma ideia para reunir as traduções brasileiras de jogos em um só lugar. Os dados ainda são poucos, o formato pode mudar e nada aqui deve ser tratado como versão final.
+
 ## O que é o UmaTic?
 
 É uma lista organizada das traduções em português do Brasil de jogos, tanto as oficiais quanto as feitas por fãs. Apps e sites podem consultar essa lista automaticamente para mostrar, por exemplo, se um jogo tem dublagem em PT-BR e onde encontrar a tradução de fã.
