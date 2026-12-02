@@ -1,0 +1,17 @@
+id: prisoner-of-ice
+titulo: Prisoner of Ice
+nomes_alternativos:
+- 'Call of Cthulhu: Prisoner of Ice'
+- Prisioneiro do Gelo
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

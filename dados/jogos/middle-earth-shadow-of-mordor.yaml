@@ -1,0 +1,28 @@
+id: middle-earth-shadow-of-mordor
+titulo: 'Middle-earth: Shadow of Mordor'
+nomes_alternativos:
+- 'Terra-média: Sombras de Mordor'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - ps3
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0
+  observacoes: Somente na versão brasileira.
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

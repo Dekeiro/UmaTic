@@ -1,0 +1,16 @@
+id: saint-seiya-sanctuary-battle
+titulo: 'Saint Seiya: Sanctuary Battle'
+nomes_alternativos:
+- Saint Seiya Senki
+- 'Cavaleiros do Zodíaco: Batalha pelo Santuário'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps3
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

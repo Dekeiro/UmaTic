@@ -1,0 +1,16 @@
+id: dark-souls-ii
+titulo: Dark Souls II
+nomes_alternativos:
+- Dark Souls 2
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps3
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0
+  observacoes: Precisa atualizar o jogo.

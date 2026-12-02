@@ -1,0 +1,14 @@
+id: dracula-1-a-ressurreicao
+titulo: 'Drácula 1: A Ressurreição'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

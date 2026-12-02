@@ -1,0 +1,12 @@
+id: international-superstar-soccer-deluxe
+titulo: International Superstar Soccer Deluxe
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - megadrive
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

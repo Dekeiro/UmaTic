@@ -1,0 +1,17 @@
+id: riven
+titulo: Riven
+nomes_alternativos:
+- 'Myst II: Riven'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - pc
+  - saturn
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

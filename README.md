@@ -78,9 +78,14 @@ O UmaTic não depende de nenhuma loja: jogos de qualquer plataforma entram no ca
 | `lancamento` / `descontinuada_em` | Datas no formato `AAAA`, `AAAA-MM` ou `AAAA-MM-DD` |
 | `link` | Página da tradução. Fica `null` quando a equipe pediu para não ter link |
 | `fonte` / `verificado_em` | De onde veio a informação (nome ou link da fonte) e quando foi conferida |
+| `verificado` | `true` quando alguém conferiu a informação na fonte; `false` quando ela veio de uma lista da comunidade e ainda não foi conferida |
 | `observacoes` | Notas livres |
 
 Campos sem informação vêm como `null`.
+
+## Informações não verificadas
+
+Parte do catálogo foi importada de uma lista de jogos lançados oficialmente em português mantida pela comunidade do [Fórum Unificado de Romhacking e Tradução](https://www.romhacking.net.br/index.php?topic=330.0). Essa lista foi atualizada pela última vez entre 2014 e 2018 e pode ter erros. Essas traduções aparecem com `verificado: false` até alguém conferir e preencher `verificado_em`.
 
 ## Registro histórico
 

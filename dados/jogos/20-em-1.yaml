@@ -1,0 +1,12 @@
+id: 20-em-1
+titulo: 20 em 1
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - mastersystem
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

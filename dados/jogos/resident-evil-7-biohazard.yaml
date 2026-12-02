@@ -1,0 +1,15 @@
+id: resident-evil-7-biohazard
+titulo: 'Resident Evil 7: Biohazard'
+nomes_alternativos:
+- Resident Evil 7
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

@@ -1,0 +1,13 @@
+id: the-walking-dead-michonne
+titulo: 'The Walking Dead: Michonne'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

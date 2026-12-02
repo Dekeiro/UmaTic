@@ -1,0 +1,12 @@
+id: monica-no-castelo-do-dragao
+titulo: Mônica no Castelo do Dragão
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - mastersystem
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

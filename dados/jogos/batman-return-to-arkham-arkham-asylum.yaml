@@ -1,0 +1,13 @@
+id: batman-return-to-arkham-arkham-asylum
+titulo: 'Batman: Return to Arkham - Arkham Asylum'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

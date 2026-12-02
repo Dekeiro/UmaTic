@@ -1,0 +1,13 @@
+id: dark-souls-ii-scholar-of-the-first-sin
+titulo: 'Dark Souls II: Scholar of the First Sin'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

@@ -1,0 +1,23 @@
+id: game-of-thrones-a-telltale-games-series
+titulo: 'Game of Thrones: A Telltale Games Series'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps3
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0
+  observacoes: Precisa atualizar o jogo.

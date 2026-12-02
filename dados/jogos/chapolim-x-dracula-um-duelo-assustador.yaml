@@ -1,0 +1,12 @@
+id: chapolim-x-dracula-um-duelo-assustador
+titulo: 'Chapolim X Drácula: Um Duelo Assustador'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - mastersystem
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

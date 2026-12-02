@@ -1,0 +1,16 @@
+id: mortal-kombat-2011
+titulo: Mortal Kombat (2011)
+nomes_alternativos:
+- Mortal Kombat 9
+- MK9
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps3
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

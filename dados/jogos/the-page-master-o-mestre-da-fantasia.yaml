@@ -1,0 +1,14 @@
+id: the-page-master-o-mestre-da-fantasia
+titulo: 'The Page Master: o Mestre da Fantasia'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

@@ -1,0 +1,15 @@
+id: terminator-3-war-of-the-machines
+titulo: 'Terminator 3: War of the Machines'
+nomes_alternativos:
+- 'O Exterminador do Futuro 3: A Guerra das Máquinas'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

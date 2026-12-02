@@ -1,0 +1,14 @@
+id: call-of-duty-infinite-warfare
+titulo: 'Call of Duty: Infinite Warfare'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

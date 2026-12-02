@@ -1,0 +1,12 @@
+id: fifa-international-soccer
+titulo: FIFA International Soccer
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - mastersystem
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

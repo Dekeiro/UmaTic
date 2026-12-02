@@ -1,0 +1,17 @@
+id: pro-evolution-soccer-2013
+titulo: Pro Evolution Soccer 2013
+nomes_alternativos:
+- PES 2013
+- PES 13
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - ps3
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

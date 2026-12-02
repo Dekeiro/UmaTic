@@ -1,0 +1,13 @@
+id: switch-galaxy-ultra
+titulo: Switch Galaxy Ultra
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

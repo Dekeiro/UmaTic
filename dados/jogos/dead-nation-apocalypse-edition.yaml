@@ -1,0 +1,13 @@
+id: dead-nation-apocalypse-edition
+titulo: 'Dead Nation: Apocalypse Edition'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

@@ -1,0 +1,15 @@
+id: lego-the-lord-of-the-rings
+titulo: LEGO The Lord of the Rings
+nomes_alternativos:
+- LEGO O Senhor dos Anéis
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps3
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

@@ -1,0 +1,13 @@
+id: half-life-2-lost-coast
+titulo: 'Half-Life 2: Lost Coast'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

@@ -1,0 +1,15 @@
+id: counter-strike-global-offensive
+titulo: 'Counter-Strike: Global Offensive'
+nomes_alternativos:
+- CS:GO
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps3
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

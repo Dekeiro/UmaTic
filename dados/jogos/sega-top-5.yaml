@@ -1,0 +1,12 @@
+id: sega-top-5
+titulo: Sega Top 5
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - megadrive
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

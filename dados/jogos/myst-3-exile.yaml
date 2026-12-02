@@ -1,0 +1,13 @@
+id: myst-3-exile
+titulo: 'Myst 3: Exile'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

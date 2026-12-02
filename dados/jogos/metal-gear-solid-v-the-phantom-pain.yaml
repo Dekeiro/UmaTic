@@ -1,0 +1,16 @@
+id: metal-gear-solid-v-the-phantom-pain
+titulo: 'Metal Gear Solid V: The Phantom Pain'
+nomes_alternativos:
+- MGSV
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps3
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

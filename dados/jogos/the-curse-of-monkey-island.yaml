@@ -1,0 +1,16 @@
+id: the-curse-of-monkey-island
+titulo: The Curse of Monkey Island
+nomes_alternativos:
+- A Maldição da Ilha dos Macacos
+- Monkey Island 3
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

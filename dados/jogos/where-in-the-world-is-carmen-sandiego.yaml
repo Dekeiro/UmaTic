@@ -1,0 +1,13 @@
+id: where-in-the-world-is-carmen-sandiego
+titulo: Where in the World is Carmen Sandiego?
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - mastersystem
+  - megadrive
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

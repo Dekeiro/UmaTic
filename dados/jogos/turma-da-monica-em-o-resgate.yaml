@@ -1,0 +1,12 @@
+id: turma-da-monica-em-o-resgate
+titulo: 'Turma da Mônica em: O Resgate'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - mastersystem
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

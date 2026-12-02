@@ -1,0 +1,13 @@
+id: ferias-frustradas-do-pica-pau
+titulo: Férias Frustradas do Pica Pau
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - mastersystem
+  - megadrive
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

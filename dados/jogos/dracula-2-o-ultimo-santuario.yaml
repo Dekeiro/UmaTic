@@ -1,0 +1,14 @@
+id: dracula-2-o-ultimo-santuario
+titulo: 'Drácula 2: O Último Santuário'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

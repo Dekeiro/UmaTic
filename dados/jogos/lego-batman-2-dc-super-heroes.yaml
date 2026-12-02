@@ -1,0 +1,13 @@
+id: lego-batman-2-dc-super-heroes
+titulo: 'LEGO Batman 2: DC Super Heroes'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps3
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

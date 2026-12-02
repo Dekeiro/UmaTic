@@ -1,0 +1,12 @@
+id: sitio-do-pica-pau-amarelo
+titulo: Sítio do Pica-Pau Amarelo
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - mastersystem
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

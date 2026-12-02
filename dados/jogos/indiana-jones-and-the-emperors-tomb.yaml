@@ -1,0 +1,13 @@
+id: indiana-jones-and-the-emperors-tomb
+titulo: Indiana Jones and the Emperor's Tomb
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

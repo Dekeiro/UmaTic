@@ -1,0 +1,12 @@
+id: where-in-time-is-carmen-sandiego
+titulo: Where in Time is Carmen Sandiego?
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - megadrive
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

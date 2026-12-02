@@ -1,0 +1,14 @@
+id: time-gate-os-cavaleiros-do-tempo
+titulo: 'Time Gate: Os Cavaleiros do Tempo'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

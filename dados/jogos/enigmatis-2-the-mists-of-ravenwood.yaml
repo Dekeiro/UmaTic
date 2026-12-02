@@ -1,0 +1,13 @@
+id: enigmatis-2-the-mists-of-ravenwood
+titulo: 'Enigmatis 2: The Mists of Ravenwood'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

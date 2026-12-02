@@ -1,0 +1,12 @@
+id: duke-nukem-3d
+titulo: Duke Nukem 3D
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - megadrive
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

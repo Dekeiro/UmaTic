@@ -1,0 +1,13 @@
+id: the-lord-of-the-rings-war-in-the-north
+titulo: 'The Lord of the Rings: War in the North'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps3
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

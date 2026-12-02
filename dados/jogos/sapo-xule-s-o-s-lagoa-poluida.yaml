@@ -1,0 +1,12 @@
+id: sapo-xule-s-o-s-lagoa-poluida
+titulo: 'Sapo Xulé: S.O.S. Lagoa Poluída'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - mastersystem
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

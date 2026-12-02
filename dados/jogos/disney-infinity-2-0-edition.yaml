@@ -1,0 +1,13 @@
+id: disney-infinity-2-0-edition
+titulo: 'Disney Infinity: 2.0 Edition'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps4
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

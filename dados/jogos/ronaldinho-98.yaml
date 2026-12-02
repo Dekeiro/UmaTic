@@ -1,0 +1,12 @@
+id: ronaldinho-98
+titulo: Ronaldinho 98
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  plataformas:
+  - megadrive
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

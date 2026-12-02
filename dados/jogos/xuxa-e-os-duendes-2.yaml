@@ -1,0 +1,13 @@
+id: xuxa-e-os-duendes-2
+titulo: Xuxa e os Duendes 2
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

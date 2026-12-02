@@ -1,0 +1,15 @@
+id: gold-and-glory-the-road-to-el-dorado
+titulo: 'Gold and Glory: The Road to El Dorado'
+nomes_alternativos:
+- 'Ouro e Glória: O Caminho para El Dorado'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

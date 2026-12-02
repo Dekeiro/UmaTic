@@ -1,0 +1,16 @@
+id: tom-clancys-ghost-recon
+titulo: Tom Clancy's Ghost Recon
+nomes_alternativos:
+- Ghost Recon
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

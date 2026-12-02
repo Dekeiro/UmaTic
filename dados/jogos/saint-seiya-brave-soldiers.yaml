@@ -1,0 +1,15 @@
+id: saint-seiya-brave-soldiers
+titulo: 'Saint Seiya: Brave Soldiers'
+nomes_alternativos:
+- 'Cavaleiros do Zodíaco: Brave Soldiers'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  plataformas:
+  - ps3
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0

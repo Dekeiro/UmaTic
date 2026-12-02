@@ -1,0 +1,14 @@
+id: requiem-the-avenging-angel
+titulo: 'Requiem: The Avenging Angel'
+
+traducoes:
+- tipo: oficial
+  componentes:
+  - texto
+  - legendas
+  - dublagem
+  plataformas:
+  - pc
+  estagio: completa
+  status: lancada
+  fonte: https://www.romhacking.net.br/index.php?topic=330.0
