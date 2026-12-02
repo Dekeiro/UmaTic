@@ -12,7 +12,7 @@ O UmaTic **não hospeda arquivos**. Ele guarda só as informações de cada trad
 
 ## Como usar a API
 
-Endereço base: `https://dekeiro.github.io/umatic/v1/`
+Endereço base: `https://dekeiro.github.io/UmaTic/v1/`
 
 | Endereço | O que retorna |
 | --- | --- |
