@@ -1,0 +1,84 @@
+name: Enviar tradução
+description: Sugira uma tradução PT-BR (oficial ou de fã) para o catálogo
+title: "[Tradução] "
+labels: ["nova-tradução"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por contribuir! Só aceitamos **links para a página da tradução** (site, fórum ou página da equipe). Nunca envie arquivos do jogo, ROMs ou ISOs.
+  - type: input
+    id: jogo
+    attributes:
+      label: Jogo
+      placeholder: "Ex.: Batman: Arkham Asylum"
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options: [De fã, Oficial]
+    validations:
+      required: true
+  - type: checkboxes
+    id: componentes
+    attributes:
+      label: O que a tradução cobre
+      options:
+        - label: Texto (menus e interface)
+        - label: Legendas
+        - label: Dublagem
+        - label: Texturas
+  - type: input
+    id: plataformas
+    attributes:
+      label: Plataformas
+      placeholder: "Ex.: PC, PS3"
+    validations:
+      required: true
+  - type: dropdown
+    id: estagio
+    attributes:
+      label: Estágio
+      options: [Completa, Parcial, Beta, Alpha]
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Situação
+      options: [Lançada e disponível, Descontinuada, Sem link a pedido da equipe]
+    validations:
+      required: true
+  - type: input
+    id: equipe
+    attributes:
+      label: Equipe ou autor
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da tradução e versão do jogo compatível
+      placeholder: "Ex.: tradução 1.2 para a versão GOTY / Steam"
+  - type: input
+    id: link
+    attributes:
+      label: Link da página da tradução
+      placeholder: https://
+  - type: input
+    id: lancamento
+    attributes:
+      label: Data de lançamento
+      placeholder: "AAAA, AAAA-MM ou AAAA-MM-DD"
+  - type: textarea
+    id: obs
+    attributes:
+      label: Observações
+      description: "Ex.: baseada na dublagem oficial do PS3, precisa de patch X, etc."
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Confirmação
+      options:
+        - label: O link leva à página da tradução e não a arquivos do jogo.
+          required: true

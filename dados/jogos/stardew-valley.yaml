@@ -1,0 +1,14 @@
+id: stardew-valley
+titulo: "Stardew Valley"
+ids:
+  steam: 413150
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto]
+    plataformas: [pc]
+    estagio: completa
+    status: lancada
+    link: https://store.steampowered.com/app/413150/
+    fonte: steam
+    verificado_em: 2026-12-02

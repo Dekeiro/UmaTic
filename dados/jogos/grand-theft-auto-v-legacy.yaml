@@ -1,0 +1,14 @@
+id: grand-theft-auto-v-legacy
+titulo: "Grand Theft Auto V Legacy"
+ids:
+  steam: 271590
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto, legendas]
+    plataformas: [pc]
+    estagio: completa
+    status: lancada
+    link: https://store.steampowered.com/app/271590/
+    fonte: steam
+    verificado_em: 2026-12-02

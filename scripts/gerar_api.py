@@ -1,0 +1,101 @@
+"""Gera os arquivos JSON da API a partir dos dados.
+
+Uso: python scripts/gerar_api.py [pasta_de_saida]
+Padrão de saída: _site/
+"""
+
+import json
+import shutil
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+from regras import carregar_jogos, texto_data
+
+VERSAO_API = "v1"
+RAIZ = Path(__file__).resolve().parent.parent
+
+
+def limpar_traducao(t):
+    """Deixa a tradução no formato final, com todos os campos presentes."""
+    return {
+        "tipo": t["tipo"],
+        "componentes": t["componentes"],
+        "plataformas": t["plataformas"],
+        "estagio": t["estagio"],
+        "status": t["status"],
+        "equipe": t.get("equipe"),
+        "versao": texto_data(t.get("versao")),
+        "versao_jogo": texto_data(t.get("versao_jogo")),
+        "baseada_em": t.get("baseada_em"),
+        "lancamento": texto_data(t.get("lancamento")),
+        "descontinuada_em": texto_data(t.get("descontinuada_em")),
+        "link": t.get("link"),
+        "fonte": t.get("fonte"),
+        "verificado_em": texto_data(t.get("verificado_em")),
+        "observacoes": t.get("observacoes"),
+    }
+
+
+def resumo(jogo):
+    """Resumo rápido: o que existe em PT-BR para o jogo."""
+    traducoes = jogo["traducoes"]
+
+    def tem(tipo, componente):
+        return any(t["tipo"] == tipo and componente in t["componentes"] for t in traducoes)
+
+    return {
+        "oficial": {c: tem("oficial", c) for c in ("texto", "legendas", "dublagem")},
+        "fa": {c: tem("fa", c) for c in ("texto", "legendas", "dublagem")},
+        "plataformas": sorted({p for t in traducoes for p in t["plataformas"]}),
+    }
+
+
+def escrever(caminho, dados):
+    caminho.parent.mkdir(parents=True, exist_ok=True)
+    with open(caminho, "w", encoding="utf-8") as f:
+        json.dump(dados, f, ensure_ascii=False, indent=2)
+
+
+def main():
+    saida = Path(sys.argv[1]) if len(sys.argv) > 1 else RAIZ / "_site"
+    if saida.exists():
+        shutil.rmtree(saida)
+    api = saida / VERSAO_API
+
+    jogos = []
+    for _, bruto in carregar_jogos():
+        jogo = {
+            "id": bruto["id"],
+            "titulo": bruto["titulo"],
+            "ids": bruto.get("ids") or {},
+            "traducoes": [limpar_traducao(t) for t in bruto["traducoes"]],
+        }
+        jogo["resumo"] = resumo(jogo)
+        jogos.append(jogo)
+
+        escrever(api / "jogos" / f"{jogo['id']}.json", jogo)
+        for loja, numero in jogo["ids"].items():
+            escrever(api / loja / f"{numero}.json", jogo)
+
+    indice = [
+        {"id": j["id"], "titulo": j["titulo"], "ids": j["ids"], "resumo": j["resumo"]}
+        for j in jogos
+    ]
+    escrever(api / "jogos.json", indice)
+    escrever(api / "info.json", {
+        "nome": "UmaTic",
+        "versao_api": VERSAO_API,
+        "total_jogos": len(jogos),
+        "total_traducoes": sum(len(j["traducoes"]) for j in jogos),
+        "gerado_em": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    })
+
+    shutil.copy(RAIZ / "docs" / "index.html", saida / "index.html")
+    (saida / ".nojekyll").touch()
+
+    print(f"API gerada em {saida}: {len(jogos)} jogo(s).")
+
+
+if __name__ == "__main__":
+    main()

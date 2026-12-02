@@ -1,0 +1,14 @@
+id: cyberpunk-2077
+titulo: "Cyberpunk 2077"
+ids:
+  steam: 1091500
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto, legendas, dublagem]
+    plataformas: [pc]
+    estagio: completa
+    status: lancada
+    link: https://store.steampowered.com/app/1091500/
+    fonte: steam
+    verificado_em: 2026-12-02

@@ -1,0 +1,14 @@
+id: uncharted-legacy-of-thieves-collection
+titulo: "Uncharted: Legacy of Thieves Collection"
+ids:
+  steam: 1659420
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto, legendas, dublagem]
+    plataformas: [pc]
+    estagio: completa
+    status: lancada
+    link: https://store.steampowered.com/app/1659420/
+    fonte: steam
+    verificado_em: 2026-12-02

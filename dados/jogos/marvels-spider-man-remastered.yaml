@@ -1,0 +1,14 @@
+id: marvels-spider-man-remastered
+titulo: "Marvel's Spider-Man Remastered"
+ids:
+  steam: 1817070
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto, legendas, dublagem]
+    plataformas: [pc]
+    estagio: completa
+    status: lancada
+    link: https://store.steampowered.com/app/1817070/
+    fonte: steam
+    verificado_em: 2026-12-02

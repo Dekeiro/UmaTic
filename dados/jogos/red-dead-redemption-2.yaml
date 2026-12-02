@@ -1,0 +1,14 @@
+id: red-dead-redemption-2
+titulo: "Red Dead Redemption 2"
+ids:
+  steam: 1174180
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto, legendas]
+    plataformas: [pc]
+    estagio: completa
+    status: lancada
+    link: https://store.steampowered.com/app/1174180/
+    fonte: steam
+    verificado_em: 2026-12-02

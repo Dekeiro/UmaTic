@@ -1,0 +1,14 @@
+id: elden-ring
+titulo: "Elden Ring"
+ids:
+  steam: 1245620
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto, legendas]
+    plataformas: [pc]
+    estagio: completa
+    status: lancada
+    link: https://store.steampowered.com/app/1245620/
+    fonte: steam
+    verificado_em: 2026-12-02

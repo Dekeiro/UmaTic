@@ -1,0 +1,14 @@
+id: hades
+titulo: "Hades"
+ids:
+  steam: 1145360
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto, legendas]
+    plataformas: [pc]
+    estagio: completa
+    status: lancada
+    link: https://store.steampowered.com/app/1145360/
+    fonte: steam
+    verificado_em: 2026-12-02

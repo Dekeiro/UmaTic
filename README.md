@@ -1,0 +1,76 @@
+# Versão brasileira: UmaTic
+
+API aberta de catálogo de traduções PT-BR de jogos, oficiais e de fãs.
+
+## O que é o UmaTic?
+
+É uma lista organizada das traduções em português do Brasil de jogos, tanto as oficiais quanto as feitas por fãs. Apps e sites podem consultar essa lista automaticamente para mostrar, por exemplo, se um jogo tem dublagem em PT-BR e onde encontrar a tradução de fã.
+
+Você não precisa instalar nada: o UmaTic funciona como um catálogo que outros programas leem.
+
+O UmaTic **não hospeda arquivos**. Ele guarda só as informações de cada tradução e o link para a página oficial dela, para que o download sempre aconteça na página da equipe que fez o trabalho.
+
+## Como usar a API
+
+Endereço base: `https://dekeiro.github.io/umatic/v1/`
+
+| Endereço | O que retorna |
+| --- | --- |
+| `jogos.json` | Lista de todos os jogos, com um resumo do que existe em PT-BR |
+| `jogos/{id}.json` | Um jogo com todas as traduções (ex.: `jogos/god-of-war-2018.json`) |
+| `steam/{appid}.json` | Busca um jogo pelo ID da Steam (ex.: `steam/1593500.json`) |
+| `info.json` | Total de jogos, total de traduções e data da última atualização |
+
+Se um jogo não estiver no catálogo, o endereço retorna erro 404.
+
+### Exemplo de resposta (resumida)
+
+```json
+{
+  "id": "god-of-war-2018",
+  "titulo": "God of War (2018)",
+  "ids": { "steam": 1593500 },
+  "traducoes": [
+    {
+      "tipo": "oficial",
+      "componentes": ["texto", "legendas", "dublagem"],
+      "plataformas": ["pc"],
+      "estagio": "completa",
+      "status": "lancada",
+      "link": "https://store.steampowered.com/app/1593500/"
+    }
+  ],
+  "resumo": {
+    "oficial": { "texto": true, "legendas": true, "dublagem": true },
+    "fa": { "texto": false, "legendas": false, "dublagem": false },
+    "plataformas": ["pc"]
+  }
+}
+```
+
+### Campos de cada tradução
+
+| Campo | Valores |
+| --- | --- |
+| `tipo` | `oficial` ou `fa` |
+| `componentes` | `texto`, `legendas`, `dublagem`, `texturas` |
+| `plataformas` | `pc`, `ps2`, `ps3`, `switch`, etc. (lista completa em [`scripts/regras.py`](scripts/regras.py)) |
+| `estagio` | `alpha`, `beta`, `parcial`, `completa` |
+| `status` | `lancada`, `descontinuada`, `sem-link-a-pedido` |
+| `equipe` | Nome da equipe ou do autor (obrigatório para tradução de fã) |
+| `versao` / `versao_jogo` | Versão da tradução e versão do jogo compatível |
+| `baseada_em` | Origem, quando for um port (ex.: "dublagem oficial do PS3") |
+| `lancamento` / `descontinuada_em` | Datas no formato `AAAA`, `AAAA-MM` ou `AAAA-MM-DD` |
+| `link` | Página da tradução. Fica `null` quando a equipe pediu para não ter link |
+| `fonte` / `verificado_em` | De onde veio a informação e quando foi conferida |
+| `observacoes` | Notas livres |
+
+Campos sem informação vêm como `null`.
+
+## Registro histórico
+
+Traduções que chegaram a ser lançadas ao público, mesmo em beta, continuam no catálogo depois de descontinuadas. Se uma equipe pedir para não ter link, a tradução fica registrada com status `sem-link-a-pedido` e sem link. Projetos nunca lançados não entram, a não ser que a equipe concorde.
+
+## Como contribuir
+
+Veja [CONTRIBUTING.md](CONTRIBUTING.md). O jeito mais fácil é abrir uma [Issue com o formulário "Enviar tradução"](../../issues/new/choose).

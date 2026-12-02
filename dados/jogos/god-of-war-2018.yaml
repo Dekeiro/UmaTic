@@ -1,0 +1,14 @@
+id: god-of-war-2018
+titulo: "God of War (2018)"
+ids:
+  steam: 1593500
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto, legendas, dublagem]
+    plataformas: [pc]
+    estagio: completa
+    status: lancada
+    link: https://store.steampowered.com/app/1593500/
+    fonte: steam
+    verificado_em: 2026-12-02
