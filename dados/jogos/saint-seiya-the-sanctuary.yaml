@@ -1,0 +1,20 @@
+id: saint-seiya-the-sanctuary
+titulo: "Saint Seiya: The Sanctuary"
+nomes_alternativos:
+  - "Saint Seiya: Chapter Sanctuary"
+  - "Os Cavaleiros do Zodíaco: A Saga do Santuário"
+  - "Cavaleiros do Zodíaco PS2"
+  - "CDZ"
+
+traducoes:
+  - tipo: fa
+    componentes: [texto, texturas, dublagem]
+    plataformas: [ps2]
+    estagio: beta
+    status: lancada
+    equipe: Portal OCL
+    baseada_em: versão japonesa do jogo, com áudio da dublagem clássica do anime
+    link: https://www.facebook.com/PORTAL.OCL/about
+    fonte: https://www.gamevicio.com/?p=54532
+    verificado_em: 2026-12-02
+    observacoes: "Beta 99% concluída. Parte das falas usa a dublagem clássica do anime e parte foi gravada pelos fãs. Equipe indicada pela comunidade, ainda sem confirmação da própria equipe."
