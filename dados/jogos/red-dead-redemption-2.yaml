@@ -1,5 +1,8 @@
 id: red-dead-redemption-2
 titulo: "Red Dead Redemption 2"
+nomes_alternativos:
+  - "RDR2"
+  - "RDR 2"
 ids:
   steam: 1174180
 

@@ -1,5 +1,8 @@
 id: marvels-spider-man-remastered
 titulo: "Marvel's Spider-Man Remastered"
+nomes_alternativos:
+  - "Spider-Man Remastered"
+  - "Marvel's Spider-Man"
 ids:
   steam: 1817070
 

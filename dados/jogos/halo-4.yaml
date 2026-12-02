@@ -1,0 +1,12 @@
+id: halo-4
+titulo: "Halo 4"
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto, legendas, dublagem]
+    plataformas: [xbox360]
+    estagio: completa
+    status: lancada
+    lancamento: 2012-11-06
+    fonte: https://tecnoblog.net/especiais/halo-4-review/
+    verificado_em: 2026-12-02

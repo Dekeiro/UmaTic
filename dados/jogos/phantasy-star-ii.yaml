@@ -1,0 +1,13 @@
+id: phantasy-star-ii
+titulo: "Phantasy Star II"
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto]
+    plataformas: [megadrive]
+    estagio: completa
+    status: lancada
+    equipe: Tec Toy
+    fonte: https://segaretro.org/Tectoy
+    verificado_em: 2026-12-02
+    observacoes: Versão brasileira lançada pela Tec Toy.

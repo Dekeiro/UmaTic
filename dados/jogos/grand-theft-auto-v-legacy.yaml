@@ -1,5 +1,9 @@
 id: grand-theft-auto-v-legacy
 titulo: "Grand Theft Auto V Legacy"
+nomes_alternativos:
+  - "Grand Theft Auto V"
+  - "GTA V"
+  - "GTA 5"
 ids:
   steam: 271590
 

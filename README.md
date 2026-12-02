@@ -52,6 +52,17 @@ Se um jogo não estiver no catálogo, o endereço retorna erro 404.
 }
 ```
 
+### Campos de cada jogo
+
+| Campo | Valores |
+| --- | --- |
+| `id` | Identificador do jogo no UmaTic (ex.: `halo-4`) |
+| `titulo` | Nome oficial do jogo |
+| `nomes_alternativos` | Outros nomes e abreviações (ex.: `GTA V`, `GTA 5`), para apps acharem o jogo pelo nome |
+| `ids` | Identificadores em outros bancos: `igdb` (cobre todas as plataformas), `steam` e `gog`. Todos são opcionais |
+
+O UmaTic não depende de nenhuma loja: jogos de qualquer plataforma entram no catálogo, tenham ou não página na Steam. Para achar um jogo, os apps podem comparar o nome digitado com `titulo` e `nomes_alternativos` da lista `jogos.json`.
+
 ### Campos de cada tradução
 
 | Campo | Valores |
@@ -66,7 +77,7 @@ Se um jogo não estiver no catálogo, o endereço retorna erro 404.
 | `baseada_em` | Origem, quando for um port (ex.: "dublagem oficial do PS3") |
 | `lancamento` / `descontinuada_em` | Datas no formato `AAAA`, `AAAA-MM` ou `AAAA-MM-DD` |
 | `link` | Página da tradução. Fica `null` quando a equipe pediu para não ter link |
-| `fonte` / `verificado_em` | De onde veio a informação e quando foi conferida |
+| `fonte` / `verificado_em` | De onde veio a informação (nome ou link da fonte) e quando foi conferida |
 | `observacoes` | Notas livres |
 
 Campos sem informação vêm como `null`.

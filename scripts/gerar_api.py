@@ -68,6 +68,7 @@ def main():
         jogo = {
             "id": bruto["id"],
             "titulo": bruto["titulo"],
+            "nomes_alternativos": bruto.get("nomes_alternativos") or [],
             "ids": bruto.get("ids") or {},
             "traducoes": [limpar_traducao(t) for t in bruto["traducoes"]],
         }
@@ -79,7 +80,13 @@ def main():
             escrever(api / loja / f"{numero}.json", jogo)
 
     indice = [
-        {"id": j["id"], "titulo": j["titulo"], "ids": j["ids"], "resumo": j["resumo"]}
+        {
+            "id": j["id"],
+            "titulo": j["titulo"],
+            "nomes_alternativos": j["nomes_alternativos"],
+            "ids": j["ids"],
+            "resumo": j["resumo"],
+        }
         for j in jogos
     ]
     escrever(api / "jogos.json", indice)

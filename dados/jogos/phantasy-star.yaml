@@ -1,0 +1,14 @@
+id: phantasy-star
+titulo: "Phantasy Star"
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto]
+    plataformas: [mastersystem]
+    estagio: completa
+    status: lancada
+    equipe: Tec Toy
+    lancamento: 1991
+    fonte: https://segaretro.org/G-4534
+    verificado_em: 2026-12-02
+    observacoes: Versão brasileira lançada pela Tec Toy.

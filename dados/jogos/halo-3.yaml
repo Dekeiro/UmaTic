@@ -1,0 +1,11 @@
+id: halo-3
+titulo: "Halo 3"
+
+traducoes:
+  - tipo: oficial
+    componentes: [texto, legendas, dublagem]
+    plataformas: [xbox360]
+    estagio: completa
+    status: lancada
+    fonte: https://www.tecmundo.com.br/voxel/jogos-halo-3-analise
+    verificado_em: 2026-12-02

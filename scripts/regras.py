@@ -25,7 +25,7 @@ PLATAFORMAS = {
     "mastersystem", "megadrive", "segacd", "saturn", "dreamcast",
 }
 
-CAMPOS_JOGO = {"id", "titulo", "ids", "traducoes"}
+CAMPOS_JOGO = {"id", "titulo", "nomes_alternativos", "ids", "traducoes"}
 CAMPOS_IDS = {"steam", "igdb", "gog"}
 CAMPOS_TRADUCAO = {
     "tipo", "componentes", "plataformas", "estagio", "status",
@@ -71,6 +71,11 @@ def validar_jogo(caminho, jogo):
 
     if not isinstance(jogo.get("titulo"), str) or not jogo["titulo"].strip():
         erros.append("'titulo' é obrigatório")
+
+    nomes = jogo.get("nomes_alternativos")
+    if nomes is not None:
+        if not isinstance(nomes, list) or not all(isinstance(n, str) and n.strip() for n in nomes):
+            erros.append("'nomes_alternativos' deve ser uma lista de nomes")
 
     ids = jogo.get("ids") or {}
     if not isinstance(ids, dict):
