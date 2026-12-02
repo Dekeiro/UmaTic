@@ -3,6 +3,8 @@
 API aberta de catálogo de traduções PT-BR de jogos, oficiais e de fãs.
 
 > **Aviso:** este projeto é uma prova de conceito. Não sou desenvolvedor; o UmaTic nasceu como uma ideia para reunir as traduções brasileiras de jogos em um só lugar. Os dados ainda são poucos, o formato pode mudar e nada aqui deve ser tratado como versão final.
+>
+> Todo o código, a documentação e os dados iniciais foram feitos pelo Claude, a IA da Anthropic. A ideia, o nome e as decisões sobre como o projeto funciona são meus.
 
 ## O que é o UmaTic?
 
