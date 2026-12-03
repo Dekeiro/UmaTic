@@ -236,9 +236,10 @@ def feita_com_ia(txt, onde=""):
 
 RE_PTPT = re.compile(r"dublage(m|ns)[^.\n]{0,60}(portugal|pt-pt|europeu|europeia|lusitan|de portugal)"
                      r"|(portugal|pt-pt|europeu|europeia)[^.\n]{0,40}dublage(m|ns)", re.I)
-RE_ADAPTA = re.compile(r"(?i)adapta[çc][ãa]o (?:feita )?(?:pel[oa]s? [^,.]{1,60}, )?(d[ao]s? (?:tradu[çc][ãa]o|dublage(?:m|ns)|textos?)[^.\n]*?oficia(?:l|is)[^.\n]{0,80})")
+RE_ADAPTA = re.compile(r"(?i)adapta[çc][ãa]o\b[^.\n]{0,80}?(d[ao]s? (?:tradu[çc][ãa]o|dublage(?:m|ns)|textos?)[^.\n]*?oficia(?:l|is)[^.\n]{0,80})")
 RE_PORTADA = re.compile(r"(?i)(tradu[çc][ãa]o|dublage(?:m|ns)) (?:oficial )?portad[ao]s?(?: \w+)? d[aoe] (?:vers[ãa]o (?:de |do |da )?)?([\w .\-]{2,40}?)(?=[.,;\n(]| para | e )")
-RE_CORRECAO = re.compile(r"(?i)\bcorre[çc][ãa]o d[ao]s? (?:erros d[ao] )?tradu[çc][ãa]o oficial|corrige (?:os )?erros da tradu[çc][ãa]o oficial")
+RE_CORRECAO = re.compile(r"(?i)\bcorre[çc][ãa]o d[ao]s? (?:erros d[ao] )?tradu[çc][ãa]o oficial|corrige (?:os )?erros da tradu[çc][ãa]o oficial"
+                         r"|adapta[çc][ãa]o com corre[çc][õoã](?:es|o)? d[eo]s? erros|corre[çc][õo]es na tradu[çc][ãa]o oficial")
 
 
 def detalhes_de_port(txt):
@@ -350,8 +351,20 @@ def coletar_joao13(limite=None):
             autor = re.search(r"(?is)TRADUTORES RESPONS[ÁA]VEIS:\s*\n\s*Autor\s*:\s*(.+?)\n", txt)
             autor = autor.group(1).strip() if autor else None
             equipe = grupo or (adapt.group(1).strip() if adapt else None) or autor
+            if not equipe or equipe.lower().startswith("oficial"):
+                # Ex.: "[PS3] God Of War: Ascension v1.0 (Big Boss e Oficial)" -> "Big Boss"
+                pt = re.search(r"\(([^()]+)\)\s*$", titulo_post)
+                if pt:
+                    nomes = [n.strip() for n in re.split(r",| e ", pt.group(1)) if n.strip() and n.strip().lower() != "oficial"]
+                    equipe = ", ".join(nomes) or None
+                else:
+                    equipe = None
             descricao = txt.split("ESPECIFICAÇÕES", 1)[0]
-            baseada, notas = detalhes_de_port(descricao + "\n" + (re.search(r"(?is)OBSERVA[ÇC][ÕO]ES:(.*)$", txt).group(1) if "OBSERVA" in txt.upper() else ""))
+            obs = re.search(r"(?is)OBSERVA[ÇC][ÕOÃA](?:ES|O)?:(.*)$", txt)
+            baseada, notas = detalhes_de_port(descricao + "\n" + (obs.group(1) if obs else ""))
+            if baseada or "oficial" in descricao.lower():
+                if RE_CORRECAO.search(descricao) and "Correção da tradução oficial." not in notas:
+                    notas.append("Correção da tradução oficial.")
             if not baseada and autor and autor.lower().startswith("oficial") and adapt:
                 baseada = "tradução oficial de outra versão do jogo"
             estado = re.search(r"(?is)ESTADO DA TRADU[ÇC][ÃA]O:\s*\n(.+?)\n(?:[A-ZÀ-Ú ]{5,}:)", txt)
