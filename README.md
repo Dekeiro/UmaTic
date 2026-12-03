@@ -87,6 +87,15 @@ Campos sem informação vêm como `null`.
 
 Parte do catálogo foi importada de uma lista de jogos lançados oficialmente em português mantida pela comunidade do [Fórum Unificado de Romhacking e Tradução](https://www.romhacking.net.br/index.php?topic=330.0). Essa lista foi atualizada pela última vez entre 2014 e 2018 e pode ter erros. Essas traduções aparecem com `verificado: false` até alguém conferir e preencher `verificado_em`.
 
+## Jogos importados da Steam
+
+Toda segunda-feira, o GitHub Actions consulta a loja da Steam e importa sozinho os jogos com tradução oficial em português do Brasil que têm **500 avaliações ou mais**. Para cada jogo, a própria Steam informa se o PT-BR cobre a interface (`texto`), as legendas (`legendas`) e o áudio (`dublagem`). Essas traduções entram com `fonte: steam`, plataforma `pc` e `verificado: true`.
+
+- O resultado fica em [`dados/steam/importados.json`](dados/steam/importados.json). Esse arquivo é gerado pelo script [`scripts/importar_steam.py`](scripts/importar_steam.py) e não deve ser editado à mão.
+- Se o jogo já existe no catálogo (mesmo ID da Steam ou mesmo nome), a tradução da Steam é adicionada a ele. Se o jogo já tem uma tradução oficial de PC feita à mão, vale a feita à mão.
+- Para corrigir um jogo importado, crie ou edite o arquivo dele em `dados/jogos/` com o mesmo ID da Steam.
+- A importação também pode ser rodada na hora, em **Actions → Importar da Steam → Run workflow**.
+
 ## Registro histórico
 
 Traduções que chegaram a ser lançadas ao público, mesmo em beta, continuam no catálogo depois de descontinuadas. Se uma equipe pedir para não ter link, a tradução fica registrada com status `sem-link-a-pedido` e sem link. Projetos nunca lançados não entram, a não ser que a equipe concorde.

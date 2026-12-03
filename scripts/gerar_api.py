@@ -10,7 +10,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from regras import carregar_jogos, texto_data
+from regras import carregar_importados, carregar_jogos, juntar_importados, texto_data
 
 VERSAO_API = "v1"
 RAIZ = Path(__file__).resolve().parent.parent
@@ -52,10 +52,13 @@ def resumo(jogo):
     }
 
 
-def escrever(caminho, dados):
+def escrever(caminho, dados, compacto=False):
     caminho.parent.mkdir(parents=True, exist_ok=True)
     with open(caminho, "w", encoding="utf-8") as f:
-        json.dump(dados, f, ensure_ascii=False, indent=2)
+        if compacto:
+            json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))
+        else:
+            json.dump(dados, f, ensure_ascii=False, indent=2)
 
 
 def main():
@@ -64,8 +67,13 @@ def main():
         shutil.rmtree(saida)
     api = saida / VERSAO_API
 
+    manuais = [bruto for _, bruto in carregar_jogos()]
+    todos, ligados, novos = juntar_importados(manuais, carregar_importados())
+    if ligados or novos:
+        print(f"Steam: {ligados} jogo(s) ligados a jogos existentes, {novos} novo(s).")
+
     jogos = []
-    for _, bruto in carregar_jogos():
+    for bruto in sorted(todos, key=lambda j: j["id"]):
         jogo = {
             "id": bruto["id"],
             "titulo": bruto["titulo"],
@@ -90,7 +98,8 @@ def main():
         }
         for j in jogos
     ]
-    escrever(api / "jogos.json", indice)
+    # Compacto: com milhares de jogos, a lista fica bem menor para os apps baixarem.
+    escrever(api / "jogos.json", indice, compacto=True)
     escrever(api / "info.json", {
         "nome": "UmaTic",
         "versao_api": VERSAO_API,

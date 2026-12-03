@@ -1,0 +1,220 @@
+"""Importa da loja da Steam os jogos com tradução oficial em PT-BR.
+
+Uso: python scripts/importar_steam.py [--min-avaliacoes 500] [--max-paginas N]
+
+Como funciona:
+  1. Busca na loja todos os jogos marcados com "Português (Brasil)".
+  2. Para cada jogo, pergunta à Steam (IStoreBrowseService/GetItems) o que o
+     PT-BR cobre (interface, legendas, áudio) e quantas avaliações o jogo tem.
+  3. Guarda só os jogos com o mínimo de avaliações em dados/steam/importados.json.
+
+O gerar_api.py junta esse arquivo com os jogos de dados/jogos/. Os dados feitos
+à mão sempre têm prioridade sobre os importados.
+
+Não precisa de chave da Steam. Roda sozinho no GitHub Actions (importar-steam.yml).
+"""
+
+import argparse
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import date
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+SAIDA = RAIZ / "dados" / "steam" / "importados.json"
+
+URL_BUSCA = "https://store.steampowered.com/search/results/"
+URL_ITENS = "https://api.steampowered.com/IStoreBrowseService/GetItems/v1/"
+
+# Número do idioma "Português (Brasil)" na Steam (ELanguage k_ELanguage_Brazilian).
+IDIOMA_PTBR = 22
+# Jogo usado para conferir se a Steam ainda responde do jeito esperado:
+# God of War (2018) tem interface, legendas e áudio em PT-BR.
+JOGO_DE_CONFERENCIA = 1593500
+
+POR_PAGINA = 100
+POR_LOTE = 50
+PAUSA = 1.5  # segundos entre pedidos, para não sobrecarregar a Steam
+
+CABECALHOS = {
+    "User-Agent": "UmaTic/1.0 (+https://github.com/Dekeiro/UmaTic)",
+    "Accept-Language": "en-US,en;q=0.8",
+}
+
+RE_APPID = re.compile(r'data-ds-appid="(\d+)"')
+
+
+def pedir(url, tentativas=5):
+    """Faz um GET e devolve o texto. Espera e tenta de novo se a Steam pedir calma."""
+    espera = 5
+    for tentativa in range(1, tentativas + 1):
+        try:
+            req = urllib.request.Request(url, headers=CABECALHOS)
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return resp.read().decode("utf-8")
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and tentativa < tentativas:
+                print(f"  Steam respondeu {e.code}; tentando de novo em {espera}s…", flush=True)
+                time.sleep(espera)
+                espera *= 2
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError) as e:
+            if tentativa < tentativas:
+                print(f"  Falha de rede ({e}); tentando de novo em {espera}s…", flush=True)
+                time.sleep(espera)
+                espera *= 2
+                continue
+            raise
+    raise RuntimeError("não deveria chegar aqui")
+
+
+def buscar_appids(max_paginas=None):
+    """Todos os jogos (não DLC) da loja com suporte a Português (Brasil)."""
+    appids = []
+    vistos = set()
+    inicio = 0
+    total = None
+    pagina = 0
+    while True:
+        params = {
+            "query": "",
+            "start": inicio,
+            "count": POR_PAGINA,
+            "supportedlang": "brazilian",
+            "category1": 998,  # só jogos
+            "infinite": 1,
+            "cc": "us",
+            "l": "english",
+        }
+        dados = json.loads(pedir(URL_BUSCA + "?" + urllib.parse.urlencode(params)))
+        if total is None:
+            total = int(dados.get("total_count") or 0)
+            print(f"A loja informa {total} jogos com PT-BR.", flush=True)
+        novos = 0
+        for appid in RE_APPID.findall(dados.get("results_html", "")):
+            appid = int(appid)
+            if appid not in vistos:
+                vistos.add(appid)
+                appids.append(appid)
+                novos += 1
+        pagina += 1
+        inicio += POR_PAGINA
+        if pagina % 20 == 0:
+            print(f"  {len(appids)} jogos listados…", flush=True)
+        if novos == 0 or inicio >= total or (max_paginas and pagina >= max_paginas):
+            break
+        time.sleep(PAUSA)
+    return appids
+
+
+def pedir_itens(appids):
+    """Detalhes de vários jogos de uma vez: nome, tipo, idiomas e avaliações."""
+    entrada = {
+        "ids": [{"appid": a} for a in appids],
+        "context": {"language": "english", "country_code": "US"},
+        "data_request": {"include_supported_languages": True, "include_reviews": True, "include_release": True},
+    }
+    url = URL_ITENS + "?" + urllib.parse.urlencode({"input_json": json.dumps(entrada, separators=(",", ":"))})
+    return json.loads(pedir(url)).get("response", {}).get("store_items", [])
+
+
+def ptbr_de(item):
+    """Componentes em PT-BR de um item da Steam: texto, legendas, dublagem."""
+    for idioma in item.get("supported_languages") or []:
+        if idioma.get("elanguage") == IDIOMA_PTBR:
+            componentes = []
+            if idioma.get("supported"):
+                componentes.append("texto")
+            if idioma.get("subtitles"):
+                componentes.append("legendas")
+            if idioma.get("full_audio"):
+                componentes.append("dublagem")
+            return componentes
+    return []
+
+
+def avaliacoes_de(item):
+    resumo = (item.get("reviews") or {}).get("summary_filtered") or {}
+    return int(resumo.get("review_count") or 0)
+
+
+def ano_de(item):
+    """Ano de lançamento original (ou na Steam), se a Steam informar."""
+    release = item.get("release") or {}
+    data = release.get("original_release_date") or release.get("steam_release_date")
+    if not data:
+        return None
+    return time.gmtime(int(data)).tm_year
+
+
+def limpar_titulo(nome):
+    return re.sub(r"\s+", " ", re.sub(r"[™®©]", "", nome or "")).strip()
+
+
+def conferir_formato():
+    """Para tudo se a Steam mudou o formato (para não publicar dados errados)."""
+    itens = pedir_itens([JOGO_DE_CONFERENCIA])
+    if not itens or set(ptbr_de(itens[0])) != {"texto", "legendas", "dublagem"}:
+        sys.exit(
+            "ERRO: a Steam não respondeu como esperado para o jogo de conferência "
+            f"({JOGO_DE_CONFERENCIA}). O formato pode ter mudado; nada foi alterado."
+        )
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--min-avaliacoes", type=int, default=500)
+    parser.add_argument("--max-paginas", type=int, default=None, help="só para testes")
+    args = parser.parse_args()
+
+    conferir_formato()
+    appids = buscar_appids(args.max_paginas)
+    print(f"{len(appids)} jogos para consultar.", flush=True)
+
+    hoje = date.today().isoformat()
+    jogos = []
+    for i in range(0, len(appids), POR_LOTE):
+        lote = appids[i:i + POR_LOTE]
+        for item in pedir_itens(lote):
+            if item.get("success") != 1 or item.get("type", 0) != 0:
+                continue  # não encontrado, ou não é jogo (DLC, demo…)
+            componentes = ptbr_de(item)
+            avaliacoes = avaliacoes_de(item)
+            titulo = limpar_titulo(item.get("name"))
+            if not componentes or not titulo or avaliacoes < args.min_avaliacoes:
+                continue
+            jogos.append({
+                "appid": item["appid"],
+                "titulo": titulo,
+                "componentes": componentes,
+                "avaliacoes": avaliacoes,
+                "ano": ano_de(item),
+            })
+        if (i // POR_LOTE) % 20 == 0:
+            print(f"  {min(i + POR_LOTE, len(appids))}/{len(appids)} consultados, {len(jogos)} aceitos…", flush=True)
+        time.sleep(PAUSA)
+
+    if not jogos:
+        sys.exit("ERRO: nenhum jogo aceito; algo deu errado. O arquivo anterior foi mantido.")
+
+    jogos.sort(key=lambda j: j["appid"])
+    SAIDA.parent.mkdir(parents=True, exist_ok=True)
+    with open(SAIDA, "w", encoding="utf-8") as f:
+        json.dump({
+            "fonte": "steam",
+            "verificado_em": hoje,
+            "min_avaliacoes": args.min_avaliacoes,
+            "jogos": jogos,
+        }, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"Pronto: {len(jogos)} jogos com PT-BR e {args.min_avaliacoes}+ avaliações em {SAIDA.relative_to(RAIZ)}.")
+
+
+if __name__ == "__main__":
+    main()

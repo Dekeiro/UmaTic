@@ -6,7 +6,7 @@ Sai com erro (código 1) se algum arquivo tiver problema.
 
 import sys
 
-from regras import carregar_jogos, validar_jogo
+from regras import carregar_importados, carregar_jogos, juntar_importados, validar_jogo
 
 
 def main():
@@ -34,11 +34,36 @@ def main():
             print(f"ERRO em {caminho.name}: {erro}")
         total_erros += len(erros)
 
+    # Jogos importados da Steam: confere o resultado depois de juntar.
+    try:
+        importados = carregar_importados()
+    except Exception as e:
+        print(f"ERRO ao ler dados/steam/importados.json: {e}")
+        return 1
+    total_steam = 0
+    if importados:
+        try:
+            todos, ligados, novos = juntar_importados([j for _, j in jogos], importados)
+        except Exception as e:
+            print(f"ERRO em dados/steam/importados.json: formato inválido ({e})")
+            return 1
+        ids = set()
+        for jogo in todos:
+            for erro in validar_jogo(None, jogo):
+                print(f"ERRO no jogo importado '{jogo.get('id')}': {erro}")
+                total_erros += 1
+            if jogo["id"] in ids:
+                print(f"ERRO: id repetido depois de juntar a Steam: '{jogo['id']}'")
+                total_erros += 1
+            ids.add(jogo["id"])
+        total_steam = len(importados.get("jogos", []))
+        print(f"Steam: {total_steam} jogo(s) importado(s) ({ligados} ligados a jogos existentes, {novos} novos).")
+
     if total_erros:
         print(f"\n{total_erros} erro(s) encontrado(s).")
         return 1
 
-    print(f"OK: {len(jogos)} jogo(s) válido(s).")
+    print(f"OK: {len(jogos)} jogo(s) feitos à mão válido(s).")
     return 0
 
 

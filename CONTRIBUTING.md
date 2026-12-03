@@ -51,6 +51,8 @@ traducoes:
 
 Os campos aceitos estão explicados no [README](README.md#campos-de-cada-tradução).
 
+Os jogos de PC com tradução oficial que estão na Steam já entram sozinhos, toda semana (veja [Jogos importados da Steam](README.md#jogos-importados-da-steam)). Não edite `dados/steam/importados.json`: para corrigir um desses jogos, crie o arquivo dele em `dados/jogos/` com o mesmo `ids.steam`, e ele passa a valer no lugar do importado.
+
 Antes de enviar, confira os dados:
 
 ```bash

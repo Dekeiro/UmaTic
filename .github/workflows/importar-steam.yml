@@ -1,0 +1,61 @@
+name: Importar da Steam
+
+# Atualiza a lista de jogos com tradução oficial PT-BR na Steam
+# (dados/steam/importados.json) e publica a API de novo.
+on:
+  schedule:
+    - cron: "17 7 * * 1"   # toda segunda-feira, 04:17 (Brasília)
+  workflow_dispatch:
+    inputs:
+      min_avaliacoes:
+        description: "Mínimo de avaliações na Steam"
+        default: "500"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: importar-steam
+  cancel-in-progress: false
+
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      mudou: ${{ steps.commit.outputs.mudou }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Buscar dados na Steam
+        run: python scripts/importar_steam.py --min-avaliacoes "${{ github.event.inputs.min_avaliacoes || '500' }}"
+      - name: Conferir os dados
+        run: python scripts/validar.py
+      - name: Salvar no repositório
+        id: commit
+        run: |
+          if git diff --quiet -- dados/steam; then
+            echo "Nada mudou."
+            echo "mudou=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/steam/importados.json
+          git commit -m "Atualiza jogos com PT-BR importados da Steam"
+          git push
+          echo "mudou=true" >> "$GITHUB_OUTPUT"
+
+  # Um push feito pelo próprio Actions não dispara outros workflows,
+  # então a publicação é chamada aqui.
+  publicar:
+    needs: importar
+    if: needs.importar.outputs.mudou == 'true'
+    uses: ./.github/workflows/publicar.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

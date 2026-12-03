@@ -4,13 +4,17 @@ Este arquivo define o que é aceito em cada campo. O validador e o gerador
 da API usam estas regras.
 """
 
+import copy
+import json
 import re
+import unicodedata
 from datetime import date
 from pathlib import Path
 
 import yaml
 
 PASTA_JOGOS = Path(__file__).resolve().parent.parent / "dados" / "jogos"
+ARQUIVO_STEAM = Path(__file__).resolve().parent.parent / "dados" / "steam" / "importados.json"
 
 TIPOS = {"oficial", "fa"}
 COMPONENTES = {"texto", "legendas", "dublagem", "texturas"}
@@ -66,7 +70,7 @@ def validar_jogo(caminho, jogo):
     jid = jogo.get("id")
     if not isinstance(jid, str) or not RE_ID.match(jid):
         erros.append("'id' deve usar só letras minúsculas, números e hífen (ex.: god-of-war-2018)")
-    elif caminho.stem != jid:
+    elif caminho is not None and caminho.stem != jid:
         erros.append(f"o nome do arquivo deve ser '{jid}.yaml'")
 
     if not isinstance(jogo.get("titulo"), str) or not jogo["titulo"].strip():
@@ -147,3 +151,125 @@ def validar_traducao(t):
         erros.append("'descontinuada_em' só vale com status 'descontinuada'")
 
     return erros
+
+
+# ---------- Nomes ----------
+
+def normalizar_nome(nome):
+    """Minúsculo, sem acentos, sem ™ ® ©, sem apóstrofos e sem pontuação.
+
+    É a mesma regra que os apps usam para comparar nomes.
+    """
+    texto = unicodedata.normalize("NFD", (nome or "").lower())
+    texto = "".join(c for c in texto if unicodedata.category(c) != "Mn")
+    texto = re.sub(r"[™®©]", "", texto)
+    texto = re.sub(r"['’‘`´]", "", texto)
+    texto = re.sub(r"[^\w]+|_", " ", texto)
+    return re.sub(r" +", " ", texto).strip()
+
+
+def criar_id(titulo):
+    """"Marvel's Spider-Man" → "marvels-spider-man"."""
+    texto = unicodedata.normalize("NFKD", re.sub(r"[™®©]", "", titulo).lower())
+    texto = "".join(c for c in texto if not unicodedata.combining(c))
+    texto = re.sub(r"['’‘`´]", "", texto)
+    return re.sub(r"[^a-z0-9]+", "-", texto).strip("-") or "jogo"
+
+
+# ---------- Jogos importados da Steam ----------
+
+def carregar_importados():
+    """Lê dados/steam/importados.json (gerado por importar_steam.py), se existir."""
+    if not ARQUIVO_STEAM.exists():
+        return None
+    with open(ARQUIVO_STEAM, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def juntar_importados(jogos, importados):
+    """Junta os jogos importados da Steam aos jogos feitos à mão.
+
+    jogos: lista de jogos (como lidos dos arquivos YAML).
+    Regras:
+      - O jogo da Steam é ligado a um jogo existente pelo ID da Steam ou, se o
+        existente não tiver ID da Steam, pelo nome (título ou nome alternativo).
+      - Os dados feitos à mão têm prioridade: se o jogo já tem tradução oficial
+        de PC, a da Steam não é adicionada.
+      - Senão, vira um jogo novo.
+    Devolve (lista nova, quantos foram ligados a jogos existentes, quantos são novos).
+    """
+    jogos = [copy.deepcopy(j) for j in jogos]
+    if not importados:
+        return jogos, 0, 0
+
+    por_steam = {}
+    por_nome = {}
+    ids_usados = set()
+
+    def registrar(j):
+        ids_usados.add(j["id"])
+        steam = (j.get("ids") or {}).get("steam")
+        if steam:
+            por_steam.setdefault(steam, j)
+        for nome in [j["titulo"]] + list(j.get("nomes_alternativos") or []):
+            por_nome.setdefault(normalizar_nome(nome), j)
+
+    for j in jogos:
+        registrar(j)
+
+    verificado_em = importados.get("verificado_em")
+    ligados = novos = 0
+    for imp in importados.get("jogos", []):
+        appid = imp["appid"]
+        traducao = {
+            "tipo": "oficial",
+            "componentes": list(imp["componentes"]),
+            "plataformas": ["pc"],
+            "estagio": "completa",
+            "status": "lancada",
+            "link": f"https://store.steampowered.com/app/{appid}/",
+            "fonte": "steam",
+            "verificado_em": verificado_em,
+        }
+
+        alvo = por_steam.get(appid)
+        if alvo is None:
+            candidato = por_nome.get(normalizar_nome(imp["titulo"]))
+            # Mesmo nome, mas outro ID da Steam: é outro jogo (ex.: remake).
+            if candidato is not None and (candidato.get("ids") or {}).get("steam") in (None, appid):
+                alvo = candidato
+
+        if alvo is not None:
+            ids = alvo.setdefault("ids", {}) or {}
+            alvo["ids"] = ids
+            if "steam" not in ids:
+                ids["steam"] = appid
+                por_steam[appid] = alvo
+            tem_pc_oficial = any(
+                t.get("tipo") == "oficial" and "pc" in (t.get("plataformas") or [])
+                for t in alvo["traducoes"]
+            )
+            if not tem_pc_oficial:
+                alvo["traducoes"].append(traducao)
+            ligados += 1
+        else:
+            titulo = imp["titulo"]
+            # Já existe outro jogo com esse nome (ex.: Resident Evil 4 de 2005 e o remake):
+            # põe o ano no título para os dois não ficarem iguais na lista.
+            if normalizar_nome(titulo) in por_nome and imp.get("ano"):
+                titulo = f"{titulo} ({imp['ano']})"
+            jid = criar_id(titulo)
+            if jid in ids_usados:
+                jid = f"{jid}-{appid}"
+            novo = {
+                "id": jid,
+                "titulo": titulo,
+                "nomes_alternativos": [],
+                "ids": {"steam": appid},
+                "traducoes": [traducao],
+            }
+            jogos.append(novo)
+            registrar(novo)
+            novos += 1
+
+    return jogos, ligados, novos
