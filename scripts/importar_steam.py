@@ -74,10 +74,25 @@ def pedir(url, tentativas=5):
     raise RuntimeError("não deveria chegar aqui")
 
 
+# A busca da loja para de paginar antes do fim (cerca de 23 mil de ~37 mil jogos).
+# Por isso a lista é pedida em mais de uma ordem e os resultados são somados.
+# "Reviews_DESC" traz só jogos com avaliações e cabe inteira na paginação,
+# então cobre todos os jogos com o mínimo de avaliações.
+ORDENS = ["", "Reviews_DESC"]
+
+
 def buscar_appids(max_paginas=None):
     """Todos os jogos (não DLC) da loja com suporte a Português (Brasil)."""
     appids = []
     vistos = set()
+    for ordem in ORDENS:
+        antes = len(appids)
+        _buscar_em_ordem(ordem, appids, vistos, max_paginas)
+        print(f"Ordem '{ordem or 'padrão'}': {len(appids) - antes} jogos novos (total {len(appids)}).", flush=True)
+    return appids
+
+
+def _buscar_em_ordem(ordem, appids, vistos, max_paginas=None):
     inicio = 0
     total = None
     pagina = 0
@@ -92,25 +107,27 @@ def buscar_appids(max_paginas=None):
             "cc": "us",
             "l": "english",
         }
+        if ordem:
+            params["sort_by"] = ordem
         dados = json.loads(pedir(URL_BUSCA + "?" + urllib.parse.urlencode(params)))
         if total is None:
             total = int(dados.get("total_count") or 0)
-            print(f"A loja informa {total} jogos com PT-BR.", flush=True)
-        novos = 0
-        for appid in RE_APPID.findall(dados.get("results_html", "")):
+            print(f"A loja informa {total} jogos com PT-BR (ordem '{ordem or 'padrão'}').", flush=True)
+        # Na segunda ordem, quase todos já foram vistos; por isso o fim da lista
+        # é uma página vazia, e não uma página sem jogos novos.
+        encontrados = RE_APPID.findall(dados.get("results_html", ""))
+        for appid in encontrados:
             appid = int(appid)
             if appid not in vistos:
                 vistos.add(appid)
                 appids.append(appid)
-                novos += 1
         pagina += 1
         inicio += POR_PAGINA
         if pagina % 20 == 0:
             print(f"  {len(appids)} jogos listados…", flush=True)
-        if novos == 0 or inicio >= total or (max_paginas and pagina >= max_paginas):
+        if not encontrados or inicio >= total or (max_paginas and pagina >= max_paginas):
             break
         time.sleep(PAUSA)
-    return appids
 
 
 def pedir_itens(appids):

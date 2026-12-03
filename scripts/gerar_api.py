@@ -93,6 +93,7 @@ def main():
         {
             "id": j["id"],
             "titulo": j["titulo"],
+            "ano": j["ano"],
             "nomes_alternativos": j["nomes_alternativos"],
             "ids": j["ids"],
             "resumo": j["resumo"],

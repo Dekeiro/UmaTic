@@ -196,7 +196,7 @@ def juntar_importados(jogos, importados):
     jogos: lista de jogos (como lidos dos arquivos YAML).
     Regras:
       - O jogo da Steam é ligado a um jogo existente pelo ID da Steam ou, se o
-        existente não tiver ID da Steam, pelo nome (título ou nome alternativo).
+        existente não tiver ID da Steam, pelo título (não pelos nomes alternativos).
       - Os dados feitos à mão têm prioridade: se o jogo já tem tradução oficial
         de PC, a da Steam não é adicionada.
       - Senão, vira um jogo novo.
@@ -207,7 +207,7 @@ def juntar_importados(jogos, importados):
         return jogos, 0, 0
 
     por_steam = {}
-    por_nome = {}
+    por_titulo = {}
     ids_usados = set()
 
     def registrar(j):
@@ -215,8 +215,10 @@ def juntar_importados(jogos, importados):
         steam = (j.get("ids") or {}).get("steam")
         if steam:
             por_steam.setdefault(steam, j)
-        for nome in [j["titulo"]] + list(j.get("nomes_alternativos") or []):
-            por_nome.setdefault(normalizar_nome(nome), j)
+        # Só o título oficial liga jogos. Os nomes alternativos servem para a
+        # busca nos apps, não para dizer que dois jogos são o mesmo
+        # (ex.: "Final Fantasy II" do SNES não é o Final Fantasy II da Steam).
+        por_titulo.setdefault(normalizar_nome(j["titulo"]), j)
 
     for j in jogos:
         registrar(j)
@@ -225,6 +227,7 @@ def juntar_importados(jogos, importados):
     ligados = novos = 0
     for imp in importados.get("jogos", []):
         appid = imp["appid"]
+        ano_imp = imp.get("ano")
         traducao = {
             "tipo": "oficial",
             "componentes": list(imp["componentes"]),
@@ -238,12 +241,12 @@ def juntar_importados(jogos, importados):
 
         alvo = por_steam.get(appid)
         if alvo is None:
-            candidato = por_nome.get(normalizar_nome(imp["titulo"]))
+            candidato = por_titulo.get(normalizar_nome(imp["titulo"]))
             # Mesmo nome, mas outro ID da Steam: é outro jogo (ex.: remake).
             if candidato is not None and (candidato.get("ids") or {}).get("steam") in (None, appid):
                 # Mesmo nome, mas anos diferentes: também é outro jogo
                 # (ex.: Riven de 1997 e o remake de 2024).
-                ano_alvo, ano_imp = candidato.get("ano"), imp.get("ano")
+                ano_alvo = candidato.get("ano")
                 if not (ano_alvo and ano_imp and abs(ano_alvo - ano_imp) > 1):
                     alvo = candidato
 
@@ -253,6 +256,8 @@ def juntar_importados(jogos, importados):
             if "steam" not in ids:
                 ids["steam"] = appid
                 por_steam[appid] = alvo
+            if not alvo.get("ano") and ano_imp:
+                alvo["ano"] = ano_imp
             # Só a tradução oficial de PC já conferida tem prioridade. Uma vinda de
             # lista da comunidade (sem verificado_em) não esconde o dado da Steam.
             tem_pc_oficial = any(
@@ -264,17 +269,16 @@ def juntar_importados(jogos, importados):
                 alvo["traducoes"].append(traducao)
             ligados += 1
         else:
+            # Jogos de mesmo nome (ex.: Resident Evil 4 de 2005 e o remake de 2023)
+            # ficam com o mesmo título e se diferenciam pelo campo "ano".
             titulo = imp["titulo"]
-            # Já existe outro jogo com esse nome (ex.: Resident Evil 4 de 2005 e o remake):
-            # põe o ano no título para os dois não ficarem iguais na lista.
-            if normalizar_nome(titulo) in por_nome and imp.get("ano"):
-                titulo = f"{titulo} ({imp['ano']})"
             jid = criar_id(titulo)
             if jid in ids_usados:
-                jid = f"{jid}-{appid}"
+                jid = f"{jid}-{ano_imp}" if ano_imp and f"{jid}-{ano_imp}" not in ids_usados else f"{jid}-{appid}"
             novo = {
                 "id": jid,
                 "titulo": titulo,
+                "ano": ano_imp,
                 "nomes_alternativos": [],
                 "ids": {"steam": appid},
                 "traducoes": [traducao],
