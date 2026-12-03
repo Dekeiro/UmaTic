@@ -22,7 +22,6 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-import urllib.robotparser
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -36,19 +35,63 @@ PAUSA = 2.0
 _robots = {}
 
 
+def _regras_robots(linhas):
+    """Lê o robots.txt e devolve as regras (allow/disallow) do grupo "*" ou do nosso robô."""
+    grupos, atuais, regras_grupo, lendo_agentes = [], [], [], False
+    for linha in linhas:
+        linha = linha.split("#", 1)[0].strip()
+        if ":" not in linha:
+            continue
+        chave, valor = (x.strip() for x in linha.split(":", 1))
+        chave = chave.lower()
+        if chave == "user-agent":
+            if not lendo_agentes:
+                atuais, regras_grupo = [], []
+                grupos.append((atuais, regras_grupo))
+            atuais.append(valor.lower())
+            lendo_agentes = True
+        elif chave in ("allow", "disallow"):
+            lendo_agentes = False
+            if grupos:
+                regras_grupo.append((chave, valor))
+    nome = USER_AGENT.split("/")[0].lower()
+    for agentes, regras in grupos:
+        if any(a != "*" and a in nome for a in agentes):
+            return regras
+    return [r for agentes, regras in grupos if "*" in agentes for r in regras]
+
+
+def _casa(padrao, caminho):
+    exp = re.escape(padrao).replace(r"\*", ".*")
+    if exp.endswith(r"\$"):
+        exp = exp[:-2] + "$"
+    return re.match(exp, caminho) is not None
+
+
 def permitido(url):
+    """Segue o padrão do robots.txt (RFC 9309): vale a regra mais específica
+    (o caminho mais longo); em empate, Allow vence."""
     p = urllib.parse.urlparse(url)
     base = f"{p.scheme}://{p.netloc}"
     if base not in _robots:
-        rp = urllib.robotparser.RobotFileParser()
         try:
             req = urllib.request.Request(base + "/robots.txt", headers={"User-Agent": USER_AGENT})
             with urllib.request.urlopen(req, timeout=30) as r:
-                rp.parse(r.read().decode("utf-8", "replace").splitlines())
+                _robots[base] = _regras_robots(r.read().decode("utf-8", "replace").splitlines())
         except Exception:
-            rp.parse([])  # sem robots.txt: tudo permitido
-        _robots[base] = rp
-    return _robots[base].can_fetch(USER_AGENT, url)
+            _robots[base] = []  # sem robots.txt: tudo permitido
+    caminho = p.path or "/"
+    if p.query:
+        caminho += "?" + p.query
+    melhor = None
+    for tipo, padrao in _robots[base]:
+        if not padrao:
+            continue  # "Disallow:" vazio não bloqueia nada
+        if _casa(padrao, caminho):
+            chave = (len(padrao), tipo == "allow")
+            if melhor is None or chave > melhor[0]:
+                melhor = (chave, tipo)
+    return melhor is None or melhor[1] == "allow"
 
 
 def pedir(url, tentativas=3, dados_post=None):

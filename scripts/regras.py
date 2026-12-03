@@ -332,6 +332,28 @@ def _data_formatada(iso):
     return f"{d}/{m}/{a}"
 
 
+_ROMANOS = re.compile(r"^(?=[IVXLC]+$)M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$")
+_SIGLAS = {"HD", "DX", "3D", "2D", "VR", "RPG", "GTA", "WWE", "UFC", "NBA", "NFL", "FIFA", "PES", "LEGO",
+           "DLC", "EX", "ZX", "XL", "II", "III", "IV", "PC", "PS1", "PS2", "PS3", "PS4", "N64", "GBA", "DS", "3DS"}
+
+
+def arrumar_maiusculas(titulo):
+    """"BATEN KAITOS 1/2 HD REMASTER" -> "Baten Kaitos 1/2 HD Remaster".
+    Só mexe em títulos escritos inteiros em maiúsculas."""
+    letras = [c for c in titulo if c.isalpha()]
+    if not letras or not all(c.isupper() for c in letras):
+        return titulo
+    def palavra(w):
+        nucleo = re.sub(r"[^\w]", "", w)
+        if nucleo.upper() in _SIGLAS or _ROMANOS.match(nucleo) or any(c.isdigit() for c in nucleo):
+            return w
+        return w[:1] + w[1:].lower() if len(w) > 1 else w
+    return " ".join(palavra(w) for w in titulo.split(" "))
+
+
+_EQUIPE_VAZIA = {"", "nenhum", "nenhuma", "???", "-", "n/a", "desconhecido", "desconhecida"}
+
+
 def juntar_fas(jogos, coletados):
     """Junta as traduções de fã coletadas aos jogos do catálogo.
 
@@ -354,6 +376,10 @@ def juntar_fas(jogos, coletados):
         for r in regs:
             if not r.get("titulo") or not r.get("plataformas"):
                 continue
+            r = dict(r)
+            r["titulo"] = arrumar_maiusculas(r["titulo"].strip())
+            if (r.get("equipe") or "").strip().lower() in _EQUIPE_VAZIA:
+                r["equipe"] = None
             nome = normalizar_nome(r["titulo"])
             for g in grupos:
                 if g[0] != nome:
@@ -403,7 +429,7 @@ def juntar_fas(jogos, coletados):
 
         notas = []
         if any(r.get("ia") for r in regs):
-            notas.append("Feita com inteligência artificial, segundo a página da tradução.")
+            notas.append("A página da tradução informa uso de inteligência artificial.")
         if any(r.get("equipe_deduzida") for r in regs if r.get("equipe") == p.get("equipe")):
             notas.append("Equipe deduzida do endereço da página, não escrita nela.")
         apoio = primeiro("apoiadores")
