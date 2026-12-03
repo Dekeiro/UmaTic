@@ -54,6 +54,7 @@ def permitido(url):
 def pedir(url, tentativas=3):
     if not permitido(url):
         raise PermissionError(f"robots.txt não permite: {url}")
+    ultimo = None
     for i in range(tentativas):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "pt-BR"})
@@ -64,12 +65,12 @@ def pedir(url, tentativas=3):
         except urllib.error.HTTPError as e:
             if e.code in (404, 410):
                 raise
-            espera = 10 * (i + 1)
-        except Exception:
-            espera = 10 * (i + 1)
+            ultimo = e
+        except Exception as e:
+            ultimo = e
         if i < tentativas - 1:
-            time.sleep(espera)
-    raise RuntimeError(f"falhou depois de {tentativas} tentativas: {url}")
+            time.sleep(10 * (i + 1))
+    raise RuntimeError(f"falhou depois de {tentativas} tentativas: {url} ({ultimo!r})")
 
 
 def texto(h):
@@ -172,10 +173,14 @@ RE_IA = re.compile(
 RE_NEGA = re.compile(r"(sem|n[ãa]o|nenhuma?|zero)\W+(\w+\W+){0,3}$", re.IGNORECASE)
 
 
-def feita_com_ia(txt):
+TRECHOS_IA = []
+
+
+def feita_com_ia(txt, onde=""):
     for m in RE_IA.finditer(txt or ""):
         antes = txt[max(0, m.start() - 40):m.start()]
         if not RE_NEGA.search(antes):
+            TRECHOS_IA.append(f"{onde}: ...{txt[max(0, m.start() - 60):m.end() + 40]}...".replace("\n", " "))
             return True
     return False
 
@@ -281,7 +286,7 @@ def coletar_joao13(limite=None):
                 versao=versao, lancamento=lanc or p["date"][:10],
                 componentes=componentes_de(perc, titulo_post),
                 estagio=estagio_de(perc, titulo_post, versao or ""),
-                progresso=perc.get("textos"), baseada_em=baseada, ia=feita_com_ia(txt),
+                progresso=perc.get("textos"), baseada_em=baseada, ia=feita_com_ia(txt, p["link"]),
             ))
         if total_paginas is None:
             log(f"joao13: página {pagina}…")
@@ -342,7 +347,7 @@ def coletar_brgames(limite=None):
             fonte="brgames.org", link=link, titulo=nome_limpo, ano=ano(campo(txt, "Lançamento")),
             plataformas=plats, equipe=equipe, equipe_deduzida=deduzida, versao=versao,
             componentes=comp, estagio="parcial" if prog is not None and prog < 100 else "completa",
-            progresso=prog, ia=feita_com_ia(nota),
+            progresso=prog, ia=feita_com_ia(nota, link),
         ))
         if i % 100 == 0:
             log(f"  brgames: {i}/{len(links)}")
@@ -397,7 +402,7 @@ def coletar_hnnewgames(limite=None):
             equipe=", ".join(nomes) if nomes else "HNNEWGAMES", versao=m.group(2),
             lancamento=e["published"]["$t"][:10],
             componentes=componentes_de(perc, titulo_post), estagio=estagio_de(perc, titulo_post, m.group(2)),
-            progresso=perc.get("textos"), ia=feita_com_ia(txt), site_do_grupo=True,
+            progresso=perc.get("textos"), ia=feita_com_ia(txt, link), site_do_grupo=True,
         ))
     return regs
 
@@ -426,7 +431,7 @@ def coletar_centraldetraducoes(limite=None):
             plataformas=plats, equipe="Central de Traduções", versao=campo(txt, "Versão"),
             lancamento=data_br(campo(txt, "Lançamento")) or e["published"]["$t"][:10],
             componentes=comp, estagio=estagio_de({}, titulo_post, campo(txt, "Versão") or ""),
-            baseada_em=baseada, ia=feita_com_ia(txt), site_do_grupo=True,
+            baseada_em=baseada, ia=feita_com_ia(txt, link), site_do_grupo=True,
         ))
     return regs
 
@@ -457,7 +462,7 @@ def coletar_jumpman(limite=None):
             equipe="JumpmanClub Brasil", versao=v.group(1) if v else None,
             lancamento=pub.group(1)[:10] if pub else None,
             componentes=componentes_de(perc, titulo_post), estagio=estagio_de(perc, titulo_post),
-            progresso=perc.get("textos"), ia=feita_com_ia(txt), site_do_grupo=True,
+            progresso=perc.get("textos"), ia=feita_com_ia(txt, link), site_do_grupo=True,
         ))
     return regs
 
@@ -470,8 +475,10 @@ def coletar_pkg(limite=None):
             mapa = pedir(f"https://pkgtraducoes.com.br/traducoes-sitemap{n}.xml")
         except Exception:
             break
-        links += [l for l in re.findall(r"<loc>(https://pkgtraducoes\.com\.br/traducoes/[^<]+)</loc>", mapa)]
-    links = list(dict.fromkeys(links))
+        achados = re.findall(r"<loc>\s*(https://pkgtraducoes\.com\.br/traducoes/[^<\s]+)\s*</loc>", mapa)
+        log(f"  pkg: sitemap {n} com {len(achados)} links")
+        links += achados
+    links = [l for l in dict.fromkeys(links) if l.rstrip("/") != "https://pkgtraducoes.com.br/traducoes"]
     log(f"pkg: {len(links)} páginas de tradução")
     for i, link in enumerate(links[: limite or None]):
         try:
@@ -479,35 +486,43 @@ def coletar_pkg(limite=None):
         except Exception as e:
             log(f"  pulei {link}: {e}")
             continue
-        txt = texto(h)
-        tt = re.search(r"<title>([^<]+)</title>", h)
-        nome = html.unescape(tt.group(1)).rsplit(" - Traduções PKG", 1)[0].strip() if tt else None
-        if not nome:
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S)
+        nome = html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip() if h1 else None
+        tags = re.search(r'class="pkg-single-tags">(.*?)</div>', h, re.S)
+        spans = [html.unescape(re.sub(r"<[^>]+>", "", x)).strip() for x in re.findall(r"<span>(.*?)</span>", tags.group(1) if tags else "", re.S)]
+        lanc = origem = None
+        plats_txt = []
+        for sp in spans:
+            if re.match(r"LAN[ÇC]AMENTO", sp, re.I):
+                lanc = data_br(sp)
+            elif re.match(r"ORIGEM", sp, re.I):
+                origem = sp.split("·", 1)[-1].strip()
+            else:
+                plats_txt.append(sp)
+        plats = plataformas(", ".join(plats_txt))
+        if not nome or not plats:
             continue
         nome = re.sub(r"\s*\((?:PC|SWITCH|PC E SWITCH|PC STEAM)[^)]*\)", "", nome, flags=re.I).strip()
-        lanc = re.search(r"LAN[ÇC]AMENTO\s*·\s*(\d{2}/\d{2}/\d{4})", txt)
-        origem = re.search(r"ORIGEM\s*·\s*([^\n]+?)(?=Nintendo|PC\b|PlayStation|Xbox|\n|$)", txt)
-        bloco = re.search(r"ORIGEM\s*·[^\n]*", txt)
-        plats = plataformas(", ".join(re.findall(r"(Nintendo Switch 2|Nintendo Switch|PC|PlayStation \d|Xbox[^\n,]*?)(?=Nintendo|PC|PlayStation|Xbox|\n|$)", bloco.group(0) if bloco else "")))
-        if not plats:
-            continue
-        status = re.search(r"(?is)STATUS DA TRADU[ÇC][ÃA]O\s*(.+?)(?:◆|ATEN[ÇC][ÃA]O|ÚLTIMAS)", txt)
         perc = {}
-        for k, v in re.findall(r"(Tradu[çc][ãa]o|Revis[ãa]o|Texturas|Dublagem)\s*(\d{1,3})%", status.group(1) if status else ""):
-            perc[k.lower()] = int(v)
+        for k, v in re.findall(r"<b>([^<]+)</b>\s*<strong>\s*(\d{1,3})%\s*</strong>", h):
+            perc[html.unescape(k).strip().lower()] = int(v)
+        txt = texto(h)
         apoio = None
-        if "EXCLUSIVO PARA PATRONOS" in txt:
-            quando = re.search(r"p[úu]blica em (\d{2}/\d{2}/\d{4})", txt)
+        if "EXCLUSIVO PARA PATRONOS" in txt.upper():
+            quando = re.search(r"p[úu]blica em\s*(\d{2}/\d{2}/\d{4})", txt)
             apoio = data_br(quando.group(1)) if quando else "sim"
         comp = componentes_de(perc, nome)
-        if "texturas" in perc and perc["texturas"] > 0 and "texturas" not in comp:
+        if perc.get("texturas", 0) > 0 and "texturas" not in comp:
             comp.append("texturas")
+        dub = re.search(r"(?i)\bCOM DUBLAGEM\b|dublagem\s*\d{1,3}%", txt)
+        if dub and "dublagem" not in comp:
+            comp.append("dublagem")
+        trad = perc.get("tradução", perc.get("traducao"))
         regs.append(registro(
             fonte="pkgtraducoes.com.br", link=link, titulo=nome, plataformas=plats,
-            equipe=(origem.group(1).strip() if origem else None) or "PKG Traduções",
-            lancamento=data_br(lanc.group(1)) if lanc else None, componentes=comp,
-            estagio=estagio_de({"tradução": perc.get("tradução", perc.get("traducao", 100))}, nome),
-            progresso=perc.get("tradução"), apoiadores=apoio, ia=feita_com_ia(txt), site_do_grupo=True,
+            equipe=origem or "PKG Traduções", lancamento=lanc, componentes=comp,
+            estagio=estagio_de({"tradução": trad} if trad is not None else {}, nome),
+            progresso=trad, apoiadores=apoio, ia=feita_com_ia(txt, link), site_do_grupo=True,
         ))
         if i % 100 == 0:
             log(f"  pkg: {i}/{len(links)}")
@@ -550,12 +565,18 @@ def main():
             continue
         por_fonte[nome] = regs
         log(f"{nome}: {len(regs)} traduções ({sum(r['ia'] for r in regs)} com IA)")
+        for r in regs[:3]:
+            log("  exemplo: " + json.dumps(r, ensure_ascii=False))
 
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     SAIDA.write_text(json.dumps({
         "coletado_em": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "por_fonte": por_fonte,
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if TRECHOS_IA:
+        log(f"Trechos que marcaram IA ({len(TRECHOS_IA)}):")
+        for t in TRECHOS_IA[:60]:
+            log("  " + t)
     total = sum(len(v) for v in por_fonte.values())
     log(f"Total: {total} registros em {SAIDA}")
     return 1 if falhas and len(falhas) == len(args.fontes.split(",")) else 0
