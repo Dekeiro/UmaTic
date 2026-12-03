@@ -442,6 +442,10 @@ def juntar_fas(jogos, coletados):
             return None
 
         notas = []
+        for r in regs:
+            for n in r.get("notas") or []:
+                if n not in notas:
+                    notas.append(n)
         if any(r.get("ia") for r in regs):
             notas.append("A página da tradução informa uso de inteligência artificial.")
         if any(r.get("equipe_deduzida") for r in regs if r.get("equipe") == p.get("equipe")):

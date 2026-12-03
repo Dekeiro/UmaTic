@@ -234,6 +234,31 @@ def feita_com_ia(txt, onde=""):
     return False
 
 
+RE_PTPT = re.compile(r"dublage(m|ns)[^.\n]{0,60}(portugal|pt-pt|europeu|europeia|lusitan|de portugal)"
+                     r"|(portugal|pt-pt|europeu|europeia)[^.\n]{0,40}dublage(m|ns)", re.I)
+RE_ADAPTA = re.compile(r"(?i)adapta[çc][ãa]o (?:feita )?(?:pel[oa]s? [^,.]{1,60}, )?(d[ao]s? (?:tradu[çc][ãa]o|dublage(?:m|ns)|textos?)[^.\n]*?oficia(?:l|is)[^.\n]{0,80})")
+RE_PORTADA = re.compile(r"(?i)(tradu[çc][ãa]o|dublage(?:m|ns)) (?:oficial )?portad[ao]s?(?: \\w+)? d[aoe] (?:vers[ãa]o (?:de |do |da )?)?([\w .\-]{2,40}?)(?=[.,;\n(]| para | e )")
+RE_CORRECAO = re.compile(r"(?i)\bcorre[çc][ãa]o d[ao]s? (?:erros d[ao] )?tradu[çc][ãa]o oficial|corrige (?:os )?erros da tradu[çc][ãa]o oficial")
+
+
+def detalhes_de_port(txt):
+    """Ports de tradução/dublagem oficial, correções e dublagem de Portugal.
+    Devolve (baseada_em, [notas])."""
+    baseada, notas = None, []
+    m = RE_ADAPTA.search(txt or "")
+    if m:
+        baseada = re.sub(r"^d[ao]s? ", "", m.group(1)).strip(" .")
+    else:
+        m = RE_PORTADA.search(txt or "")
+        if m:
+            baseada = f"{m.group(1).lower()} oficial portada da versão de {m.group(2).strip()}"
+    if RE_CORRECAO.search(txt or ""):
+        notas.append("Correção da tradução oficial.")
+    if RE_PTPT.search(txt or ""):
+        notas.append("A dublagem é a de Portugal (PT-PT).")
+    return baseada, notas
+
+
 def percentuais(txt):
     """{'textos': 100, 'dublagem': 50, ...} a partir de linhas 'Textos: 100%'."""
     p = {}
@@ -276,6 +301,7 @@ def registro(**kw):
         "equipe": None, "equipe_deduzida": False, "versao": None, "lancamento": None,
         "componentes": ["texto"], "estagio": "completa", "baseada_em": None,
         "progresso": None, "ia": False, "apoiadores": None, "site_do_grupo": False,
+        "notas": [],
     }
     base.update(kw)
     return base
@@ -324,8 +350,9 @@ def coletar_joao13(limite=None):
             autor = re.search(r"(?is)TRADUTORES RESPONS[ÁA]VEIS:\s*\n\s*Autor\s*:\s*(.+?)\n", txt)
             autor = autor.group(1).strip() if autor else None
             equipe = grupo or (adapt.group(1).strip() if adapt else None) or autor
-            baseada = None
-            if autor and autor.lower().startswith("oficial") and adapt:
+            descricao = txt.split("ESPECIFICAÇÕES", 1)[0]
+            baseada, notas = detalhes_de_port(descricao + "\n" + (re.search(r"(?is)OBSERVA[ÇC][ÕO]ES:(.*)$", txt).group(1) if "OBSERVA" in txt.upper() else ""))
+            if not baseada and autor and autor.lower().startswith("oficial") and adapt:
                 baseada = "tradução oficial de outra versão do jogo"
             estado = re.search(r"(?is)ESTADO DA TRADU[ÇC][ÃA]O:\s*\n(.+?)\n(?:[A-ZÀ-Ú ]{5,}:)", txt)
             perc = percentuais(estado.group(1) if estado else "")
@@ -335,7 +362,7 @@ def coletar_joao13(limite=None):
                 versao=versao, lancamento=lanc or p["date"][:10],
                 componentes=componentes_de(perc, titulo_post),
                 estagio=estagio_de(perc, titulo_post, versao or ""),
-                progresso=perc.get("textos"), baseada_em=baseada, ia=feita_com_ia(txt, p["link"]),
+                progresso=perc.get("textos"), baseada_em=baseada, ia=feita_com_ia(txt, p["link"]), notas=notas,
             ))
         if total_paginas is None:
             log(f"joao13: página {pagina}…")
@@ -443,6 +470,7 @@ def coletar_hnnewgames(limite=None):
                         n = n.strip()
                         if n and n not in nomes:
                             nomes.append(n)
+        baseada, notas = detalhes_de_port(txt)
         status = re.search(r"(?is)Status da Tradu[çc][ãa]o\s*\n(.+?)\n(?:Equipe|Imagens|Link)", txt)
         perc = percentuais(status.group(1) if status else "")
         regs.append(registro(
@@ -452,6 +480,7 @@ def coletar_hnnewgames(limite=None):
             lancamento=e["published"]["$t"][:10],
             componentes=componentes_de(perc, titulo_post), estagio=estagio_de(perc, titulo_post, m.group(2)),
             progresso=perc.get("textos"), ia=feita_com_ia(txt, link), site_do_grupo=True,
+            baseada_em=baseada, notas=notas,
         ))
     return regs
 
@@ -474,13 +503,15 @@ def coletar_centraldetraducoes(limite=None):
         if re.search(r"texturas? (tamb[ée]m )?(foram )?traduzid", txt, re.I) and "texturas" not in comp and "texto" in comp:
             comp.append("texturas")
         dublador = campo(txt, r"Dublador\(es\)")
-        baseada = "dublagem oficial de outra versão do jogo" if dublador and "oficial" in dublador.lower() else None
+        baseada, notas = detalhes_de_port(txt)
+        if not baseada and dublador and "oficial" in dublador.lower():
+            baseada = "dublagem oficial de outra versão do jogo"
         regs.append(registro(
             fonte="centraldetraducoes.net.br", link=link, titulo=m.group(2).strip(),
             plataformas=plats, equipe="Central de Traduções", versao=campo(txt, "Versão"),
             lancamento=data_br(campo(txt, "Lançamento")) or e["published"]["$t"][:10],
             componentes=comp, estagio=estagio_de({}, titulo_post, campo(txt, "Versão") or ""),
-            baseada_em=baseada, ia=feita_com_ia(txt, link), site_do_grupo=True,
+            baseada_em=baseada, ia=feita_com_ia(txt, link), site_do_grupo=True, notas=notas,
         ))
     return regs
 
