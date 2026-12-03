@@ -51,19 +51,20 @@ def permitido(url):
     return _robots[base].can_fetch(USER_AGENT, url)
 
 
-def pedir(url, tentativas=3):
+def pedir(url, tentativas=3, dados_post=None):
     if not permitido(url):
         raise PermissionError(f"robots.txt não permite: {url}")
     ultimo = None
+    corpo = urllib.parse.urlencode(dados_post).encode() if dados_post else None
     for i in range(tentativas):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "pt-BR"})
+            req = urllib.request.Request(url, data=corpo, headers={"User-Agent": USER_AGENT, "Accept-Language": "pt-BR"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 dados = r.read().decode("utf-8", "replace")
             time.sleep(PAUSA)
             return dados
         except urllib.error.HTTPError as e:
-            if e.code in (404, 410):
+            if e.code in (400, 404, 410):  # pedido inválido ou página inexistente: não adianta repetir
                 raise
             ultimo = e
             if e.code == 429:  # o site pediu para ir mais devagar
@@ -483,6 +484,25 @@ def coletar_pkg(limite=None):
         achados = re.findall(r"<loc>\s*(https://pkgtraducoes\.com\.br/traducoes/[^<\s]+)\s*</loc>", mapa)
         log(f"  pkg: sitemap {n} com {len(achados)} links")
         links += achados
+    # O sitemap não lista todo o catálogo; o botão "Carregar mais" do site lista.
+    try:
+        home = pedir("https://pkgtraducoes.com.br/")
+        nonce = re.search(r'pkgDesignAjax\s*=\s*\{[^}]*"nonce"\s*:\s*"([0-9a-f]+)"', home)
+        pagina = 1
+        while nonce and pagina < 100:
+            r = json.loads(pedir("https://pkgtraducoes.com.br/wp-admin/admin-ajax.php", dados_post={
+                "action": "pkg_design_translation_catalog", "nonce": nonce.group(1), "page": pagina,
+                "origin": "", "access": "", "audio": "", "search": "",
+            }))
+            h = ((r or {}).get("data") or {}).get("html") or ""
+            novos = [l.replace("\\/", "/") for l in re.findall(r'href="(https:(?:\\?/){2}pkgtraducoes\.com\.br(?:\\?/)traducoes(?:\\?/)[^"]+)"', h)]
+            if not h.strip() or not novos:  # página vazia: acabou o catálogo
+                break
+            links += [l for l in novos if l not in links]
+            pagina += 1
+        log(f"  pkg: catálogo completo com {len(set(links))} links")
+    except Exception as e:
+        log(f"  pkg: não consegui ler o catálogo completo ({e}); usando só o sitemap")
     links = [l for l in dict.fromkeys(links) if l.rstrip("/") != "https://pkgtraducoes.com.br/traducoes"]
     log(f"pkg: {len(links)} páginas de tradução")
     for i, link in enumerate(links[: limite or None]):
