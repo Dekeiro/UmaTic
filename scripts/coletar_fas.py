@@ -978,7 +978,7 @@ def coletar_tribogamer(limite=None):
             fonte="tribogamer.com", link=link, titulo=nome, plataformas=["pc"], equipe="Tribo Gamer",
             versao=campos.get("versão"), lancamento=data_br(campos.get("lançamento")),
             componentes=comp, site_do_grupo=True,
-            notas=["A tradução é distribuída por um instalador próprio do site; confira cada tela da instalação."],
+            notas=["Na Tribo Gamer, a tradução é distribuída por um instalador próprio do site; confira cada tela da instalação."],
         ))
         if i % 100 == 0:
             log(f"  tribogamer: {i}/{len(links)}")
