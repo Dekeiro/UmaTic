@@ -237,7 +237,7 @@ def feita_com_ia(txt, onde=""):
 RE_PTPT = re.compile(r"dublage(m|ns)[^.\n]{0,60}(portugal|pt-pt|europeu|europeia|lusitan|de portugal)"
                      r"|(portugal|pt-pt|europeu|europeia)[^.\n]{0,40}dublage(m|ns)", re.I)
 RE_ADAPTA = re.compile(r"(?i)adapta[çc][ãa]o (?:feita )?(?:pel[oa]s? [^,.]{1,60}, )?(d[ao]s? (?:tradu[çc][ãa]o|dublage(?:m|ns)|textos?)[^.\n]*?oficia(?:l|is)[^.\n]{0,80})")
-RE_PORTADA = re.compile(r"(?i)(tradu[çc][ãa]o|dublage(?:m|ns)) (?:oficial )?portad[ao]s?(?: \\w+)? d[aoe] (?:vers[ãa]o (?:de |do |da )?)?([\w .\-]{2,40}?)(?=[.,;\n(]| para | e )")
+RE_PORTADA = re.compile(r"(?i)(tradu[çc][ãa]o|dublage(?:m|ns)) (?:oficial )?portad[ao]s?(?: \w+)? d[aoe] (?:vers[ãa]o (?:de |do |da )?)?([\w .\-]{2,40}?)(?=[.,;\n(]| para | e )")
 RE_CORRECAO = re.compile(r"(?i)\bcorre[çc][ãa]o d[ao]s? (?:erros d[ao] )?tradu[çc][ãa]o oficial|corrige (?:os )?erros da tradu[çc][ãa]o oficial")
 
 
