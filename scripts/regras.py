@@ -370,30 +370,44 @@ def juntar_fas(jogos, coletados):
         return jogos, 0, 0
     coletado_em = coletados.get("coletado_em")
 
-    # 1) Agrupa os registros: mesmo jogo + mesma equipe.
-    grupos = []  # [(nome_norm, [registros])]
+    # 1) Agrupa os registros da mesma tradução. São a mesma tradução quando o
+    #    jogo é o mesmo e: a equipe é a mesma; ou uma das fontes não diz a equipe
+    #    e a plataforma bate; ou a data de lançamento (dia exato) e a plataforma batem.
+    grupos = []  # [{"nome", "regs", "plats", "equipes", "datas"}]
     for regs in coletados.get("por_fonte", {}).values():
         for r in regs:
             if not r.get("titulo") or not r.get("plataformas"):
                 continue
             r = dict(r)
             r["titulo"] = arrumar_maiusculas(r["titulo"].strip())
-            if (r.get("equipe") or "").strip().lower() in _EQUIPE_VAZIA:
-                r["equipe"] = None
+            equipe = re.sub(r"\s*\([^)]*\)", "", r.get("equipe") or "").strip(" ,")
+            r["equipe"] = None if equipe.lower() in _EQUIPE_VAZIA else equipe
             nome = normalizar_nome(r["titulo"])
+            plats = set(r["plataformas"])
+            data = r.get("lancamento") if r.get("lancamento") and len(r["lancamento"]) == 10 else None
+            alvo = None
             for g in grupos:
-                if g[0] != nome:
+                if g["nome"] != nome:
                     continue
-                outro = g[1][0]
-                if _mesma_equipe(r.get("equipe") or "", outro.get("equipe") or ""):
-                    g[1].append(r)
+                cruza = bool(plats & g["plats"])
+                if r["equipe"] and any(_mesma_equipe(r["equipe"], e) for e in g["equipes"]):
+                    alvo = g
+                elif cruza and (not r["equipe"] or not g["equipes"]):
+                    alvo = g
+                elif cruza and data and data in g["datas"]:
+                    alvo = g
+                if alvo:
                     break
-                # Fonte sem equipe: junta com a tradução da mesma plataforma.
-                if (not r.get("equipe") or not outro.get("equipe")) and set(r["plataformas"]) & set(outro["plataformas"]):
-                    g[1].append(r)
-                    break
-            else:
-                grupos.append((nome, [r]))
+            if alvo is None:
+                alvo = {"nome": nome, "regs": [], "plats": set(), "equipes": [], "datas": set()}
+                grupos.append(alvo)
+            alvo["regs"].append(r)
+            alvo["plats"] |= plats
+            if r["equipe"] and r["equipe"] not in alvo["equipes"]:
+                alvo["equipes"].append(r["equipe"])
+            if data:
+                alvo["datas"].add(data)
+    grupos = [(g["nome"], g["regs"]) for g in grupos]
 
     def ordem(r):
         if r.get("site_do_grupo"):
@@ -442,8 +456,13 @@ def juntar_fas(jogos, coletados):
             notas.append(f"Progresso informado: {p['progresso']}%.")
         outras = []
         for r in regs[1:]:
-            if r["link"] != p["link"] and r["fonte"] not in outras and r["fonte"] != p["fonte"]:
-                outras.append(r["fonte"])
+            if r["fonte"] == p["fonte"]:
+                continue
+            desc = r["fonte"]
+            if r.get("equipe") and p.get("equipe") and not _mesma_equipe(r["equipe"], p["equipe"]):
+                desc += f" (como {r['equipe']})"
+            if desc not in outras:
+                outras.append(desc)
         if outras:
             notas.append("Também listada em: " + ", ".join(outras) + ".")
         # Mesma fonte com páginas separadas por plataforma (ex.: PS3 e X360).
