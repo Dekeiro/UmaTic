@@ -66,6 +66,10 @@ def pedir(url, tentativas=3):
             if e.code in (404, 410):
                 raise
             ultimo = e
+            if e.code == 429:  # o site pediu para ir mais devagar
+                espera = int(e.headers.get("Retry-After") or 0) if str(e.headers.get("Retry-After") or "").isdigit() else 0
+                time.sleep(max(espera, 60 * (i + 1)))
+                continue
         except Exception as e:
             ultimo = e
         if i < tentativas - 1:
@@ -179,7 +183,8 @@ TRECHOS_IA = []
 def feita_com_ia(txt, onde=""):
     for m in RE_IA.finditer(txt or ""):
         antes = txt[max(0, m.start() - 40):m.start()]
-        if not RE_NEGA.search(antes):
+        # "sem IA", "não usamos IA", "o que antes era feito com IA" não contam.
+        if not RE_NEGA.search(antes) and not re.search(r"antes (era|usava|tinha)", txt[max(0, m.start() - 80):m.start()], re.I):
             TRECHOS_IA.append(f"{onde}: ...{txt[max(0, m.start() - 60):m.end() + 40]}...".replace("\n", " "))
             return True
     return False
@@ -496,7 +501,7 @@ def coletar_pkg(limite=None):
             if re.match(r"LAN[ÇC]AMENTO", sp, re.I):
                 lanc = data_br(sp)
             elif re.match(r"ORIGEM", sp, re.I):
-                origem = sp.split("·", 1)[-1].strip()
+                origem = re.sub(r"\s*·\s*PARCEIROS?\s*$", "", sp.split("·", 1)[-1].strip(), flags=re.I)
             else:
                 plats_txt.append(sp)
         plats = plataformas(", ".join(plats_txt))
