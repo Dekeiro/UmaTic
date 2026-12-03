@@ -733,6 +733,118 @@ def coletar_romhackers(limite=None):
     return regs
 
 
+def coletar_pstraduz(limite=None):
+    """PS Traduz (Blogger): as traduções ficam nas "Páginas" do blog."""
+    dados = json.loads(pedir("https://pstraduz.blogspot.com/feeds/pages/default?alt=json&max-results=150"))
+    regs = []
+    for e in dados["feed"].get("entry", [])[: limite or None]:
+        nome = e["title"]["$t"].strip()
+        txt = texto(e["content"]["$t"])
+        alvo = f"{nome}\n{txt}"
+        plats = []
+        if re.search(r"\bpsp\b", alvo, re.I):
+            plats.append("psp")
+        if re.search(r"\b(ps1|psx|psone|playstation 1)\b", alvo, re.I):
+            plats.append("ps1")
+        if re.search(r"\b(ps2|playstation 2)\b|\bS[CL][UE]S[_-]\d{3}\.\d{2}\b", alvo, re.I):
+            plats.append("ps2")
+        if not plats:
+            continue  # sem plataforma escrita: não dá para afirmar
+        link = next(l["href"] for l in e["link"] if l["rel"] == "alternate")
+        comp = ["texto"]
+        if re.search(r"dublage[mn][^.\n]{0,30}(portugu|pt-?br)|dublad[oa] em portugu", txt, re.I):
+            comp.append("dublagem")
+        baseada, notas = detalhes_de_port(txt)
+        regs.append(registro(
+            fonte="pstraduz.blogspot.com", link=link, titulo=arrumar_titulo(nome), plataformas=plats,
+            equipe="PS Traduz", lancamento=e["published"]["$t"][:10], componentes=comp,
+            estagio=estagio_de({}, nome), baseada_em=baseada, notas=notas,
+            ia=feita_com_ia(txt, link), site_do_grupo=True,
+        ))
+    return regs
+
+
+def coletar_triforce(limite=None):
+    """Triforce Heroes: lista única de traduções (sem página própria por tradução)."""
+    h = pedir("https://triforce-heroes.com.br/traducoes")
+    regs = []
+    mapa = {"switch": "switch", "pc": "pc", "3ds": "3ds", "wiiu": "wiiu", "wii-u": "wiiu", "wii": "wii",
+            "nds": "nds", "ds": "nds", "gamecube": "gamecube", "n64": "n64"}
+    for bloco in re.split(r"<img alt=", h)[1:]:
+        nome = re.search(r"<h3[^>]*>([^<]+)</h3>", bloco)
+        if not nome:
+            continue
+        nome = html.unescape(nome.group(1)).strip()
+        tipos = re.findall(r"/api/v1/download-translation/[^/]+/(translation|dubbing|dublagem)/([\w-]+)", bloco)
+        plats = []
+        for _, pl in tipos:
+            cod = mapa.get(pl.lower())
+            if cod and cod not in plats:
+                plats.append(cod)
+        if not plats:
+            continue  # só versão para emulador: o console não é informado
+        comp = ["texto"] + (["dublagem"] if any(t in ("dubbing", "dublagem") for t, _ in tipos) else [])
+        regs.append(registro(
+            fonte="triforce-heroes.com.br", link="https://triforce-heroes.com.br/traducoes", titulo=nome,
+            plataformas=plats, equipe="Triforce Heroes", componentes=comp, site_do_grupo=True,
+        ))
+        if limite and len(regs) >= limite:
+            break
+    return regs
+
+
+def coletar_retrojogos(limite=None):
+    """Retro-Jogos (WordPress): só as categorias de tradução; ignora outros patches."""
+    regs, pagina = [], 1
+    cats_plat = {7: "ps1", 9: "ps2", 11: "ps3", 14: "psvita"}
+    while True:
+        try:
+            posts = json.loads(pedir(
+                "https://www.retro-jogos.com/wp-json/wp/v2/posts?categories=33,8&per_page=100"
+                f"&page={pagina}&_fields=date,link,title,content,categories"))
+        except urllib.error.HTTPError as e:
+            if e.code == 400:
+                break
+            raise
+        if not posts:
+            break
+        for p in posts:
+            titulo_post = html.unescape(p["title"]["rendered"]).strip()
+            if re.match(r"(?i)tradu[çc][õo]es\b", titulo_post):
+                continue  # páginas-índice
+            if re.search(r"(?i)dualshock patch", titulo_post):
+                continue  # não é tradução
+            txt = texto(p["content"]["rendered"])
+            prefixo = re.match(r"\s*\[([^\]]+)\]\s*(?:Tradu[çc][ãa]o:\s*)?(.+)$", titulo_post)
+            nome = campo(txt, "Informações do Jogo") or (prefixo.group(2) if prefixo else titulo_post)
+            nome = re.sub(r"\s*\((?:dublado|traduzido)[^)]*\)|\s*[–-]\s*\((?:PS\d|PC)\)", "", nome, flags=re.I).strip()
+            plat_txt = campo(txt, "Plataforma") or (prefixo.group(1) if prefixo else "")
+            plats = plataformas(plat_txt) or [cats_plat[c] for c in p["categories"] if c in cats_plat]
+            if not plats:
+                continue
+            status = (campo(txt, "Status") or "").lower()
+            if "andamento" in status and "download" not in txt.lower():
+                continue
+            equipe = campo(txt, "Lançado por") or "Retro-Jogos"
+            comp = ["texto"] + (["dublagem"] if re.search(r"dublad|dublagem", titulo_post, re.I) else [])
+            baseada, notas = detalhes_de_port(txt)
+            regs.append(registro(
+                fonte="retro-jogos.com", link=p["link"], titulo=nome, ano=ano(campo(txt, "Lançamento")),
+                plataformas=plats, equipe=equipe, versao=campo(txt, "Versão do Patch"),
+                lancamento=p["date"][:10], componentes=comp,
+                estagio="parcial" if "andamento" in status else estagio_de({}, titulo_post),
+                baseada_em=baseada, notas=notas, ia=feita_com_ia(txt, p["link"]), site_do_grupo=True,
+            ))
+        pagina += 1
+        if limite and len(regs) >= limite:
+            break
+    return regs
+
+
+def arrumar_titulo(t):
+    return re.sub(r"\s+", " ", t or "").strip()
+
+
 FONTES = {
     "joao13": coletar_joao13,
     "brgames": coletar_brgames,
@@ -741,6 +853,9 @@ FONTES = {
     "central": coletar_centraldetraducoes,
     "pkg": coletar_pkg,
     "romhackers": coletar_romhackers,
+    "pstraduz": coletar_pstraduz,
+    "triforce": coletar_triforce,
+    "retrojogos": coletar_retrojogos,
 }
 
 

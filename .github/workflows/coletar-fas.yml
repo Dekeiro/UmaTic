@@ -8,8 +8,8 @@ on:
   workflow_dispatch:
     inputs:
       fontes:
-        description: "Fontes (separadas por vírgula): joao13, brgames, hnnewgames, jumpman, central, pkg, romhackers"
-        default: "joao13,brgames,hnnewgames,jumpman,central,pkg,romhackers"
+        description: "Fontes (separadas por vírgula): joao13, brgames, hnnewgames, jumpman, central, pkg, romhackers, pstraduz, triforce, retrojogos"
+        default: "joao13,brgames,hnnewgames,jumpman,central,pkg,romhackers,pstraduz,triforce,retrojogos"
       limite:
         description: "Teste: no máximo N traduções por fonte (vazio = todas)"
         default: ""
@@ -40,7 +40,7 @@ jobs:
       - name: Coletar dos sites
         # Os valores digitados vão por variável de ambiente, nunca direto no comando.
         env:
-          FONTES: ${{ github.event.inputs.fontes || 'joao13,brgames,hnnewgames,jumpman,central,pkg,romhackers' }}
+          FONTES: ${{ github.event.inputs.fontes || 'joao13,brgames,hnnewgames,jumpman,central,pkg,romhackers,pstraduz,triforce,retrojogos' }}
           LIMITE: ${{ github.event.inputs.limite || '' }}
         run: |
           if [ -n "$LIMITE" ]; then
