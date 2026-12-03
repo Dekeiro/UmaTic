@@ -25,7 +25,11 @@ jobs:
     outputs:
       mudou: ${{ steps.commit.outputs.mudou }}
     steps:
+      # Sempre a versão mais nova do repositório (e não a do momento em que a
+      # execução foi pedida), para não sobrescrever dados de outra execução.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

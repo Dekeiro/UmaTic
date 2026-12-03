@@ -817,7 +817,7 @@ def coletar_retrojogos(limite=None):
             txt = texto(p["content"]["rendered"])
             prefixo = re.match(r"\s*\[([^\]]+)\]\s*(?:Tradu[çc][ãa]o:\s*)?(.+)$", titulo_post)
             nome = campo(txt, "Informações do Jogo") or (prefixo.group(2) if prefixo else titulo_post)
-            nome = re.sub(r"\s*\((?:dublado|traduzido)[^)]*\)|\s*[–-]\s*\((?:PS\d|PC)\)", "", nome, flags=re.I).strip()
+            nome = re.sub(r"\s*\((?:dublado|traduzido|epic|steam|gog)[^)]*\)|\s*[–-]\s*\((?:PS\d|PC)\)", "", nome, flags=re.I).strip()
             plat_txt = campo(txt, "Plataforma") or (prefixo.group(1) if prefixo else "")
             plats = plataformas(plat_txt) or [cats_plat[c] for c in p["categories"] if c in cats_plat]
             if not plats:

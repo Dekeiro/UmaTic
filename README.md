@@ -95,7 +95,11 @@ Toda quinta-feira, o GitHub Actions lê os sites brasileiros de tradução abaix
 | hnnewgamesofficial.blogspot.com | feed público do Blogger |
 | centraldetraducoes.net.br | feed público do Blogger |
 | pkgtraducoes.com.br | catálogo do site e página de cada tradução |
-| jumpmanclubbrasil.com.br | página de cada tradução (o site está recusando acessos automáticos; fica de fora enquanto isso) |
+| romhackers.org (PO.B.R.E) | página de cada tradução |
+| pstraduz.blogspot.com | páginas do blog |
+| retro-jogos.com | API pública do WordPress (só as categorias de tradução) |
+
+Ficam de fora enquanto recusarem acesso automático: jumpmanclubbrasil.com.br e triforce-heroes.com.br.
 
 Regras da coleta:
 
