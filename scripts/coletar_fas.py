@@ -236,10 +236,10 @@ def feita_com_ia(txt, onde=""):
 
 RE_PTPT = re.compile(r"dublage(m|ns)[^.\n]{0,60}(portugal|pt-pt|europeu|europeia|lusitan|de portugal)"
                      r"|(portugal|pt-pt|europeu|europeia)[^.\n]{0,40}dublage(m|ns)", re.I)
-RE_ADAPTA = re.compile(r"(?i)adapta[çc][ãa]o\b[^.\n]{0,80}?(d[ao]s? (?:tradu[çc][ãa]o|dublage(?:m|ns)|textos?)[^.\n]*?oficia(?:l|is)[^.\n]{0,80})")
+RE_ADAPTA = re.compile(r"(?i)\b(?:adapta\w*|revis[ãa]o|corre[çc]\w*)\b[^.\n]{0,80}?(d[ao]s? (?:tradu[çc][ãa]o|dublage(?:m|ns)|textos?)[^.\n]*?oficia(?:l|is)[^.\n]{0,80})")
 RE_PORTADA = re.compile(r"(?i)(tradu[çc][ãa]o|dublage(?:m|ns)) (?:oficial )?portad[ao]s?(?: \w+)? d[aoe] (?:vers[ãa]o (?:de |do |da )?)?([\w .\-]{2,40}?)(?=[.,;\n(]| para | e )")
-RE_CORRECAO = re.compile(r"(?i)\bcorre[çc][ãa]o d[ao]s? (?:erros d[ao] )?tradu[çc][ãa]o oficial|corrige (?:os )?erros da tradu[çc][ãa]o oficial"
-                         r"|adapta[çc][ãa]o com corre[çc][õoã](?:es|o)? d[eo]s? erros|corre[çc][õo]es na tradu[çc][ãa]o oficial")
+RE_CORRECAO = re.compile(r"(?i)corre[çc][ãa]o d[ao]s? (?:erros d[ao] )?tradu[çc][ãa]o oficial|corrige (?:os )?erros da tradu[çc][ãa]o oficial"
+                         r"|corre[çc][õo]es? de erros|corrigir (?:os )?erros|revis[ãa]o (?:feita )?[^.\n]{0,60}tradu[çc][ãa]o oficial")
 
 
 def detalhes_de_port(txt):
@@ -254,7 +254,7 @@ def detalhes_de_port(txt):
         if m:
             baseada = f"{m.group(1).lower()} oficial portada da versão de {m.group(2).strip()}"
     if RE_CORRECAO.search(txt or ""):
-        notas.append("Correção da tradução oficial.")
+        notas.append("Revisão ou correção da tradução oficial.")
     if RE_PTPT.search(txt or ""):
         notas.append("A dublagem é a de Portugal (PT-PT).")
     return baseada, notas
@@ -363,8 +363,8 @@ def coletar_joao13(limite=None):
             obs = re.search(r"(?is)OBSERVA[ÇC][ÕOÃA](?:ES|O)?:(.*)$", txt)
             baseada, notas = detalhes_de_port(descricao + "\n" + (obs.group(1) if obs else ""))
             if baseada or "oficial" in descricao.lower():
-                if RE_CORRECAO.search(descricao) and "Correção da tradução oficial." not in notas:
-                    notas.append("Correção da tradução oficial.")
+                if RE_CORRECAO.search(descricao) and "Revisão ou correção da tradução oficial." not in notas:
+                    notas.append("Revisão ou correção da tradução oficial.")
             if not baseada and autor and autor.lower().startswith("oficial") and adapt:
                 baseada = "tradução oficial de outra versão do jogo"
             estado = re.search(r"(?is)ESTADO DA TRADU[ÇC][ÃA]O:\s*\n(.+?)\n(?:[A-ZÀ-Ú ]{5,}:)", txt)
