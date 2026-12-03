@@ -504,8 +504,9 @@ def juntar_fas(jogos, coletados):
                         and set(t.get("plataformas") or []) & set(plats)
                         and set(t.get("componentes") or []) & set(comps)]
             if oficiais:
-                aviso = ("O jogo já tem tradução oficial em PT-BR nesta plataforma; "
-                         "esta tradução de fã é uma alternativa.")
+                aviso = ("O jogo tem PT-BR oficial nesta plataforma, mas nem toda versão traz: "
+                         "esta tradução de fã serve para edições sem o PT-BR (de outra região, "
+                         "sem a atualização ou DLC de idioma) ou para quem prefere o áudio original.")
                 traducao["observacoes"] = (aviso + " " + (traducao["observacoes"] or "")).strip()
             alvo["traducoes"].append(traducao)
         else:
