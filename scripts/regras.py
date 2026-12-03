@@ -29,7 +29,7 @@ PLATAFORMAS = {
     "mastersystem", "megadrive", "segacd", "saturn", "dreamcast",
 }
 
-CAMPOS_JOGO = {"id", "titulo", "nomes_alternativos", "ids", "traducoes"}
+CAMPOS_JOGO = {"id", "titulo", "ano", "nomes_alternativos", "ids", "traducoes"}
 CAMPOS_IDS = {"steam", "igdb", "gog"}
 CAMPOS_TRADUCAO = {
     "tipo", "componentes", "plataformas", "estagio", "status",
@@ -75,6 +75,10 @@ def validar_jogo(caminho, jogo):
 
     if not isinstance(jogo.get("titulo"), str) or not jogo["titulo"].strip():
         erros.append("'titulo' é obrigatório")
+
+    ano = jogo.get("ano")
+    if ano is not None and (not isinstance(ano, int) or isinstance(ano, bool) or not 1950 <= ano <= 2100):
+        erros.append("'ano' deve ser o ano de lançamento do jogo (ex.: 1997)")
 
     nomes = jogo.get("nomes_alternativos")
     if nomes is not None:
@@ -237,7 +241,11 @@ def juntar_importados(jogos, importados):
             candidato = por_nome.get(normalizar_nome(imp["titulo"]))
             # Mesmo nome, mas outro ID da Steam: é outro jogo (ex.: remake).
             if candidato is not None and (candidato.get("ids") or {}).get("steam") in (None, appid):
-                alvo = candidato
+                # Mesmo nome, mas anos diferentes: também é outro jogo
+                # (ex.: Riven de 1997 e o remake de 2024).
+                ano_alvo, ano_imp = candidato.get("ano"), imp.get("ano")
+                if not (ano_alvo and ano_imp and abs(ano_alvo - ano_imp) > 1):
+                    alvo = candidato
 
         if alvo is not None:
             ids = alvo.setdefault("ids", {}) or {}
@@ -245,8 +253,11 @@ def juntar_importados(jogos, importados):
             if "steam" not in ids:
                 ids["steam"] = appid
                 por_steam[appid] = alvo
+            # Só a tradução oficial de PC já conferida tem prioridade. Uma vinda de
+            # lista da comunidade (sem verificado_em) não esconde o dado da Steam.
             tem_pc_oficial = any(
                 t.get("tipo") == "oficial" and "pc" in (t.get("plataformas") or [])
+                and t.get("verificado_em")
                 for t in alvo["traducoes"]
             )
             if not tem_pc_oficial:

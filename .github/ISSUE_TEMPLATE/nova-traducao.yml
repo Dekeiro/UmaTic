@@ -7,6 +7,8 @@ body:
     attributes:
       value: |
         Obrigado por contribuir! Só aceitamos **links para a página da tradução** (site, fórum ou página da equipe). Nunca envie arquivos do jogo, ROMs ou ISOs.
+
+        **Este formulário é público.** Não coloque e-mail, telefone, endereço, senhas ou outros dados pessoais.
   - type: input
     id: jogo
     attributes:

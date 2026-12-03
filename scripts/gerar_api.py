@@ -77,6 +77,7 @@ def main():
         jogo = {
             "id": bruto["id"],
             "titulo": bruto["titulo"],
+            "ano": bruto.get("ano"),
             "nomes_alternativos": bruto.get("nomes_alternativos") or [],
             "ids": bruto.get("ids") or {},
             "traducoes": [limpar_traducao(t) for t in bruto["traducoes"]],

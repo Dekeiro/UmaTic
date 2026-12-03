@@ -31,7 +31,11 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - name: Buscar dados na Steam
-        run: python scripts/importar_steam.py --min-avaliacoes "${{ github.event.inputs.min_avaliacoes || '500' }}"
+        # O valor digitado vai por variável de ambiente, nunca direto no comando,
+        # para não poder ser interpretado como comando do terminal.
+        env:
+          MIN_AVALIACOES: ${{ github.event.inputs.min_avaliacoes || '500' }}
+        run: python scripts/importar_steam.py --min-avaliacoes "$MIN_AVALIACOES"
       - name: Conferir os dados
         run: python scripts/validar.py
       - name: Salvar no repositório

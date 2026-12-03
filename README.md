@@ -58,6 +58,7 @@ Se um jogo não estiver no catálogo, o endereço retorna erro 404.
 | --- | --- |
 | `id` | Identificador do jogo no UmaTic (ex.: `halo-4`) |
 | `titulo` | Nome oficial do jogo |
+| `ano` | Ano de lançamento do jogo (opcional). Serve para separar jogos de mesmo nome, como um original e o remake |
 | `nomes_alternativos` | Outros nomes e abreviações (ex.: `GTA V`, `GTA 5`), para apps acharem o jogo pelo nome |
 | `ids` | Identificadores em outros bancos: `igdb` (cobre todas as plataformas), `steam` e `gog`. Todos são opcionais |
 
