@@ -8,8 +8,8 @@ on:
   workflow_dispatch:
     inputs:
       fontes:
-        description: "Fontes (separadas por vírgula): joao13, brgames, hnnewgames, jumpman, central, pkg"
-        default: "joao13,brgames,hnnewgames,jumpman,central,pkg"
+        description: "Fontes (separadas por vírgula): joao13, brgames, hnnewgames, jumpman, central, pkg, romhackers"
+        default: "joao13,brgames,hnnewgames,jumpman,central,pkg,romhackers"
       limite:
         description: "Teste: no máximo N traduções por fonte (vazio = todas)"
         default: ""
@@ -28,7 +28,7 @@ concurrency:
 jobs:
   coletar:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 300
     outputs:
       mudou: ${{ steps.commit.outputs.mudou }}
     steps:
@@ -40,7 +40,7 @@ jobs:
       - name: Coletar dos sites
         # Os valores digitados vão por variável de ambiente, nunca direto no comando.
         env:
-          FONTES: ${{ github.event.inputs.fontes || 'joao13,brgames,hnnewgames,jumpman,central,pkg' }}
+          FONTES: ${{ github.event.inputs.fontes || 'joao13,brgames,hnnewgames,jumpman,central,pkg,romhackers' }}
           LIMITE: ${{ github.event.inputs.limite || '' }}
         run: |
           if [ -n "$LIMITE" ]; then

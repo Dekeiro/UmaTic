@@ -191,6 +191,15 @@ PLATAFORMAS = [
     (r"mega ?drive|genesis", "megadrive"),
     (r"master ?system", "mastersystem"),
     (r"sega ?cd|mega ?cd", "segacd"),
+    (r"sg-?1000", "sg1000"),
+    (r"game ?gear", "gamegear"),
+    (r"\b32x\b", "32x"),
+    (r"pc ?engine|turbografx", "pcengine"),
+    (r"neo ?geo", "neogeo"),
+    (r"\b3do\b", "3do"),
+    (r"coleco", "colecovision"),
+    (r"\bmsx", "msx"),
+    (r"arcade|jamma|cps-?\d|\bmame\b", "arcade"),
     (r"saturn", "saturn"),
     (r"dreamcast", "dreamcast"),
     (r"android", "android"),
@@ -641,6 +650,71 @@ def coletar_pkg(limite=None):
     return regs
 
 
+def _celulas(h):
+    """Linhas <th>Campo</th><td>Valor</td> de uma tabela -> {campo: valor}."""
+    out = {}
+    for th, td in re.findall(r"<th[^>]*>(.*?)</th>\s*<td[^>]*>(.*?)</td>", h, re.S):
+        k = html.unescape(re.sub(r"<[^>]+>", "", th)).strip(" :").lower()
+        v = html.unescape(re.sub(r"<[^>]+>", " ", td))
+        out[k] = re.sub(r"\s+", " ", v).strip()
+    return out
+
+
+def coletar_romhackers(limite=None):
+    """PO.B.R.E (romhackers.org): página de cada tradução listada no sitemap."""
+    mapa = pedir("https://romhackers.org/sitemap.xml")
+    links = [l for l in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", mapa)
+             if re.match(r"https://romhackers\.org/traducoes/[^/]+/[^/]+/[^/]+/?$", l)]
+    log(f"romhackers: {len(links)} páginas de tradução")
+    regs = []
+    for i, link in enumerate(links[: limite or None]):
+        try:
+            h = pedir(link)
+        except Exception as e:
+            log(f"  pulei {link}: {e}")
+            continue
+        partes = re.split(r"Tradu[çc][ãa]o:\s*</h5>", h, maxsplit=1)
+        jogo = _celulas(partes[0].rsplit("Jogo:", 1)[-1]) if len(partes) == 2 else {}
+        trad = _celulas(partes[1].split("</table>", 1)[0]) if len(partes) == 2 else {}
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S)
+        if not h1 or not trad:
+            continue
+        nome = html.unescape(re.sub(r"<[^>]+>", "", h1.group(1))).strip()
+        grupo = re.sub(r"\s*\(extint[oa]\)", "", trad.get("grupo(s)", "")).strip()
+        autor = trad.get("autor(es)", "")
+        equipe = grupo or autor
+        if equipe.lower() in ("", "undefined", "desconhecido", "-", "nenhum"):
+            equipe = None
+        # O título traz a equipe entre parênteses: "Final Fantasy II (Hexagon)".
+        nome = re.sub(r"\s*\([^()]*\)\s*$", "", nome).strip() or nome
+        plats = plataformas(jogo.get("sistema"))
+        if not plats:
+            continue
+        prog = re.search(r"(\d{1,3})\s*%", trad.get("progresso", ""))
+        prog = int(prog.group(1)) if prog else None
+        desc = texto(h.split("Descrição da Tradução", 1)[-1][:6000]) if "Descrição da Tradução" in h else ""
+        comp = ["texto"]
+        if re.search(r"gr[áa]ficos?[^.]{0,40}(traduzid|editad)", desc, re.I):
+            comp.append("texturas")
+        if re.search(r"\bdublad|dublagem", nome + " " + desc[:800], re.I):
+            comp.append("dublagem")
+        versao = trad.get("versão")
+        notas = []
+        if "extint" in trad.get("grupo(s)", "").lower():
+            notas.append("O grupo tradutor já foi encerrado.")
+        baseada, extras = detalhes_de_port(desc)
+        regs.append(registro(
+            fonte="romhackers.org", link=link, titulo=nome, ano=ano(jogo.get("data de lançamento")),
+            plataformas=plats, equipe=equipe, versao=None if not versao or versao in ("-", "?", "??") else versao,
+            lancamento=data_br(trad.get("data de lançamento")), componentes=comp,
+            estagio="parcial" if prog is not None and prog < 100 else estagio_de({}, nome, versao or ""),
+            progresso=prog, baseada_em=baseada, ia=feita_com_ia(desc, link), notas=notas + extras,
+        ))
+        if i % 200 == 0:
+            log(f"  romhackers: {i}/{len(links)}")
+    return regs
+
+
 FONTES = {
     "joao13": coletar_joao13,
     "brgames": coletar_brgames,
@@ -648,6 +722,7 @@ FONTES = {
     "jumpman": coletar_jumpman,
     "central": coletar_centraldetraducoes,
     "pkg": coletar_pkg,
+    "romhackers": coletar_romhackers,
 }
 
 

@@ -28,6 +28,7 @@ PLATAFORMAS = {
     "nes", "snes", "n64", "gamecube", "wii", "wiiu", "switch", "switch2",
     "gb", "gbc", "gba", "nds", "3ds",
     "mastersystem", "megadrive", "segacd", "saturn", "dreamcast",
+    "sg1000", "gamegear", "32x", "pcengine", "neogeo", "3do", "colecovision", "msx", "arcade",
 }
 
 CAMPOS_JOGO = {"id", "titulo", "ano", "nomes_alternativos", "ids", "traducoes"}
@@ -416,10 +417,21 @@ def juntar_fas(jogos, coletados):
         return 1 + (PRIORIDADE_FONTES.index(f) if f in PRIORIDADE_FONTES else len(PRIORIDADE_FONTES))
 
     por_titulo = {}
+    por_qualquer_nome = {}
     ids_usados = set()
     for j in jogos:
         ids_usados.add(j["id"])
-        por_titulo.setdefault(normalizar_nome(j["titulo"]), j)
+        por_titulo.setdefault(normalizar_nome(j["titulo"]), []).append(j)
+        for n in [j["titulo"]] + list(j.get("nomes_alternativos") or []):
+            por_qualquer_nome.setdefault(normalizar_nome(n), []).append(j)
+
+    def ja_cadastrada(jogo, equipe, plats):
+        return any(
+            t.get("tipo") == "fa"
+            and _mesma_equipe(t.get("equipe") or "", equipe or "")
+            and set(t.get("plataformas") or []) & set(plats)
+            for t in jogo["traducoes"]
+        )
 
     adicionadas = novos = 0
     for nome, regs in grupos:
@@ -490,16 +502,22 @@ def juntar_fas(jogos, coletados):
             "observacoes": " ".join(notas) or None,
         }
 
-        alvo = por_titulo.get(nome)
-        if alvo is not None:
-            ja_tem = any(
-                t.get("tipo") == "fa"
-                and _mesma_equipe(t.get("equipe") or "", traducao["equipe"] or "")
-                and set(t.get("plataformas") or []) & set(plats)
-                for t in alvo["traducoes"]
-            )
-            if ja_tem:
+        # Já cadastrada (inclusive à mão, achada por um nome alternativo)?
+        if any(ja_cadastrada(j, traducao["equipe"], plats) for j in por_qualquer_nome.get(nome, [])):
+            continue
+        # Jogo da Steam com o mesmo nome, mas de anos muito diferentes: é outro jogo
+        # (ex.: Dead Space de 2008 e o remake de 2023; Final Fantasy de 1987 e o
+        # Pixel Remaster de 2021). Entre jogos sem Steam, o ano não separa, porque
+        # os sites costumam informar o ano da versão de cada plataforma.
+        ano_trad = primeiro("ano")
+        alvo = None
+        for cand in por_titulo.get(nome, []):
+            ano_cand = cand.get("ano")
+            if (cand.get("ids") or {}).get("steam") and ano_cand and ano_trad and abs(ano_cand - ano_trad) > 1:
                 continue
+            alvo = cand
+            break
+        if alvo is not None:
             if not alvo.get("ano") and primeiro("ano"):
                 alvo["ano"] = primeiro("ano")
             # O jogo já tem PT-BR oficial nessas plataformas: a de fã é uma alternativa
@@ -534,7 +552,8 @@ def juntar_fas(jogos, coletados):
             }
             jogos.append(alvo)
             ids_usados.add(jid)
-            por_titulo[nome] = alvo
+            por_titulo.setdefault(nome, []).append(alvo)
+            por_qualquer_nome.setdefault(nome, []).append(alvo)
             novos += 1
         adicionadas += 1
 
