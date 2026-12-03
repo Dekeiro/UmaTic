@@ -1,0 +1,83 @@
+name: Coletar traduções de fã
+
+# Atualiza as traduções e dublagens de fã coletadas dos sites brasileiros
+# (dados/fas/coletados.json) e publica a API de novo.
+on:
+  schedule:
+    - cron: "23 8 * * 4"   # toda quinta-feira, 05:23 (Brasília)
+  workflow_dispatch:
+    inputs:
+      fontes:
+        description: "Fontes (separadas por vírgula): joao13, brgames, hnnewgames, jumpman, central, pkg"
+        default: "joao13,brgames,hnnewgames,jumpman,central,pkg"
+      limite:
+        description: "Teste: no máximo N traduções por fonte (vazio = todas)"
+        default: ""
+      salvar:
+        description: "Salvar no repositório e publicar? (não = só gera um arquivo para conferir)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coletar-fas
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      mudou: ${{ steps.commit.outputs.mudou }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Coletar dos sites
+        # Os valores digitados vão por variável de ambiente, nunca direto no comando.
+        env:
+          FONTES: ${{ github.event.inputs.fontes || 'joao13,brgames,hnnewgames,jumpman,central,pkg' }}
+          LIMITE: ${{ github.event.inputs.limite || '' }}
+        run: |
+          if [ -n "$LIMITE" ]; then
+            python scripts/coletar_fas.py --fontes "$FONTES" --limite "$LIMITE"
+          else
+            python scripts/coletar_fas.py --fontes "$FONTES"
+          fi
+      - name: Conferir os dados
+        run: python scripts/validar.py
+      - name: Guardar o resultado para conferência
+        uses: actions/upload-artifact@v4
+        with:
+          name: coletados
+          path: dados/fas/coletados.json
+          retention-days: 7
+      - name: Salvar no repositório
+        id: commit
+        if: github.event_name == 'schedule' || github.event.inputs.salvar == 'true'
+        run: |
+          if [ -z "$(git status --porcelain -- dados/fas)" ]; then
+            echo "Nada mudou."
+            echo "mudou=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/fas/coletados.json
+          git commit -m "Atualiza traduções de fã coletadas dos sites"
+          git pull --rebase
+          git push
+          echo "mudou=true" >> "$GITHUB_OUTPUT"
+
+  publicar:
+    needs: coletar
+    if: needs.coletar.outputs.mudou == 'true'
+    uses: ./.github/workflows/publicar.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

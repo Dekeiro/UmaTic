@@ -10,7 +10,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from regras import carregar_importados, carregar_jogos, juntar_importados, texto_data
+from regras import carregar_fas, carregar_importados, carregar_jogos, juntar_fas, juntar_importados, texto_data
 
 VERSAO_API = "v1"
 RAIZ = Path(__file__).resolve().parent.parent
@@ -71,6 +71,9 @@ def main():
     todos, ligados, novos = juntar_importados(manuais, carregar_importados())
     if ligados or novos:
         print(f"Steam: {ligados} jogo(s) ligados a jogos existentes, {novos} novo(s).")
+    todos, fas_add, fas_novos = juntar_fas(todos, carregar_fas())
+    if fas_add:
+        print(f"Fãs: {fas_add} tradução(ões) adicionadas, {fas_novos} jogo(s) novo(s).")
 
     jogos = []
     for bruto in sorted(todos, key=lambda j: j["id"]):

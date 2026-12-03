@@ -15,6 +15,7 @@ import yaml
 
 PASTA_JOGOS = Path(__file__).resolve().parent.parent / "dados" / "jogos"
 ARQUIVO_STEAM = Path(__file__).resolve().parent.parent / "dados" / "steam" / "importados.json"
+ARQUIVO_FAS = Path(__file__).resolve().parent.parent / "dados" / "fas" / "coletados.json"
 
 TIPOS = {"oficial", "fa"}
 COMPONENTES = {"texto", "legendas", "dublagem", "texturas"}
@@ -135,8 +136,9 @@ def validar_traducao(t):
     if status not in STATUS:
         erros.append(f"'status' deve ser: {', '.join(sorted(STATUS))}")
 
-    if tipo == "fa" and not t.get("equipe"):
-        erros.append("tradução de fã precisa do campo 'equipe'")
+    # A equipe pode ficar vazia só quando a fonte não informa (dados coletados).
+    if tipo == "fa" and not t.get("equipe") and not t.get("fonte"):
+        erros.append("tradução de fã precisa do campo 'equipe' (ou de 'fonte', se a fonte não informar a equipe)")
 
     link = t.get("link")
     if link is not None:
@@ -288,3 +290,192 @@ def juntar_importados(jogos, importados):
             novos += 1
 
     return jogos, ligados, novos
+
+
+# ---------- Traduções de fã coletadas de sites ----------
+
+# Ordem de preferência quando a mesma tradução aparece em mais de um site:
+# o site do próprio grupo vem primeiro; depois os agregadores mais completos.
+PRIORIDADE_FONTES = ["joao13traducoes.com", "brgames.org"]
+
+
+def carregar_fas():
+    """Lê dados/fas/coletados.json (gerado por coletar_fas.py), se existir."""
+    if not ARQUIVO_FAS.exists():
+        return None
+    with open(ARQUIVO_FAS, encoding="utf-8") as f:
+        return json.load(f)
+
+
+_GENERICAS = {"traducoes", "traducao", "translations", "equipe", "grupo", "brasil", "brazil",
+              "br", "e", "and", "games", "game", "team", "oficial", "fandub", "dublagens", "studio", "studios",
+              "central", "projeto", "project", "romhacking", "romhacker"}
+
+
+def _mesma_equipe(a, b):
+    """Compara nomes de equipe tolerando grafias diferentes
+    ("Brazilian Warriors" e "Brazillian Warriors", "PKG Traduções" e "PKG e Amianto Traduções")."""
+    from difflib import SequenceMatcher
+    na, nb = normalizar_nome(a), normalizar_nome(b)
+    ja, jb = na.replace(" ", ""), nb.replace(" ", "")
+    if not ja or not jb:
+        return not ja and not jb
+    if ja == jb or ja.startswith(jb) or jb.startswith(ja) or SequenceMatcher(None, ja, jb).ratio() >= 0.85:
+        return True
+    ta = {t for t in na.split() if len(t) >= 3 and t not in _GENERICAS}
+    tb = {t for t in nb.split() if len(t) >= 3 and t not in _GENERICAS}
+    return bool(ta & tb)
+
+
+def _data_formatada(iso):
+    a, m, d = iso.split("-")
+    return f"{d}/{m}/{a}"
+
+
+def juntar_fas(jogos, coletados):
+    """Junta as traduções de fã coletadas aos jogos do catálogo.
+
+    - Registros do mesmo jogo e da mesma equipe (em qualquer site) viram uma
+      tradução só, com todas as plataformas. O link e a fonte vêm do site do
+      próprio grupo, quando houver; os outros sites ficam nas observações.
+    - O jogo é encontrado pelo título; se não existir, vira um jogo novo.
+    - Traduções de fã já cadastradas à mão (mesma equipe e plataforma) têm
+      prioridade e não são duplicadas.
+    Devolve (lista nova, traduções adicionadas, jogos novos).
+    """
+    jogos = [copy.deepcopy(j) for j in jogos]
+    if not coletados:
+        return jogos, 0, 0
+    coletado_em = coletados.get("coletado_em")
+
+    # 1) Agrupa os registros: mesmo jogo + mesma equipe.
+    grupos = []  # [(nome_norm, [registros])]
+    for regs in coletados.get("por_fonte", {}).values():
+        for r in regs:
+            if not r.get("titulo") or not r.get("plataformas"):
+                continue
+            nome = normalizar_nome(r["titulo"])
+            for g in grupos:
+                if g[0] != nome:
+                    continue
+                outro = g[1][0]
+                if _mesma_equipe(r.get("equipe") or "", outro.get("equipe") or ""):
+                    g[1].append(r)
+                    break
+                # Fonte sem equipe: junta com a tradução da mesma plataforma.
+                if (not r.get("equipe") or not outro.get("equipe")) and set(r["plataformas"]) & set(outro["plataformas"]):
+                    g[1].append(r)
+                    break
+            else:
+                grupos.append((nome, [r]))
+
+    def ordem(r):
+        if r.get("site_do_grupo"):
+            return 0
+        f = r.get("fonte")
+        return 1 + (PRIORIDADE_FONTES.index(f) if f in PRIORIDADE_FONTES else len(PRIORIDADE_FONTES))
+
+    por_titulo = {}
+    ids_usados = set()
+    for j in jogos:
+        ids_usados.add(j["id"])
+        por_titulo.setdefault(normalizar_nome(j["titulo"]), j)
+
+    adicionadas = novos = 0
+    for nome, regs in grupos:
+        regs.sort(key=ordem)
+        p = regs[0]
+        plats = []
+        for r in regs:
+            for pl in r["plataformas"]:
+                if pl not in plats:
+                    plats.append(pl)
+        comps = []
+        for c in ("texto", "legendas", "texturas", "dublagem"):
+            if any(c in r["componentes"] for r in regs):
+                comps.append(c)
+
+        def primeiro(chave):
+            for r in regs:
+                if r.get(chave):
+                    return r[chave]
+            return None
+
+        notas = []
+        if any(r.get("ia") for r in regs):
+            notas.append("Feita com inteligência artificial, segundo a página da tradução.")
+        if any(r.get("equipe_deduzida") for r in regs if r.get("equipe") == p.get("equipe")):
+            notas.append("Equipe deduzida do endereço da página, não escrita nela.")
+        apoio = primeiro("apoiadores")
+        if apoio:
+            if apoio != "sim" and RE_DATA.match(apoio) and len(apoio) == 10:
+                notas.append(f"Lançada primeiro para apoiadores; pública a partir de {_data_formatada(apoio)}.")
+            else:
+                notas.append("Exclusiva para apoiadores no lançamento.")
+        if p.get("progresso") is not None and p["progresso"] < 100:
+            notas.append(f"Progresso informado: {p['progresso']}%.")
+        outras = []
+        for r in regs[1:]:
+            if r["link"] != p["link"] and r["fonte"] not in outras and r["fonte"] != p["fonte"]:
+                outras.append(r["fonte"])
+        if outras:
+            notas.append("Também listada em: " + ", ".join(outras) + ".")
+        # Mesma fonte com páginas separadas por plataforma (ex.: PS3 e X360).
+        extras = [r["link"] for r in regs[1:] if r["fonte"] == p["fonte"] and r["link"] != p["link"]]
+        if extras:
+            notas.append("Outras páginas: " + " ".join(extras[:3]))
+
+        traducao = {
+            "tipo": "fa",
+            "componentes": comps,
+            "plataformas": plats,
+            "estagio": p.get("estagio") or "completa",
+            "status": "lancada",
+            "equipe": primeiro("equipe"),
+            "versao": p.get("versao") or primeiro("versao"),
+            "baseada_em": primeiro("baseada_em"),
+            "lancamento": p.get("lancamento") or primeiro("lancamento"),
+            "link": p["link"],
+            "fonte": p["fonte"],
+            "verificado_em": coletado_em if any(r.get("site_do_grupo") for r in regs) else None,
+            "observacoes": " ".join(notas) or None,
+        }
+
+        alvo = por_titulo.get(nome)
+        if alvo is not None:
+            ja_tem = any(
+                t.get("tipo") == "fa"
+                and _mesma_equipe(t.get("equipe") or "", traducao["equipe"] or "")
+                and set(t.get("plataformas") or []) & set(plats)
+                for t in alvo["traducoes"]
+            )
+            if ja_tem:
+                continue
+            if not alvo.get("ano") and primeiro("ano"):
+                alvo["ano"] = primeiro("ano")
+            alvo["traducoes"].append(traducao)
+        else:
+            jid = criar_id(p["titulo"])
+            ano_jogo = primeiro("ano")
+            if jid in ids_usados:
+                jid = f"{jid}-{ano_jogo}" if ano_jogo and f"{jid}-{ano_jogo}" not in ids_usados else f"{jid}-fa"
+            n = 2
+            base = jid
+            while jid in ids_usados:
+                jid = f"{base}-{n}"
+                n += 1
+            alvo = {
+                "id": jid,
+                "titulo": p["titulo"],
+                "ano": ano_jogo,
+                "nomes_alternativos": [],
+                "ids": {},
+                "traducoes": [traducao],
+            }
+            jogos.append(alvo)
+            ids_usados.add(jid)
+            por_titulo[nome] = alvo
+            novos += 1
+        adicionadas += 1
+
+    return jogos, adicionadas, novos

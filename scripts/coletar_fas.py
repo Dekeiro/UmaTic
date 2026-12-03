@@ -1,0 +1,565 @@
+"""Coleta traduções e dublagens de fã em sites brasileiros de tradução.
+
+Uso: python scripts/coletar_fas.py [--fontes joao13,brgames,...] [--limite N]
+
+Grava dados/fas/coletados.json. Cada registro é uma tradução vista em uma fonte;
+a junção entre fontes e com o catálogo acontece em regras.juntar_fas().
+
+Regras de boa convivência com os sites:
+- respeita o robots.txt de cada site;
+- se identifica com um User-Agent próprio;
+- espera alguns segundos entre um pedido e outro;
+- só guarda dados objetivos (nome, plataforma, equipe, versão, datas,
+  progresso) e o link da página. Nunca guarda link de download.
+"""
+
+import argparse
+import html
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import urllib.robotparser
+from datetime import datetime, timezone
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+SAIDA = RAIZ / "dados" / "fas" / "coletados.json"
+USER_AGENT = "UmaTicBot/1.0 (+https://github.com/Dekeiro/UmaTic)"
+PAUSA = 2.0
+
+# ---------------------------------------------------------------- utilidades
+
+_robots = {}
+
+
+def permitido(url):
+    p = urllib.parse.urlparse(url)
+    base = f"{p.scheme}://{p.netloc}"
+    if base not in _robots:
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            req = urllib.request.Request(base + "/robots.txt", headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                rp.parse(r.read().decode("utf-8", "replace").splitlines())
+        except Exception:
+            rp.parse([])  # sem robots.txt: tudo permitido
+        _robots[base] = rp
+    return _robots[base].can_fetch(USER_AGENT, url)
+
+
+def pedir(url, tentativas=3):
+    if not permitido(url):
+        raise PermissionError(f"robots.txt não permite: {url}")
+    for i in range(tentativas):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "pt-BR"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                dados = r.read().decode("utf-8", "replace")
+            time.sleep(PAUSA)
+            return dados
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                raise
+            espera = 10 * (i + 1)
+        except Exception:
+            espera = 10 * (i + 1)
+        if i < tentativas - 1:
+            time.sleep(espera)
+    raise RuntimeError(f"falhou depois de {tentativas} tentativas: {url}")
+
+
+def texto(h):
+    """HTML -> texto simples, uma informação por linha."""
+    h = re.sub(r"(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", h)
+    h = re.sub(r"(?i)<br\s*/?>", "\n", h)
+    h = re.sub(r"(?i)</(p|div|li|h\d|tr|section|article|span)>", "\n", h)
+    h = re.sub(r"<[^>]+>", " ", h)
+    h = html.unescape(h)
+    h = re.sub(r"[ \t\u00a0]+", " ", h)
+    return "\n".join(l.strip() for l in h.splitlines() if l.strip())
+
+
+def campo(txt, *nomes):
+    for nome in nomes:
+        m = re.search(rf"(?im)^\s*{nome}\s*:?\s*(.+?)\s*$", txt)
+        if m and m.group(1).strip(" :-"):
+            return m.group(1).strip(" :-")
+    return None
+
+
+def data_br(s):
+    """'28/08/2026' ou '12 de maio de 2026' -> '2026-08-28'."""
+    if not s:
+        return None
+    m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", s)
+    if m:
+        return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
+    meses = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho",
+             "agosto", "setembro", "outubro", "novembro", "dezembro"]
+    m = re.search(r"(\d{1,2}) de (\w+) de (\d{4})", s.lower())
+    if m and m.group(2) in meses:
+        return f"{m.group(3)}-{meses.index(m.group(2)) + 1:02d}-{int(m.group(1)):02d}"
+    m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
+    if m:
+        return m.group(0)
+    return None
+
+
+def ano(s):
+    m = re.search(r"\b(19[5-9]\d|20\d\d)\b", s or "")
+    return int(m.group(1)) if m else None
+
+
+PLATAFORMAS = [
+    (r"\bps ?vita\b|playstation vita", "psvita"),
+    (r"\bpsp\b|playstation portable", "psp"),
+    (r"\bps ?5\b|playstation 5", "ps5"),
+    (r"\bps ?4\b|playstation 4", "ps4"),
+    (r"\bps ?3\b|playstation 3", "ps3"),
+    (r"\bps ?2\b|playstation 2", "ps2"),
+    (r"\bps ?1\b|\bpsx\b|playstation 1|^playstation$|playstation one", "ps1"),
+    (r"xbox ?series", "xboxseries"),
+    (r"xbox ?one", "xboxone"),
+    (r"\bx ?360\b|xbox ?360", "xbox360"),
+    (r"^xbox$|xbox cl[áa]ssico|\bxbox\b(?! ?(360|one|series))", "xbox"),
+    (r"switch 2", "switch2"),
+    (r"\bns\b|switch", "switch"),
+    (r"wii ?u", "wiiu"),
+    (r"\bwii\b", "wii"),
+    (r"\bngc\b|\bgc\b|gamecube|game cube", "gamecube"),
+    (r"\bn64\b|nintendo 64", "n64"),
+    (r"\b3ds\b", "3ds"),
+    (r"\bnds\b|\bdsi?\b|nintendo ds", "nds"),
+    (r"\bgba\b|game ?boy advance", "gba"),
+    (r"\bgbc\b|game ?boy colou?r", "gbc"),
+    (r"\bgb\b|^game ?boy$", "gb"),
+    (r"super nes|\bsnes\b|super nintendo", "snes"),
+    (r"\bnes\b|^nintendo$|famicom", "nes"),
+    (r"mega ?drive|genesis", "megadrive"),
+    (r"master ?system", "mastersystem"),
+    (r"sega ?cd|mega ?cd", "segacd"),
+    (r"saturn", "saturn"),
+    (r"dreamcast", "dreamcast"),
+    (r"android", "android"),
+    (r"\bios\b|iphone", "ios"),
+    (r"\bpc\b|computador|windows|steam", "pc"),
+]
+
+
+def plataformas(s):
+    """Texto de plataforma(s) -> lista de códigos do UmaTic. Desconhecidas ficam de fora."""
+    achadas = []
+    for parte in re.split(r",|/|\be\b|\+|&|\|", (s or "").lower()):
+        parte = parte.strip()
+        for padrao, cod in PLATAFORMAS:
+            if parte and re.search(padrao, parte):
+                if cod not in achadas:
+                    achadas.append(cod)
+                break
+    return achadas
+
+
+RE_IA = re.compile(
+    r"(intelig[êe]ncia artificial|\bI\.?A\.?\b(?= ?(generativa|para|na|no|nas|nos|de|da|do|foi|\)|,|\.|$))"
+    r"|tradu[çc][ãa]o autom[áa]tica|machine translation|chat ?gpt|\bdeepl\b|elevenlabs"
+    r"|vo(z|zes) (sint[ée]tica|gerada|clonada)s?|(tradu[çc][ãa]o|dublagem|vozes?) (feita |gerada )?(por|com|via|de|usando) (IA|I\.A\.))",
+    re.IGNORECASE,
+)
+RE_NEGA = re.compile(r"(sem|n[ãa]o|nenhuma?|zero)\W+(\w+\W+){0,3}$", re.IGNORECASE)
+
+
+def feita_com_ia(txt):
+    for m in RE_IA.finditer(txt or ""):
+        antes = txt[max(0, m.start() - 40):m.start()]
+        if not RE_NEGA.search(antes):
+            return True
+    return False
+
+
+def percentuais(txt):
+    """{'textos': 100, 'dublagem': 50, ...} a partir de linhas 'Textos: 100%'."""
+    p = {}
+    for nome, valor in re.findall(r"(?im)^\s*([A-Za-zÀ-ú\- ]{3,25}?)\s*:?\s*(\d{1,3})\s*%", txt or ""):
+        p[nome.strip().lower()] = int(valor)
+    return p
+
+
+def componentes_de(perc, titulo="", dublagem=False):
+    comp = []
+    chaves = " ".join(perc)
+    if not perc or re.search(r"texto|tradu", chaves):
+        comp.append("texto")
+    if re.search(r"v[íi]deo|legenda", chaves):
+        comp.append("legendas")
+    if re.search(r"gr[áa]fico|textura|imagen", chaves):
+        comp.append("texturas")
+    if dublagem or re.search(r"dublag|[áa]udio|vozes", chaves) or re.search(r"dublad|dublagem", titulo or "", re.I):
+        comp.append("dublagem")
+        if "texto" in comp and not re.search(r"texto|tradu", chaves) and perc:
+            comp.remove("texto")
+    return comp or ["texto"]
+
+
+def estagio_de(perc, titulo="", versao=""):
+    alvo = f"{titulo} {versao}".lower()
+    if re.search(r"\balpha\b|\balfa\b", alvo):
+        return "alpha"
+    if re.search(r"\bbeta\b|\bdemo\b|pr[ée]via", alvo):
+        return "beta"
+    principais = [v for k, v in perc.items() if re.search(r"texto|tradu|dublag", k)]
+    if principais and min(principais) < 100:
+        return "parcial"
+    return "completa"
+
+
+def registro(**kw):
+    base = {
+        "fonte": None, "link": None, "titulo": None, "ano": None, "plataformas": [],
+        "equipe": None, "equipe_deduzida": False, "versao": None, "lancamento": None,
+        "componentes": ["texto"], "estagio": "completa", "baseada_em": None,
+        "progresso": None, "ia": False, "apoiadores": None, "site_do_grupo": False,
+    }
+    base.update(kw)
+    return base
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+# ---------------------------------------------------------------- fontes
+
+def coletar_joao13(limite=None):
+    """WordPress: usa a API REST pública (/wp-json/wp/v2/posts)."""
+    regs, pagina, total_paginas = [], 1, None
+    while True:
+        url = f"https://joao13traducoes.com/wp-json/wp/v2/posts?per_page=100&page={pagina}&_fields=date,link,title,content"
+        try:
+            posts = json.loads(pedir(url))
+        except urllib.error.HTTPError as e:
+            if e.code == 400:
+                break
+            raise
+        if not posts:
+            break
+        for p in posts:
+            titulo_post = html.unescape(p["title"]["rendered"])
+            m = re.match(r"\s*\[([^\]]+)\]\s*(.+)$", titulo_post)
+            if not m:
+                continue  # notícias e outros posts sem [PLATAFORMA]
+            txt = texto(p["content"]["rendered"])
+            if "ESPECIFICAÇÕES" not in txt.upper():
+                continue
+            nome = campo(txt, "Nome do Jogo") or re.sub(r"\s+v\d.*$", "", m.group(2))
+            plats = plataformas(campo(txt, "Plataforma") or m.group(1))
+            if not plats:
+                continue
+            versoes = re.findall(r"(?im)^\s*Vers[ãa]o\s*:\s*([\w.\-]+)\s*\(([^)]*)\)", txt)
+            versao = versoes[0][0] if versoes else None
+            lanc = data_br(versoes[0][1]) if versoes else None
+            # Equipe: o grupo; se não houver ("Nenhum"), quem adaptou; senão, o autor.
+            grupos = re.search(r"(?is)GRUPOS:\s*\n(.+?)\n(?:SITES|ESTADO|AGRADEC|OBSERV|NOVIDADES|ATEN)", txt)
+            grupo = grupos.group(1).strip().replace("\n", ", ") if grupos else None
+            if grupo and grupo.lower().startswith("nenhum"):
+                grupo = None
+            adapt = re.search(r"(?is)ADAPTA[ÇC][ÃA]O:\s*\n\s*Autor\s*:\s*(.+?)\n", txt)
+            autor = re.search(r"(?is)TRADUTORES RESPONS[ÁA]VEIS:\s*\n\s*Autor\s*:\s*(.+?)\n", txt)
+            autor = autor.group(1).strip() if autor else None
+            equipe = grupo or (adapt.group(1).strip() if adapt else None) or autor
+            baseada = None
+            if autor and autor.lower().startswith("oficial") and adapt:
+                baseada = "tradução oficial de outra versão do jogo"
+            estado = re.search(r"(?is)ESTADO DA TRADU[ÇC][ÃA]O:\s*\n(.+?)\n(?:[A-ZÀ-Ú ]{5,}:)", txt)
+            perc = percentuais(estado.group(1) if estado else "")
+            regs.append(registro(
+                fonte="joao13traducoes.com", link=p["link"], titulo=nome,
+                ano=ano(campo(txt, "Lançamento")), plataformas=plats, equipe=equipe,
+                versao=versao, lancamento=lanc or p["date"][:10],
+                componentes=componentes_de(perc, titulo_post),
+                estagio=estagio_de(perc, titulo_post, versao or ""),
+                progresso=perc.get("textos"), baseada_em=baseada, ia=feita_com_ia(txt),
+            ))
+        if total_paginas is None:
+            log(f"joao13: página {pagina}…")
+        pagina += 1
+        if limite and len(regs) >= limite:
+            break
+    return regs
+
+
+def coletar_brgames(limite=None):
+    regs, links = [], []
+    pagina = 1
+    while True:
+        h = pedir(f"https://www.brgames.org/traducoes?pagina={pagina}")
+        novos = [l for l in dict.fromkeys(re.findall(r'href="((?:https://www\.brgames\.org)?/traducao/\d+/[^"#?]+)"', h))]
+        novos = [urllib.parse.urljoin("https://www.brgames.org", l) for l in novos]
+        novos = [l for l in novos if l not in links]
+        if not novos:
+            break
+        links += novos
+        pagina += 1
+        if limite and len(links) >= limite:
+            break
+    log(f"brgames: {len(links)} páginas de tradução")
+    for i, link in enumerate(links[: limite or None]):
+        try:
+            txt = texto(pedir(link))
+        except Exception as e:
+            log(f"  pulei {link}: {e}")
+            continue
+        sistema = campo(txt, "Sistema")
+        plats = plataformas(sistema)
+        nome = None
+        m = re.search(r"(?m)^(.+)\n(?:Computador|Playstation|Super|Mega|Master|Nintendo|Game|Sega|Xbox|PSP|Arcade|Neo|PC)[^\n]*·", txt)
+        if m:
+            nome = m.group(1).strip()
+        nome = nome or campo(txt, "Nome")
+        if not nome or not plats:
+            continue
+        dublado = bool(re.search(r"dublad", nome, re.I))
+        nome_limpo = re.sub(r"\s*\((?:traduzido|dublado|traduzido e dublado)[^)]*\)\s*", " ", nome, flags=re.I).strip()
+        grupo = campo(txt, "Grupo")
+        tradutor = campo(txt, "Tradutor")
+        equipe = grupo if grupo and grupo not in ("???", "-") else (tradutor if tradutor and tradutor not in ("???", "-") else None)
+        deduzida = False
+        prog = campo(txt, "Progresso")
+        prog = int(re.sub(r"\D", "", prog)) if prog and re.search(r"\d", prog) else None
+        versao = campo(txt, "Versão do patch")
+        versao = None if not versao or "?" in versao else versao
+        nota = re.search(r"(?is)Nota da tradu[çc][ãa]o\s*\n(.+?)(?:\nAviso importante|\nArquivo|\nTutorial|$)", txt)
+        nota = nota.group(1) if nota else ""
+        comp = componentes_de({}, nome, dublagem=dublado or bool(re.search(r"\bdublad", nota, re.I)))
+        if re.search(r"v[íi]deos? .{0,20}legendad|legendas", nota, re.I) and "legendas" not in comp:
+            comp.insert(1, "legendas")
+        if re.search(r"gr[áa]fico.{0,30}(editad|traduzid)", nota, re.I) and "texturas" not in comp:
+            comp.append("texturas")
+        regs.append(registro(
+            fonte="brgames.org", link=link, titulo=nome_limpo, ano=ano(campo(txt, "Lançamento")),
+            plataformas=plats, equipe=equipe, equipe_deduzida=deduzida, versao=versao,
+            componentes=comp, estagio="parcial" if prog is not None and prog < 100 else "completa",
+            progresso=prog, ia=feita_com_ia(nota),
+        ))
+        if i % 100 == 0:
+            log(f"  brgames: {i}/{len(links)}")
+    return regs
+
+
+def _blogger(base, limite=None):
+    entradas, inicio = [], 1
+    while True:
+        dados = json.loads(pedir(f"{base}/feeds/posts/default?alt=json&max-results=150&start-index={inicio}"))
+        e = dados["feed"].get("entry", [])
+        if not e:
+            break
+        entradas += e
+        inicio += len(e)
+        if limite and len(entradas) >= limite:
+            break
+    return entradas
+
+
+def coletar_hnnewgames(limite=None):
+    regs = []
+    for e in _blogger("https://hnnewgamesofficial.blogspot.com", limite):
+        titulo_post = e["title"]["$t"]
+        if titulo_post.lower().startswith("[projeto]"):
+            continue  # projeto anunciado, não lançado
+        m = re.match(r"(.+?)\s+V(\d[\w.]*)\b(.*?)-\s*Portugu[êe]s[^-]*-\s*(.+)$", titulo_post, re.I)
+        if not m:
+            continue
+        txt = texto(e["content"]["$t"])
+        nome = campo(txt, "Nome do jogo") or m.group(1).strip()
+        plats = plataformas(campo(txt, "Plataforma") or m.group(4))
+        if not plats:
+            continue
+        link = next(l["href"] for l in e["link"] if l["rel"] == "alternate")
+        # A seção "Equipe" lista nomes ("Textos: Bruno Games BH"); a de status, percentuais.
+        equipe_sec = re.search(r"(?is)\nEquipe\s*\n(.+?)\n(?:Sites Parceiros|Imagens|Link para)", txt)
+        nomes = []
+        if equipe_sec:
+            for linha in equipe_sec.group(1).splitlines():
+                mm = re.match(r"\s*(Textos|Tradu[çc][ãa]o|Dublagem)\s*:\s*(.+)$", linha, re.I)
+                if mm and "%" not in mm.group(2):
+                    for n in re.split(r",| e ", mm.group(2)):
+                        n = n.strip()
+                        if n and n not in nomes:
+                            nomes.append(n)
+        status = re.search(r"(?is)Status da Tradu[çc][ãa]o\s*\n(.+?)\n(?:Equipe|Imagens|Link)", txt)
+        perc = percentuais(status.group(1) if status else "")
+        regs.append(registro(
+            fonte="hnnewgamesofficial.blogspot.com", link=link, titulo=nome,
+            ano=ano(campo(txt, "Data de lançamento")), plataformas=plats,
+            equipe=", ".join(nomes) if nomes else "HNNEWGAMES", versao=m.group(2),
+            lancamento=e["published"]["$t"][:10],
+            componentes=componentes_de(perc, titulo_post), estagio=estagio_de(perc, titulo_post, m.group(2)),
+            progresso=perc.get("textos"), ia=feita_com_ia(txt), site_do_grupo=True,
+        ))
+    return regs
+
+
+def coletar_centraldetraducoes(limite=None):
+    regs = []
+    for e in _blogger("https://www.centraldetraducoes.net.br", limite):
+        titulo_post = e["title"]["$t"]
+        m = re.match(r"\s*(Tradu[çc][ãa]o \+ Dublagem|Tradu[çc][ãa]o|Dublagem) d[oae]s? (.+?)\s+[–-]\s+([^\[]+?)\s*\[PT-BR\]", titulo_post, re.I)
+        if not m:
+            continue
+        txt = texto(e["content"]["$t"])
+        tipo = m.group(1).lower()
+        plats = plataformas(campo(txt, "Plataforma") or m.group(3))
+        if not plats:
+            continue
+        link = next(l["href"] for l in e["link"] if l["rel"] == "alternate")
+        dublagem = "dublagem" in tipo
+        comp = ["dublagem"] if tipo.startswith("dublagem") else (["texto", "dublagem"] if dublagem else ["texto"])
+        if re.search(r"texturas? (tamb[ée]m )?(foram )?traduzid", txt, re.I) and "texturas" not in comp and "texto" in comp:
+            comp.append("texturas")
+        dublador = campo(txt, r"Dublador\(es\)")
+        baseada = "dublagem oficial de outra versão do jogo" if dublador and "oficial" in dublador.lower() else None
+        regs.append(registro(
+            fonte="centraldetraducoes.net.br", link=link, titulo=m.group(2).strip(),
+            plataformas=plats, equipe="Central de Traduções", versao=campo(txt, "Versão"),
+            lancamento=data_br(campo(txt, "Lançamento")) or e["published"]["$t"][:10],
+            componentes=comp, estagio=estagio_de({}, titulo_post, campo(txt, "Versão") or ""),
+            baseada_em=baseada, ia=feita_com_ia(txt), site_do_grupo=True,
+        ))
+    return regs
+
+
+def coletar_jumpman(limite=None):
+    regs = []
+    mapa = pedir("https://www.jumpmanclubbrasil.com.br/sitemap-0.xml")
+    links = [l for l in re.findall(r"<loc>([^<]+/post/[^<]+)</loc>", mapa) if "tutorial" not in l]
+    for link in links[: limite or None]:
+        h = pedir(link)
+        og = re.search(r'property="og:title" content="([^"]+)"', h)
+        titulo_post = html.unescape(og.group(1)) if og else ""
+        if "[PROJETO" in titulo_post.upper():
+            continue  # em andamento e sem download: ainda não lançado
+        txt = texto(h)
+        nome = campo(txt, "Nome")
+        if nome:
+            nome = re.split(r"Plataforma\s*:", nome)[0].strip()
+        plats_txt = campo(txt, "Plataforma")
+        plats = plataformas(re.split(r"Formato\s*:", plats_txt or "")[0])
+        if not nome or not plats:
+            continue
+        v = re.search(r"\bv(\d+(?:\.\d+)*)", titulo_post)
+        pub = re.search(r'property="article:published_time" content="([^"]+)"', h)
+        perc = percentuais(re.sub(r"(?i)(Textos|Acentos|Gr[áa]ficos|Revis[ãa]o(?: In-Game)?|Dublagem)\s*:", r"\n\1:", txt))
+        regs.append(registro(
+            fonte="jumpmanclubbrasil.com.br", link=link, titulo=nome, plataformas=plats,
+            equipe="JumpmanClub Brasil", versao=v.group(1) if v else None,
+            lancamento=pub.group(1)[:10] if pub else None,
+            componentes=componentes_de(perc, titulo_post), estagio=estagio_de(perc, titulo_post),
+            progresso=perc.get("textos"), ia=feita_com_ia(txt), site_do_grupo=True,
+        ))
+    return regs
+
+
+def coletar_pkg(limite=None):
+    regs = []
+    links = []
+    for n in (1, 2, 3, 4):
+        try:
+            mapa = pedir(f"https://pkgtraducoes.com.br/traducoes-sitemap{n}.xml")
+        except Exception:
+            break
+        links += [l for l in re.findall(r"<loc>(https://pkgtraducoes\.com\.br/traducoes/[^<]+)</loc>", mapa)]
+    links = list(dict.fromkeys(links))
+    log(f"pkg: {len(links)} páginas de tradução")
+    for i, link in enumerate(links[: limite or None]):
+        try:
+            h = pedir(link)
+        except Exception as e:
+            log(f"  pulei {link}: {e}")
+            continue
+        txt = texto(h)
+        tt = re.search(r"<title>([^<]+)</title>", h)
+        nome = html.unescape(tt.group(1)).rsplit(" - Traduções PKG", 1)[0].strip() if tt else None
+        if not nome:
+            continue
+        nome = re.sub(r"\s*\((?:PC|SWITCH|PC E SWITCH|PC STEAM)[^)]*\)", "", nome, flags=re.I).strip()
+        lanc = re.search(r"LAN[ÇC]AMENTO\s*·\s*(\d{2}/\d{2}/\d{4})", txt)
+        origem = re.search(r"ORIGEM\s*·\s*([^\n]+?)(?=Nintendo|PC\b|PlayStation|Xbox|\n|$)", txt)
+        bloco = re.search(r"ORIGEM\s*·[^\n]*", txt)
+        plats = plataformas(", ".join(re.findall(r"(Nintendo Switch 2|Nintendo Switch|PC|PlayStation \d|Xbox[^\n,]*?)(?=Nintendo|PC|PlayStation|Xbox|\n|$)", bloco.group(0) if bloco else "")))
+        if not plats:
+            continue
+        status = re.search(r"(?is)STATUS DA TRADU[ÇC][ÃA]O\s*(.+?)(?:◆|ATEN[ÇC][ÃA]O|ÚLTIMAS)", txt)
+        perc = {}
+        for k, v in re.findall(r"(Tradu[çc][ãa]o|Revis[ãa]o|Texturas|Dublagem)\s*(\d{1,3})%", status.group(1) if status else ""):
+            perc[k.lower()] = int(v)
+        apoio = None
+        if "EXCLUSIVO PARA PATRONOS" in txt:
+            quando = re.search(r"p[úu]blica em (\d{2}/\d{2}/\d{4})", txt)
+            apoio = data_br(quando.group(1)) if quando else "sim"
+        comp = componentes_de(perc, nome)
+        if "texturas" in perc and perc["texturas"] > 0 and "texturas" not in comp:
+            comp.append("texturas")
+        regs.append(registro(
+            fonte="pkgtraducoes.com.br", link=link, titulo=nome, plataformas=plats,
+            equipe=(origem.group(1).strip() if origem else None) or "PKG Traduções",
+            lancamento=data_br(lanc.group(1)) if lanc else None, componentes=comp,
+            estagio=estagio_de({"tradução": perc.get("tradução", perc.get("traducao", 100))}, nome),
+            progresso=perc.get("tradução"), apoiadores=apoio, ia=feita_com_ia(txt), site_do_grupo=True,
+        ))
+        if i % 100 == 0:
+            log(f"  pkg: {i}/{len(links)}")
+    return regs
+
+
+FONTES = {
+    "joao13": coletar_joao13,
+    "brgames": coletar_brgames,
+    "hnnewgames": coletar_hnnewgames,
+    "jumpman": coletar_jumpman,
+    "central": coletar_centraldetraducoes,
+    "pkg": coletar_pkg,
+}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--fontes", default=",".join(FONTES))
+    ap.add_argument("--limite", type=int, default=None, help="para testes: no máximo N por fonte")
+    args = ap.parse_args()
+
+    anterior = {}
+    if SAIDA.exists():
+        anterior = json.loads(SAIDA.read_text(encoding="utf-8"))
+    por_fonte = anterior.get("por_fonte", {})
+
+    falhas = []
+    for nome in [f.strip() for f in args.fontes.split(",") if f.strip()]:
+        log(f"== {nome} ==")
+        try:
+            regs = FONTES[nome](args.limite)
+        except Exception as e:  # uma fonte fora do ar não derruba as outras
+            log(f"ERRO em {nome}: {e} (mantidos os dados anteriores dessa fonte)")
+            falhas.append(nome)
+            continue
+        if not regs:
+            log(f"AVISO: {nome} não devolveu nada (mantidos os dados anteriores)")
+            falhas.append(nome)
+            continue
+        por_fonte[nome] = regs
+        log(f"{nome}: {len(regs)} traduções ({sum(r['ia'] for r in regs)} com IA)")
+
+    SAIDA.parent.mkdir(parents=True, exist_ok=True)
+    SAIDA.write_text(json.dumps({
+        "coletado_em": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        "por_fonte": por_fonte,
+    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    total = sum(len(v) for v in por_fonte.values())
+    log(f"Total: {total} registros em {SAIDA}")
+    return 1 if falhas and len(falhas) == len(args.fontes.split(",")) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
