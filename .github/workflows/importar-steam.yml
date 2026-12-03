@@ -37,7 +37,8 @@ jobs:
       - name: Salvar no repositório
         id: commit
         run: |
-          if git diff --quiet -- dados/steam; then
+          # "status" também enxerga arquivo novo (o "diff" não enxerga).
+          if [ -z "$(git status --porcelain -- dados/steam)" ]; then
             echo "Nada mudou."
             echo "mudou=false" >> "$GITHUB_OUTPUT"
             exit 0

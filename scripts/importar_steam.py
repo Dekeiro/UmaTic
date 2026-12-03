@@ -179,15 +179,48 @@ def main():
 
     hoje = date.today().isoformat()
     jogos = []
+    # Motivos de recusa, para conferir no log se a Steam respondeu direito.
+    motivos = {"nao_encontrado": 0, "nao_e_jogo": 0, "sem_avaliacoes": 0,
+               "poucas_avaliacoes": 0, "sem_ptbr": 0, "sem_nome": 0}
+    lotes_vazios_seguidos = 0
     for i in range(0, len(appids), POR_LOTE):
         lote = appids[i:i + POR_LOTE]
-        for item in pedir_itens(lote):
-            if item.get("success") != 1 or item.get("type", 0) != 0:
-                continue  # não encontrado, ou não é jogo (DLC, demo…)
+        itens = pedir_itens(lote)
+        # A Steam às vezes responde sem dados quando está sobrecarregada.
+        # Nesse caso espera e pede de novo, em vez de recusar os jogos.
+        for espera in (30, 60, 120):
+            if itens and any("reviews" in it or "supported_languages" in it for it in itens):
+                break
+            print(f"  Lote sem dados (a partir de {lote[0]}); esperando {espera}s…", flush=True)
+            time.sleep(espera)
+            itens = pedir_itens(lote)
+        if not itens or not any("reviews" in it or "supported_languages" in it for it in itens):
+            lotes_vazios_seguidos += 1
+            if lotes_vazios_seguidos >= 3:
+                sys.exit("ERRO: a Steam parou de mandar dados dos jogos. Nada foi alterado; tente mais tarde.")
+            continue
+        lotes_vazios_seguidos = 0
+        for item in itens:
+            if item.get("success") != 1:
+                motivos["nao_encontrado"] += 1
+                continue
+            if item.get("type", 0) != 0:
+                motivos["nao_e_jogo"] += 1  # DLC, demo, software…
+                continue
             componentes = ptbr_de(item)
             avaliacoes = avaliacoes_de(item)
             titulo = limpar_titulo(item.get("name"))
-            if not componentes or not titulo or avaliacoes < args.min_avaliacoes:
+            if "reviews" not in item:
+                motivos["sem_avaliacoes"] += 1
+                continue
+            if avaliacoes < args.min_avaliacoes:
+                motivos["poucas_avaliacoes"] += 1
+                continue
+            if not componentes:
+                motivos["sem_ptbr"] += 1
+                continue
+            if not titulo:
+                motivos["sem_nome"] += 1
                 continue
             jogos.append({
                 "appid": item["appid"],
@@ -197,8 +230,10 @@ def main():
                 "ano": ano_de(item),
             })
         if (i // POR_LOTE) % 20 == 0:
-            print(f"  {min(i + POR_LOTE, len(appids))}/{len(appids)} consultados, {len(jogos)} aceitos…", flush=True)
+            print(f"  {min(i + POR_LOTE, len(appids))}/{len(appids)} consultados, {len(jogos)} aceitos, recusados: {motivos}", flush=True)
         time.sleep(PAUSA)
+
+    print(f"Recusados: {motivos}", flush=True)
 
     if not jogos:
         sys.exit("ERRO: nenhum jogo aceito; algo deu errado. O arquivo anterior foi mantido.")
