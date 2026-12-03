@@ -101,6 +101,8 @@ Toda quinta-feira, o GitHub Actions lê os sites brasileiros de tradução abaix
 
 Ficam de fora enquanto recusarem acesso automático: jumpmanclubbrasil.com.br e triforce-heroes.com.br.
 
+**Acervo secundário.** Dois sites que distribuem os jogos já traduzidos (romsportugues.com e jogostraduzidos.com) são lidos só para completar dados (equipe, ano) e achar traduções que não aparecem em outro lugar. Eles **nunca** viram link nem são citados nas observações. Uma tradução encontrada só neles aparece com `link: null`, `fonte: "acervo secundário (sem link)"` e uma observação explicando. Traduções oficiais listadas nesses sites são ignoradas.
+
 Regras da coleta:
 
 - respeita o `robots.txt` de cada site, se identifica como `UmaTicBot` e espera 2 segundos entre um pedido e outro;

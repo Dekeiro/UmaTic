@@ -318,6 +318,7 @@ def registro(**kw):
         "componentes": ["texto"], "estagio": "completa", "baseada_em": None,
         "progresso": None, "ia": False, "apoiadores": None, "site_do_grupo": False,
         "notas": [],
+        "secundaria": False,  # site que distribui o jogo já traduzido: nunca vira link
     }
     base.update(kw)
     return base
@@ -841,6 +842,81 @@ def coletar_retrojogos(limite=None):
     return regs
 
 
+def _wp_todos(base, rota, campos, limite=None):
+    """Todas as páginas de uma rota da API do WordPress."""
+    itens, pagina = [], 1
+    while True:
+        try:
+            lote = json.loads(pedir(f"{base}/wp-json/wp/v2/{rota}{'&' if '?' in rota else '?'}per_page=100&page={pagina}&_fields={campos}"))
+        except urllib.error.HTTPError as e:
+            if e.code == 400:
+                break
+            raise
+        if not lote:
+            break
+        itens += lote
+        pagina += 1
+        if limite and len(itens) >= limite:
+            break
+    return itens
+
+
+def coletar_romsportugues(limite=None):
+    """Fonte secundária: distribui ROMs já traduzidas. Só os metadados são usados
+    (jogo, plataforma, tradutor, ano); nunca o link."""
+    base = "https://romsportugues.com"
+    tradutores = {t["id"]: html.unescape(t["name"]) for t in _wp_todos(base, "tradutor", "id,name")}
+    anos = {t["id"]: t["name"] for t in _wp_todos(base, "ano", "id,name")}
+    cats = {c["id"]: html.unescape(c["name"]) for c in _wp_todos(base, "categories", "id,name")}
+    regs = []
+    for p in _wp_todos(base, "posts", "title,date,categories,tradutor,ano", limite):
+        titulo_post = html.unescape(p["title"]["rendered"]).strip()
+        plats = plataformas(", ".join(cats.get(c, "") for c in p.get("categories", [])))
+        if not plats:
+            continue
+        nomes = [tradutores[t] for t in p.get("tradutor", []) if t in tradutores]
+        if any(re.search(r"(?i)\boficial\b", n) for n in nomes):
+            continue  # tradução oficial, não de fã
+        nome = re.sub(r"\s*\((?:dublado|traduzido|legendado)[^)]*\)", "", titulo_post, flags=re.I).strip()
+        ano_jogo = next((int(anos[a]) for a in p.get("ano", []) if a in anos and str(anos[a]).isdigit()), None)
+        regs.append(registro(
+            fonte="romsportugues.com", titulo=nome, ano=ano_jogo, plataformas=plats,
+            equipe=", ".join(nomes) or None,
+            componentes=["texto"] + (["dublagem"] if re.search(r"(?i)dublad", titulo_post) else []),
+            secundaria=True,
+        ))
+    return regs
+
+
+def coletar_jogostraduzidos(limite=None):
+    """Fonte secundária: distribui jogos já traduzidos. Só os metadados são usados."""
+    regs = []
+    for p in _wp_todos("https://jogostraduzidos.com", "posts", "title,date,content", limite):
+        titulo_post = html.unescape(p["title"]["rendered"]).strip()
+        if re.search(r"(?i)\b(pack|packs|todos os jogos|roms\]|\d{2,} jogos|bezels?|bomba patch|all games|usa\s*[–-]\s*jap)\b", titulo_post):
+            continue
+        txt = texto(p["content"]["rendered"])
+        if re.search(r"(?i)tradu[çc][ãa]o oficial", txt):
+            continue  # tradução oficial (em geral PT-PT), não de fã
+        partes = [x.strip() for x in re.split(r"\s+[–-]\s+", titulo_post) if x.strip()]
+        if len(partes) < 2:
+            continue
+        plats = plataformas(partes[-1])
+        if not plats:
+            continue
+        nome = partes[0]
+        equipe = None
+        m = re.search(r"(?im)^\s*(?:TRADU[ÇC][ÃA]O|Tradutor(?:es)?|Grupos?)\s*[:–-]\s*(.+?)\s*$", txt)
+        if m and not re.search(r"(?i)^(cr[ée]ditos|100%|\d)", m.group(1)):
+            equipe = m.group(1).strip()
+        dub = re.search(r"(?i)dublad|dublagem", " ".join(partes[1:]))
+        regs.append(registro(
+            fonte="jogostraduzidos.com", titulo=nome, plataformas=plats, equipe=equipe,
+            componentes=["texto"] + (["dublagem"] if dub else []), secundaria=True,
+        ))
+    return regs
+
+
 def arrumar_titulo(t):
     return re.sub(r"\s+", " ", t or "").strip()
 
@@ -856,6 +932,8 @@ FONTES = {
     "pstraduz": coletar_pstraduz,
     "triforce": coletar_triforce,
     "retrojogos": coletar_retrojogos,
+    "romsportugues": coletar_romsportugues,
+    "jogostraduzidos": coletar_jogostraduzidos,
 }
 
 

@@ -147,7 +147,7 @@ def validar_traducao(t):
             erros.append("'link' deve começar com https://")
     if status == "sem-link-a-pedido" and link:
         erros.append("status 'sem-link-a-pedido' não pode ter 'link'")
-    if status == "lancada" and tipo == "fa" and not link:
+    if status == "lancada" and tipo == "fa" and not link and not t.get("fonte"):
         erros.append("tradução de fã lançada precisa de 'link' (ou use outro status)")
 
     for campo in ("lancamento", "descontinuada_em", "verificado_em"):
@@ -411,6 +411,8 @@ def juntar_fas(jogos, coletados):
     grupos = [(g["nome"], g["regs"]) for g in grupos]
 
     def ordem(r):
+        if r.get("secundaria"):
+            return 99  # nunca é a fonte principal quando há outra
         if r.get("site_do_grupo"):
             return 0
         f = r.get("fonte")
@@ -470,10 +472,13 @@ def juntar_fas(jogos, coletados):
                 notas.append("Exclusiva para apoiadores no lançamento.")
         if p.get("progresso") is not None and p["progresso"] < 100:
             notas.append(f"Progresso informado: {p['progresso']}%.")
+        so_secundaria = all(r.get("secundaria") for r in regs)
+        if so_secundaria:
+            notas.append("Encontrada só em sites que distribuem o jogo já traduzido; por isso fica sem link.")
         outras = []
         for r in regs[1:]:
-            if r["fonte"] == p["fonte"]:
-                continue
+            if r["fonte"] == p["fonte"] or r.get("secundaria"):
+                continue  # sites de ROM não são citados
             desc = r["fonte"]
             if r.get("equipe") and p.get("equipe") and not _mesma_equipe(r["equipe"], p["equipe"]):
                 desc += f" (como {r['equipe']})"
@@ -482,7 +487,7 @@ def juntar_fas(jogos, coletados):
         if outras:
             notas.append("Também listada em: " + ", ".join(outras) + ".")
         # Mesma fonte com páginas separadas por plataforma (ex.: PS3 e X360).
-        extras = [r["link"] for r in regs[1:] if r["fonte"] == p["fonte"] and r["link"] != p["link"]]
+        extras = [r["link"] for r in regs[1:] if r["fonte"] == p["fonte"] and r.get("link") and r["link"] != p["link"]]
         if extras:
             notas.append("Outras páginas: " + " ".join(extras[:3]))
 
@@ -496,8 +501,8 @@ def juntar_fas(jogos, coletados):
             "versao": p.get("versao") or primeiro("versao"),
             "baseada_em": primeiro("baseada_em"),
             "lancamento": p.get("lancamento") or primeiro("lancamento"),
-            "link": p["link"],
-            "fonte": p["fonte"],
+            "link": None if so_secundaria else p["link"],
+            "fonte": "acervo secundário (sem link)" if so_secundaria else p["fonte"],
             "verificado_em": coletado_em if any(r.get("site_do_grupo") for r in regs) else None,
             "observacoes": " ".join(notas) or None,
         }
