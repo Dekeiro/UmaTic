@@ -507,7 +507,8 @@ def juntar_fas(jogos, coletados):
             oficiais = [t for t in alvo["traducoes"] if t.get("tipo") == "oficial"
                         and set(t.get("plataformas") or []) & set(plats)
                         and set(t.get("componentes") or []) & set(comps)]
-            if oficiais:
+            revisao = "Revisão ou correção da tradução oficial." in (traducao["observacoes"] or "")
+            if oficiais and not revisao:
                 aviso = ("O jogo tem PT-BR oficial nesta plataforma, mas nem toda versão traz: "
                          "esta tradução de fã serve para edições sem o PT-BR (de outra região, "
                          "sem a atualização ou DLC de idioma) ou para quem prefere o áudio original.")
