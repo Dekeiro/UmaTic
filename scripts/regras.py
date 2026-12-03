@@ -498,6 +498,15 @@ def juntar_fas(jogos, coletados):
                 continue
             if not alvo.get("ano") and primeiro("ano"):
                 alvo["ano"] = primeiro("ano")
+            # O jogo já tem PT-BR oficial nessas plataformas: a de fã é uma alternativa
+            # (ex.: legendas em PT-BR com o áudio original em inglês).
+            oficiais = [t for t in alvo["traducoes"] if t.get("tipo") == "oficial"
+                        and set(t.get("plataformas") or []) & set(plats)
+                        and set(t.get("componentes") or []) & set(comps)]
+            if oficiais:
+                aviso = ("O jogo já tem tradução oficial em PT-BR nesta plataforma; "
+                         "esta tradução de fã é uma alternativa.")
+                traducao["observacoes"] = (aviso + " " + (traducao["observacoes"] or "")).strip()
             alvo["traducoes"].append(traducao)
         else:
             jid = criar_id(p["titulo"])
