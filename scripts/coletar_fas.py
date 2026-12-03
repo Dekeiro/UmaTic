@@ -917,6 +917,74 @@ def coletar_jogostraduzidos(limite=None):
     return regs
 
 
+def coletar_gamevicio(limite=None):
+    """GameVicio: a página /traducoes/ reúne as 449 traduções antigas de PC do grupo."""
+    h = pedir("https://www.gamevicio.com/traducoes/")
+    regs = []
+    for nome in re.findall(r"Tradu[çc][ãa]o para <strong>([^<]+)</strong>", h)[: limite or None]:
+        nome = html.unescape(nome).strip(" –-")
+        if not nome:
+            continue
+        regs.append(registro(
+            fonte="gamevicio.com", link="https://www.gamevicio.com/traducoes/", titulo=nome,
+            plataformas=["pc"], equipe="GameVicio", site_do_grupo=True,
+            notas=["Tradução antiga (de antes das versões da Steam); pode não funcionar nas versões atuais do jogo."],
+        ))
+    return regs
+
+
+def coletar_tribogamer(limite=None):
+    """Tribo Gamer: lista paginada (/traducoes/page-N.html) e a página de cada tradução."""
+    links, pagina = [], 1
+    while True:
+        url = "https://tribogamer.com/traducoes/" + ("" if pagina == 1 else f"page-{pagina}.html")
+        try:
+            h = pedir(url)
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                break
+            raise
+        achados = [urllib.parse.urljoin("https://tribogamer.com/", l)
+                   for l in re.findall(r'href="((?:https://tribogamer\.com)?/traducoes/\d+_[^"/]+\.html)"', h)]
+        novos = [l for l in dict.fromkeys(achados) if l not in links]
+        if not novos:
+            break
+        links += novos
+        pagina += 1
+        if limite and len(links) >= limite:
+            break
+    log(f"tribogamer: {len(links)} páginas de tradução")
+    regs = []
+    for i, link in enumerate(links[: limite or None]):
+        try:
+            h = pedir(link)
+        except Exception as e:
+            log(f"  pulei {link}: {e}")
+            continue
+        titulo = re.search(r"<h3[^>]*>\s*(Tradu[çc][ãa]o[^<]+)</h3>", h)
+        if not titulo:
+            continue
+        titulo = html.unescape(titulo.group(1)).strip()
+        m = re.match(r"(?i)(Tradu[çc][ãa]o(?: \+ Dublagem| e Dublagem)?|Dublagem) d[oae]s? (.+)$", titulo)
+        if not m:
+            continue
+        nome = m.group(2).strip()
+        campos = {}
+        for k, v in re.findall(r"<b>([^<]+)</b></div>\s*<div[^>]*>([^<]*)</div>", h):
+            campos[html.unescape(k).strip().lower()] = html.unescape(v).strip()
+        tipo = m.group(1).lower()
+        comp = ["dublagem"] if tipo.startswith("dublagem") else (["texto", "dublagem"] if "dublagem" in tipo else ["texto"])
+        regs.append(registro(
+            fonte="tribogamer.com", link=link, titulo=nome, plataformas=["pc"], equipe="Tribo Gamer",
+            versao=campos.get("versão"), lancamento=data_br(campos.get("lançamento")),
+            componentes=comp, site_do_grupo=True,
+            notas=["A tradução é distribuída por um instalador próprio do site; confira cada tela da instalação."],
+        ))
+        if i % 100 == 0:
+            log(f"  tribogamer: {i}/{len(links)}")
+    return regs
+
+
 def arrumar_titulo(t):
     return re.sub(r"\s+", " ", t or "").strip()
 
@@ -934,6 +1002,8 @@ FONTES = {
     "retrojogos": coletar_retrojogos,
     "romsportugues": coletar_romsportugues,
     "jogostraduzidos": coletar_jogostraduzidos,
+    "gamevicio": coletar_gamevicio,
+    "tribogamer": coletar_tribogamer,
 }
 
 

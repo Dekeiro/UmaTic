@@ -98,6 +98,8 @@ Toda quinta-feira, o GitHub Actions lê os sites brasileiros de tradução abaix
 | romhackers.org (PO.B.R.E) | página de cada tradução |
 | pstraduz.blogspot.com | páginas do blog |
 | retro-jogos.com | API pública do WordPress (só as categorias de tradução) |
+| gamevicio.com | página única com as traduções antigas de PC do grupo |
+| tribogamer.com | lista de traduções e página de cada uma |
 
 Ficam de fora enquanto recusarem acesso automático: jumpmanclubbrasil.com.br e triforce-heroes.com.br.
 
