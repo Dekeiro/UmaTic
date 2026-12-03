@@ -73,7 +73,7 @@ O UmaTic não depende de nenhuma loja: jogos de qualquer plataforma entram no ca
 | `plataformas` | `pc`, `ps2`, `ps3`, `switch`, etc. (lista completa em [`scripts/regras.py`](scripts/regras.py)) |
 | `estagio` | `alpha`, `beta`, `parcial`, `completa` |
 | `status` | `lancada`, `descontinuada`, `sem-link-a-pedido` |
-| `equipe` | Nome da equipe ou do autor (obrigatório para tradução de fã) |
+| `equipe` | Nome da equipe ou do autor. Nas traduções de fã coletadas, fica vazio quando o site não informa |
 | `versao` / `versao_jogo` | Versão da tradução e versão do jogo compatível |
 | `baseada_em` | Origem, quando for um port (ex.: "dublagem oficial do PS3") |
 | `lancamento` / `descontinuada_em` | Datas no formato `AAAA`, `AAAA-MM` ou `AAAA-MM-DD` |
@@ -83,6 +83,28 @@ O UmaTic não depende de nenhuma loja: jogos de qualquer plataforma entram no ca
 | `observacoes` | Notas livres |
 
 Campos sem informação vêm como `null`.
+
+## Traduções de fã coletadas automaticamente
+
+Toda quinta-feira, o GitHub Actions lê os sites brasileiros de tradução abaixo e junta as traduções e dublagens de fã ao catálogo (`dados/fas/coletados.json`):
+
+| Site | Como é lido |
+| --- | --- |
+| joao13traducoes.com | API pública do WordPress |
+| brgames.org | lista de traduções e página de cada uma |
+| hnnewgamesofficial.blogspot.com | feed público do Blogger |
+| centraldetraducoes.net.br | feed público do Blogger |
+| pkgtraducoes.com.br | catálogo do site e página de cada tradução |
+| jumpmanclubbrasil.com.br | página de cada tradução (o site está recusando acessos automáticos; fica de fora enquanto isso) |
+
+Regras da coleta:
+
+- respeita o `robots.txt` de cada site, se identifica como `UmaTicBot` e espera 2 segundos entre um pedido e outro;
+- guarda só dados objetivos e o link da **página** da tradução, nunca link de download;
+- a mesma tradução vista em vários sites vira uma entrada só; o link vem do site do próprio grupo, quando houver, e os outros sites aparecem em `observacoes`;
+- traduções que vêm do site do próprio grupo ficam com `verificado: true`; as que vêm só de sites que reúnem traduções de vários grupos ficam com `verificado: false`;
+- as observações avisam quando a página informa uso de inteligência artificial, quando a tradução saiu primeiro só para apoiadores e quando o progresso não está em 100%;
+- traduções de fã cadastradas à mão têm prioridade e não são duplicadas.
 
 ## Informações não verificadas
 
