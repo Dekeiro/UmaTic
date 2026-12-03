@@ -90,7 +90,7 @@ Parte do catálogo foi importada de uma lista de jogos lançados oficialmente em
 
 ## Jogos importados da Steam
 
-Toda segunda-feira, o GitHub Actions consulta a loja da Steam e importa sozinho os jogos com tradução oficial em português do Brasil que têm **500 avaliações ou mais**. Para cada jogo, a própria Steam informa se o PT-BR cobre a interface (`texto`), as legendas (`legendas`) e o áudio (`dublagem`). Essas traduções entram com `fonte: steam`, plataforma `pc` e `verificado: true`.
+Toda quarta-feira (depois da manutenção semanal da Steam, às terças), o GitHub Actions consulta a loja da Steam e importa sozinho os jogos com tradução oficial em português do Brasil que têm **500 avaliações ou mais**. Para cada jogo, a própria Steam informa se o PT-BR cobre a interface (`texto`), as legendas (`legendas`) e o áudio (`dublagem`). Essas traduções entram com `fonte: steam`, plataforma `pc` e `verificado: true`.
 
 - O resultado fica em [`dados/steam/importados.json`](dados/steam/importados.json). Esse arquivo é gerado pelo script [`scripts/importar_steam.py`](scripts/importar_steam.py) e não deve ser editado à mão.
 - Se o jogo já existe no catálogo (mesmo ID da Steam ou mesmo nome), a tradução da Steam é adicionada a ele. Se o jogo já tem uma tradução oficial de PC feita à mão, vale a feita à mão.

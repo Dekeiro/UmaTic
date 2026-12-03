@@ -4,7 +4,7 @@ name: Importar da Steam
 # (dados/steam/importados.json) e publica a API de novo.
 on:
   schedule:
-    - cron: "17 7 * * 1"   # toda segunda-feira, 04:17 (Brasília)
+    - cron: "17 7 * * 3"   # toda quarta-feira, 04:17 (Brasília), depois da manutenção de terça da Steam
   workflow_dispatch:
     inputs:
       min_avaliacoes:
