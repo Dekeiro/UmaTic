@@ -294,7 +294,13 @@ def componentes_de(perc, titulo="", dublagem=False):
 
 
 def estagio_de(perc, titulo="", versao=""):
-    alvo = f"{titulo} {versao}".lower()
+    # No título, só vale o que está entre parênteses/colchetes ou depois da versão
+    # ("Street Fighter Alpha 3" não é uma tradução em alpha).
+    marcas = " ".join(re.findall(r"[\[(]([^\])]*)[\])]", titulo or ""))
+    depois_versao = re.split(r"\bv\d", titulo or "", maxsplit=1, flags=re.I)
+    marcas += " " + (depois_versao[1] if len(depois_versao) > 1 else "")
+    marcas += " " + " ".join(re.findall(r"vers[ãa]o (?:alpha|alfa|beta|demo)", titulo or "", re.I))
+    alvo = f"{marcas} {versao}".lower()
     if re.search(r"\balpha\b|\balfa\b", alvo):
         return "alpha"
     if re.search(r"\bbeta\b|\bdemo\b|pr[ée]via", alvo):
@@ -686,7 +692,18 @@ def coletar_romhackers(limite=None):
         if equipe.lower() in ("", "undefined", "desconhecido", "-", "nenhum"):
             equipe = None
         # O título traz a equipe entre parênteses: "Final Fantasy II (Hexagon)".
+        entre = re.search(r"\(([^()]*)\)\s*$", nome)
         nome = re.sub(r"\s*\([^()]*\)\s*$", "", nome).strip() or nome
+        deduzida = False
+        if not equipe and entre and entre.group(1).strip():
+            equipe = entre.group(1).strip()
+        if not equipe:
+            # Último recurso: o endereço termina com o nome do grupo ("willow-antigeno").
+            slug_jogo = re.sub(r"[^a-z0-9]+", "-", nome.lower()).strip("-")
+            slug = link.rstrip("/").rsplit("/", 1)[-1]
+            if slug.startswith(slug_jogo + "-") and len(slug) > len(slug_jogo) + 2:
+                equipe = slug[len(slug_jogo) + 1:].replace("-", " ").title()
+                deduzida = True
         plats = plataformas(jogo.get("sistema"))
         if not plats:
             continue
@@ -705,7 +722,8 @@ def coletar_romhackers(limite=None):
         baseada, extras = detalhes_de_port(desc)
         regs.append(registro(
             fonte="romhackers.org", link=link, titulo=nome, ano=ano(jogo.get("data de lançamento")),
-            plataformas=plats, equipe=equipe, versao=None if not versao or versao in ("-", "?", "??") else versao,
+            plataformas=plats, equipe=equipe, equipe_deduzida=deduzida,
+            versao=None if not versao or versao in ("-", "?", "??") else versao,
             lancamento=data_br(trad.get("data de lançamento")), componentes=comp,
             estagio="parcial" if prog is not None and prog < 100 else estagio_de({}, nome, versao or ""),
             progresso=prog, baseada_em=baseada, ia=feita_com_ia(desc, link), notas=notas + extras,
