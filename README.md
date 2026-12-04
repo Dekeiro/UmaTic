@@ -84,6 +84,8 @@ O UmaTic não depende de nenhuma loja: jogos de qualquer plataforma entram no ca
 
 Campos sem informação vêm como `null`.
 
+Todo arquivo da API que é um objeto (info.json, jogos/{id}.json e steam/{appid}.json) traz o campo `_umatic` com a assinatura do projeto. Os apps podem ignorar esse campo.
+
 ## Traduções de fã coletadas automaticamente
 
 Toda quinta-feira, o GitHub Actions lê os sites brasileiros de tradução abaixo e junta as traduções e dublagens de fã ao catálogo (`dados/fas/coletados.json`):

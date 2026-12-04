@@ -52,7 +52,14 @@ def resumo(jogo):
     }
 
 
+ASSINATURA = "Dados da UmaTic - https://github.com/Dekeiro/UmaTic"
+
+
 def escrever(caminho, dados, compacto=False):
+    # Assinatura da UmaTic em todo arquivo que é um objeto. A lista jogos.json
+    # fica como está, para não mudar o formato que os apps já leem.
+    if isinstance(dados, dict):
+        dados = {**dados, "_umatic": ASSINATURA}
     caminho.parent.mkdir(parents=True, exist_ok=True)
     with open(caminho, "w", encoding="utf-8") as f:
         if compacto:
