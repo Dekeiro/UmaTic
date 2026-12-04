@@ -7,6 +7,8 @@ Como funciona:
   2. Para cada jogo, pergunta à Steam (IStoreBrowseService/GetItems) o que o
      PT-BR cobre (interface, legendas, áudio) e quantas avaliações o jogo tem.
   3. Guarda só os jogos com o mínimo de avaliações em dados/steam/importados.json.
+     Os jogos de curadores de PT-BR (lista CURADORES) entram com qualquer número
+     de avaliações, desde que a Steam confirme o PT-BR.
 
 O gerar_api.py junta esse arquivo com os jogos de dados/jogos/. Os dados feitos
 à mão sempre têm prioridade sobre os importados.
@@ -47,6 +49,13 @@ CABECALHOS = {
 }
 
 RE_APPID = re.compile(r'data-ds-appid="(\d+)"')
+
+# Curadores da Steam que listam jogos com PT-BR. Os jogos deles entram mesmo com
+# poucas avaliações, mas só se a própria Steam confirmar o PT-BR.
+CURADORES = {
+    31463022: "Jogos Dublados em Português",
+}
+URL_CURADOR = "https://store.steampowered.com/curator/{}/ajaxgetfilteredrecommendations/render/"
 
 
 def pedir(url, tentativas=5):
@@ -141,6 +150,29 @@ def pedir_itens(appids):
     return json.loads(pedir(url)).get("response", {}).get("store_items", [])
 
 
+def appids_de_curadores():
+    """Jogos listados pelos curadores. Se um curador falhar, segue sem ele."""
+    appids = set()
+    for curador, nome in CURADORES.items():
+        achados, inicio = set(), 0
+        try:
+            while True:
+                url = URL_CURADOR.format(curador) + "?" + urllib.parse.urlencode(
+                    {"query": "", "start": inicio, "count": 50})
+                html = json.loads(pedir(url)).get("results_html") or ""
+                novos = {int(a) for a in RE_APPID.findall(html)} - achados
+                if not novos:
+                    break
+                achados |= novos
+                inicio += 50
+                time.sleep(PAUSA)
+        except Exception as e:
+            print(f"AVISO: curador {nome} falhou ({e}); seguindo sem ele.", flush=True)
+        print(f"Curador {nome}: {len(achados)} jogos.", flush=True)
+        appids |= achados
+    return appids
+
+
 def ptbr_de(item):
     """Componentes em PT-BR de um item da Steam: texto, legendas, dublagem."""
     for idioma in item.get("supported_languages") or []:
@@ -192,6 +224,8 @@ def main():
 
     conferir_formato()
     appids = buscar_appids(args.max_paginas)
+    dos_curadores = appids_de_curadores()
+    appids = sorted(set(appids) | dos_curadores)
     print(f"{len(appids)} jogos para consultar.", flush=True)
 
     hoje = date.today().isoformat()
@@ -227,10 +261,11 @@ def main():
             componentes = ptbr_de(item)
             avaliacoes = avaliacoes_de(item)
             titulo = limpar_titulo(item.get("name"))
-            if "reviews" not in item:
+            curador = item.get("appid") in dos_curadores
+            if "reviews" not in item and not curador:
                 motivos["sem_avaliacoes"] += 1
                 continue
-            if avaliacoes < args.min_avaliacoes:
+            if avaliacoes < args.min_avaliacoes and not curador:
                 motivos["poucas_avaliacoes"] += 1
                 continue
             if not componentes:

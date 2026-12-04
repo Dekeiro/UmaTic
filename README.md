@@ -129,6 +129,8 @@ Toda quarta-feira (depois da manutenção semanal da Steam, às terças), o GitH
 - Para corrigir um jogo importado, crie ou edite o arquivo dele em `dados/jogos/` com o mesmo ID da Steam.
 - A importação também pode ser rodada na hora, em **Actions → Importar da Steam → Run workflow**.
 
+Também entram, com qualquer número de avaliações, os jogos do curador da Steam [Jogos Dublados em Português](https://store.steampowered.com/curator/31463022/), sempre conferindo na própria Steam que o jogo tem PT-BR.
+
 ## Registro histórico
 
 Traduções que chegaram a ser lançadas ao público, mesmo em beta, continuam no catálogo depois de descontinuadas. Se uma equipe pedir para não ter link, a tradução fica registrada com status `sem-link-a-pedido` e sem link. Projetos nunca lançados não entram, a não ser que a equipe concorde.
