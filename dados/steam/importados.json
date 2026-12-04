@@ -1,6 +1,6 @@
 {
  "fonte": "steam",
- "verificado_em": "2026-12-03",
+ "verificado_em": "2026-12-04",
  "min_avaliacoes": 500,
  "jogos": [
   {
@@ -10,7 +10,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 205947,
+   "avaliacoes": 206017,
    "ano": 2004
   },
   {
@@ -29,7 +29,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1265277,
+   "avaliacoes": 1265370,
    "ano": 2007
   },
   {
@@ -58,7 +58,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2843379,
+   "avaliacoes": 2844281,
    "ano": 2013
   },
   {
@@ -96,7 +96,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1104247,
+   "avaliacoes": 1104427,
    "ano": 2006
   },
   {
@@ -106,7 +106,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 110156,
+   "avaliacoes": 110163,
    "ano": 2013
   },
   {
@@ -125,7 +125,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 550,
+   "avaliacoes": 551,
    "ano": 2008
   },
   {
@@ -136,6 +136,15 @@
    ],
    "avaliacoes": 1244,
    "ano": 2009
+  },
+  {
+   "appid": 17500,
+   "titulo": "Zombie Panic! Source",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 7867,
+   "ano": 2007
   },
   {
    "appid": 17570,
@@ -260,7 +269,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 9636,
+   "avaliacoes": 9637,
    "ano": 2012
   },
   {
@@ -352,7 +361,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 381319,
+   "avaliacoes": 381491,
    "ano": 2013
   },
   {
@@ -412,7 +421,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 56063,
+   "avaliacoes": 56086,
    "ano": 2012
   },
   {
@@ -498,7 +507,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5893,
+   "avaliacoes": 5894,
    "ano": 2012
   },
   {
@@ -568,7 +577,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 63181,
+   "avaliacoes": 63193,
    "ano": 2012
   },
   {
@@ -587,7 +596,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 61852,
+   "avaliacoes": 61870,
    "ano": 2014
   },
   {
@@ -626,7 +635,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 10903,
+   "avaliacoes": 10908,
    "ano": 2014
   },
   {
@@ -647,6 +656,16 @@
    ],
    "avaliacoes": 1674,
    "ano": 2012
+  },
+  {
+   "appid": 218620,
+   "titulo": "PAYDAY 2",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 447344,
+   "ano": 2013
   },
   {
    "appid": 218680,
@@ -692,7 +711,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 122700,
+   "avaliacoes": 122752,
    "ano": 2015
   },
   {
@@ -702,7 +721,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 21185,
+   "avaliacoes": 21188,
    "ano": 2013
   },
   {
@@ -712,7 +731,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 52968,
+   "avaliacoes": 52984,
    "ano": 2013
   },
   {
@@ -722,7 +741,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 391916,
+   "avaliacoes": 391941,
    "ano": 2018
   },
   {
@@ -850,7 +869,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 104859,
+   "avaliacoes": 104890,
    "ano": 2015
   },
   {
@@ -893,6 +912,17 @@
    "ano": 2013
   },
   {
+   "appid": 227020,
+   "titulo": "Rise of Venice",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 338,
+   "ano": 2013
+  },
+  {
    "appid": 227080,
    "titulo": "Papo & Yo",
    "componentes": [
@@ -908,7 +938,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 772229,
+   "avaliacoes": 772475,
    "ano": 2012
   },
   {
@@ -1004,7 +1034,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 28421,
+   "avaliacoes": 28432,
    "ano": 2015
   },
   {
@@ -1014,7 +1044,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 684623,
+   "avaliacoes": 684822,
    "ano": 2013
   },
   {
@@ -1246,7 +1276,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 810226,
+   "avaliacoes": 810619,
    "ano": 2013
   },
   {
@@ -1346,7 +1376,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 56082,
+   "avaliacoes": 56086,
    "ano": 2014
   },
   {
@@ -1456,7 +1486,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 11590,
+   "avaliacoes": 11593,
    "ano": 2013
   },
   {
@@ -1465,7 +1495,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 15164,
+   "avaliacoes": 15173,
    "ano": 2015
   },
   {
@@ -1504,7 +1534,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 28994,
+   "avaliacoes": 28996,
    "ano": 2015
   },
   {
@@ -1542,7 +1572,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 101121,
+   "avaliacoes": 101134,
    "ano": 2019
   },
   {
@@ -1602,7 +1632,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 23686,
+   "avaliacoes": 23687,
    "ano": 2015
   },
   {
@@ -1611,7 +1641,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1205,
+   "avaliacoes": 1207,
    "ano": 2013
   },
   {
@@ -1701,6 +1731,15 @@
    "ano": 2014
   },
   {
+   "appid": 250820,
+   "titulo": "SteamVR",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 88724,
+   "ano": null
+  },
+  {
    "appid": 251130,
    "titulo": "Chroma Squad",
    "componentes": [
@@ -1716,7 +1755,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 276668,
+   "avaliacoes": 276699,
    "ano": 2024
   },
   {
@@ -1725,7 +1764,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2018,
+   "avaliacoes": 2019,
    "ano": 2014
   },
   {
@@ -1753,7 +1792,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1187201,
+   "avaliacoes": 1187667,
    "ano": 2018
   },
   {
@@ -1782,7 +1821,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 43071,
+   "avaliacoes": 43077,
    "ano": 2017
   },
   {
@@ -1830,7 +1869,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 220648,
+   "avaliacoes": 220696,
    "ano": 2015
   },
   {
@@ -1852,6 +1891,16 @@
     "dublagem"
    ],
    "avaliacoes": 12154,
+   "ano": 2014
+  },
+  {
+   "appid": 256390,
+   "titulo": "MotoGP14",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "avaliacoes": 444,
    "ano": 2014
   },
   {
@@ -1930,7 +1979,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1751,
+   "avaliacoes": 1752,
    "ano": 2014
   },
   {
@@ -1949,7 +1998,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 234483,
+   "avaliacoes": 234510,
    "ano": 2022
   },
   {
@@ -1969,7 +2018,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 142939,
+   "avaliacoes": 142978,
    "ano": 2016
   },
   {
@@ -1978,7 +2027,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 19993,
+   "avaliacoes": 19996,
    "ano": 2014
   },
   {
@@ -2066,7 +2115,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 36972,
+   "avaliacoes": 36975,
    "ano": 2014
   },
   {
@@ -2199,7 +2248,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 168944,
+   "avaliacoes": 168989,
    "ano": 2016
   },
   {
@@ -2315,7 +2364,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 22760,
+   "avaliacoes": 22774,
    "ano": 2017
   },
   {
@@ -2433,7 +2482,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 140413,
+   "avaliacoes": 140447,
    "ano": 2016
   },
   {
@@ -2500,7 +2549,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 404491,
+   "avaliacoes": 404631,
    "ano": 2015
   },
   {
@@ -2609,7 +2658,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 55649,
+   "avaliacoes": 55662,
    "ano": 2017
   },
   {
@@ -2717,7 +2766,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 278273,
+   "avaliacoes": 278323,
    "ano": 2016
   },
   {
@@ -2844,7 +2893,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 417597,
+   "avaliacoes": 417686,
    "ano": 2017
   },
   {
@@ -2874,7 +2923,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 858296,
+   "avaliacoes": 858518,
    "ano": 2015
   },
   {
@@ -2913,7 +2962,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 17180,
+   "avaliacoes": 17183,
    "ano": 2015
   },
   {
@@ -2922,7 +2971,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 212846,
+   "avaliacoes": 212887,
    "ano": 2018
   },
   {
@@ -3021,7 +3070,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1253,
+   "avaliacoes": 1255,
    "ano": 2025
   },
   {
@@ -3041,7 +3090,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10932,
+   "avaliacoes": 10934,
    "ano": 2019
   },
   {
@@ -3050,7 +3099,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 682,
+   "avaliacoes": 683,
    "ano": 2014
   },
   {
@@ -3160,7 +3209,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 110202,
+   "avaliacoes": 110235,
    "ano": 2017
   },
   {
@@ -3207,8 +3256,18 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 112262,
+   "avaliacoes": 112292,
    "ano": 2017
+  },
+  {
+   "appid": 306000,
+   "titulo": "Super Dungeon Bros",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "avaliacoes": 53,
+   "ano": 2016
   },
   {
    "appid": 306020,
@@ -3424,7 +3483,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 16444,
+   "avaliacoes": 16460,
    "ano": 2019
   },
   {
@@ -3497,6 +3556,16 @@
    ],
    "avaliacoes": 3870,
    "ano": 2018
+  },
+  {
+   "appid": 316320,
+   "titulo": "Disney•Pixar Cars Toon: Mater's Tall Tales",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "avaliacoes": 96,
+   "ano": 2010
   },
   {
    "appid": 316610,
@@ -3633,7 +3702,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 8368,
+   "avaliacoes": 8369,
    "ano": 2015
   },
   {
@@ -3684,7 +3753,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 27939,
+   "avaliacoes": 27947,
    "ano": 2016
   },
   {
@@ -3831,7 +3900,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3204,
+   "avaliacoes": 3205,
    "ano": 2017
   },
   {
@@ -3861,7 +3930,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 12168,
+   "avaliacoes": 12172,
    "ano": 2026
   },
   {
@@ -3911,7 +3980,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10601,
+   "avaliacoes": 10607,
    "ano": 2015
   },
   {
@@ -4020,7 +4089,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 662,
+   "avaliacoes": 663,
    "ano": 2014
   },
   {
@@ -4041,6 +4110,16 @@
    ],
    "avaliacoes": 12531,
    "ano": 2016
+  },
+  {
+   "appid": 333930,
+   "titulo": "Dirty Bomb",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 56762,
+   "ano": 2015
   },
   {
    "appid": 334420,
@@ -4381,7 +4460,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 72641,
+   "avaliacoes": 72639,
    "ano": 2016
   },
   {
@@ -4403,6 +4482,16 @@
    ],
    "avaliacoes": 12130,
    "ano": 2016
+  },
+  {
+   "appid": 350800,
+   "titulo": "Cannibal",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "avaliacoes": 36,
+   "ano": 2015
   },
   {
    "appid": 351030,
@@ -4599,7 +4688,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2259,
+   "avaliacoes": 2260,
    "ano": 2015
   },
   {
@@ -4668,7 +4757,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 83221,
+   "avaliacoes": 83241,
    "ano": 2015
   },
   {
@@ -4698,7 +4787,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 1578165,
+   "avaliacoes": 1578517,
    "ano": 2015
   },
   {
@@ -4720,6 +4809,15 @@
    ],
    "avaliacoes": 1123,
    "ano": 2016
+  },
+  {
+   "appid": 359620,
+   "titulo": "Call of Cthulhu: Prisoner of Ice",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 135,
+   "ano": 1995
   },
   {
    "appid": 359800,
@@ -4756,7 +4854,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 42485,
+   "avaliacoes": 42518,
    "ano": 2020
   },
   {
@@ -4814,7 +4912,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 119706,
+   "avaliacoes": 119717,
    "ano": 2016
   },
   {
@@ -4853,7 +4951,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3877,
+   "avaliacoes": 3878,
    "ano": 2015
   },
   {
@@ -5057,6 +5155,16 @@
    "ano": 2016
   },
   {
+   "appid": 370770,
+   "titulo": "Holodrive",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 1238,
+   "ano": 2021
+  },
+  {
    "appid": 371660,
    "titulo": "Far Cry Primal",
    "componentes": [
@@ -5073,7 +5181,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 20505,
+   "avaliacoes": 20507,
    "ano": 2016
   },
   {
@@ -5149,7 +5257,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 280901,
+   "avaliacoes": 280983,
    "ano": 2016
   },
   {
@@ -5258,7 +5366,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 145468,
+   "avaliacoes": 145526,
    "ano": 2018
   },
   {
@@ -5279,8 +5387,17 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 78737,
+   "avaliacoes": 78739,
    "ano": 2015
+  },
+  {
+   "appid": 380840,
+   "titulo": "Teeworlds",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 4348,
+   "ano": 2007
   },
   {
    "appid": 381020,
@@ -5298,7 +5415,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 683837,
+   "avaliacoes": 683717,
    "ano": 2016
   },
   {
@@ -5317,7 +5434,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 11453,
+   "avaliacoes": 11454,
    "ano": 2018
   },
   {
@@ -5346,7 +5463,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 29291,
+   "avaliacoes": 29292,
    "ano": 2020
   },
   {
@@ -5442,7 +5559,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 111818,
+   "avaliacoes": 111812,
    "ano": 2026
   },
   {
@@ -5543,7 +5660,18 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 13309,
+   "avaliacoes": 13314,
+   "ano": 2016
+  },
+  {
+   "appid": 392000,
+   "titulo": "TRON RUN/r",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 367,
    "ano": 2016
   },
   {
@@ -5553,7 +5681,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 17363,
+   "avaliacoes": 17367,
    "ano": 2017
   },
   {
@@ -5584,7 +5712,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5860,
+   "avaliacoes": 5861,
    "ano": 2015
   },
   {
@@ -5614,7 +5742,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 183118,
+   "avaliacoes": 183165,
    "ano": 2020
   },
   {
@@ -5712,7 +5840,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 80858,
+   "avaliacoes": 80859,
    "ano": 2017
   },
   {
@@ -5840,7 +5968,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3693,
+   "avaliacoes": 3694,
    "ano": 2017
   },
   {
@@ -5926,6 +6054,17 @@
    "ano": 2016
   },
   {
+   "appid": 407050,
+   "titulo": "Mussaverse The Game",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 43,
+   "ano": 2018
+  },
+  {
    "appid": 407300,
    "titulo": "The Last NightMary - A Lenda do Cabeça de Cuia",
    "componentes": [
@@ -5945,6 +6084,16 @@
    ],
    "avaliacoes": 4626,
    "ano": 2017
+  },
+  {
+   "appid": 408250,
+   "titulo": "Eagle Flight",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "avaliacoes": 339,
+   "ano": 2016
   },
   {
    "appid": 408410,
@@ -5987,6 +6136,15 @@
    "ano": 2019
   },
   {
+   "appid": 412220,
+   "titulo": "DDNet",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 47911,
+   "ano": 2020
+  },
+  {
    "appid": 412670,
    "titulo": "Bullet Heaven 2",
    "componentes": [
@@ -6002,7 +6160,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 909038,
+   "avaliacoes": 909308,
    "ano": 2016
   },
   {
@@ -6141,7 +6299,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 90431,
+   "avaliacoes": 90451,
    "ano": 2017
   },
   {
@@ -6258,7 +6416,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8565,
+   "avaliacoes": 8566,
    "ano": 2015
   },
   {
@@ -6326,7 +6484,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8155,
+   "avaliacoes": 8159,
    "ano": 2016
   },
   {
@@ -6356,7 +6514,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 44116,
+   "avaliacoes": 44134,
    "ano": 2025
   },
   {
@@ -6564,7 +6722,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3261,
+   "avaliacoes": 3264,
    "ano": 2017
   },
   {
@@ -6638,7 +6796,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5509,
+   "avaliacoes": 5508,
    "ano": 2016
   },
   {
@@ -6716,7 +6874,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4921,
+   "avaliacoes": 4923,
    "ano": 2025
   },
   {
@@ -6763,8 +6921,19 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 277461,
+   "avaliacoes": 277504,
    "ano": 2017
+  },
+  {
+   "appid": 438430,
+   "titulo": "Valentino Rossi The Game",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 328,
+   "ano": 2016
   },
   {
    "appid": 438480,
@@ -6805,7 +6974,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1129,
+   "avaliacoes": 1130,
    "ano": 2016
   },
   {
@@ -6825,7 +6994,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2492,
+   "avaliacoes": 2493,
    "ano": 2016
   },
   {
@@ -6835,7 +7004,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 80536,
+   "avaliacoes": 80547,
    "ano": 2018
   },
   {
@@ -6903,7 +7072,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 13150,
+   "avaliacoes": 13149,
    "ano": 2020
   },
   {
@@ -7009,7 +7178,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6737,
+   "avaliacoes": 6738,
    "ano": 2016
   },
   {
@@ -7142,7 +7311,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 10559,
+   "avaliacoes": 10565,
    "ano": 2016
   },
   {
@@ -7162,7 +7331,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1536,
+   "avaliacoes": 1535,
    "ano": 2018
   },
   {
@@ -7238,6 +7407,16 @@
    "ano": 2017
   },
   {
+   "appid": 462780,
+   "titulo": "Darksiders Warmastered Edition",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 14255,
+   "ano": 2016
+  },
+  {
    "appid": 463060,
    "titulo": "Clover Tale",
    "componentes": [
@@ -7264,7 +7443,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 18220,
+   "avaliacoes": 18234,
    "ano": 2024
   },
   {
@@ -7323,7 +7502,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4740,
+   "avaliacoes": 4741,
    "ano": 2016
   },
   {
@@ -7362,7 +7541,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8372,
+   "avaliacoes": 8375,
    "ano": 2018
   },
   {
@@ -7371,7 +7550,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 12771,
+   "avaliacoes": 12772,
    "ano": 2021
   },
   {
@@ -7483,7 +7662,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 176643,
+   "avaliacoes": 176645,
    "ano": 2016
   },
   {
@@ -7504,7 +7683,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 1326,
+   "avaliacoes": 1327,
    "ano": 2016
   },
   {
@@ -7623,8 +7802,18 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3032,
+   "avaliacoes": 3033,
    "ano": 2016
+  },
+  {
+   "appid": 488440,
+   "titulo": "Angeldust",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 1436,
+   "ano": 2019
   },
   {
    "appid": 488550,
@@ -7643,8 +7832,18 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 32857,
+   "avaliacoes": 32870,
    "ano": 2017
+  },
+  {
+   "appid": 488950,
+   "titulo": "Werewolves Within",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "avaliacoes": 135,
+   "ano": 2016
   },
   {
    "appid": 489140,
@@ -7672,7 +7871,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8135,
+   "avaliacoes": 8138,
    "ano": 2025
   },
   {
@@ -7703,7 +7902,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8067,
+   "avaliacoes": 8070,
    "ano": 2026
   },
   {
@@ -7725,6 +7924,17 @@
    ],
    "avaliacoes": 1022,
    "ano": 2018
+  },
+  {
+   "appid": 492290,
+   "titulo": "Has-Been Heroes",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 264,
+   "ano": 2017
   },
   {
    "appid": 492720,
@@ -7775,6 +7985,17 @@
    "ano": 2017
   },
   {
+   "appid": 493820,
+   "titulo": "Rivais Em Batalha",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 58,
+   "ano": 2017
+  },
+  {
    "appid": 493840,
    "titulo": "Marvel vs. Capcom: Infinite",
    "componentes": [
@@ -7810,7 +8031,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 607,
+   "avaliacoes": 608,
    "ano": 2024
   },
   {
@@ -7830,7 +8051,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 59745,
+   "avaliacoes": 59748,
    "ano": 2020
   },
   {
@@ -8026,7 +8247,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 135139,
+   "avaliacoes": 135223,
    "ano": 2018
   },
   {
@@ -8173,7 +8394,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 99479,
+   "avaliacoes": 99489,
    "ano": 2025
   },
   {
@@ -8183,7 +8404,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4043,
+   "avaliacoes": 4044,
    "ano": 2017
   },
   {
@@ -8234,7 +8455,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 23614,
+   "avaliacoes": 23628,
    "ano": 2018
   },
   {
@@ -8262,7 +8483,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 173104,
+   "avaliacoes": 173171,
    "ano": 2017
   },
   {
@@ -8417,7 +8638,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 240049,
+   "avaliacoes": 240081,
    "ano": 2024
   },
   {
@@ -8463,7 +8684,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 41586,
+   "avaliacoes": 41590,
    "ano": 2022
   },
   {
@@ -8501,7 +8722,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 6237,
+   "avaliacoes": 6235,
    "ano": 2016
   },
   {
@@ -8592,7 +8813,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 167723,
+   "avaliacoes": 167729,
    "ano": 2022
   },
   {
@@ -8669,7 +8890,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5107,
+   "avaliacoes": 5110,
    "ano": 2026
   },
   {
@@ -8735,6 +8956,17 @@
    "ano": 2016
   },
   {
+   "appid": 541660,
+   "titulo": "Disney Infinity 2.0: Gold Edition",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 380,
+   "ano": 2016
+  },
+  {
    "appid": 542050,
    "titulo": "Forgotton Anne",
    "componentes": [
@@ -8761,7 +8993,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 4809,
+   "avaliacoes": 4810,
    "ano": 2017
   },
   {
@@ -8800,7 +9032,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 53045,
+   "avaliacoes": 53062,
    "ano": 2020
   },
   {
@@ -8830,7 +9062,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 93926,
+   "avaliacoes": 93942,
    "ano": 2020
   },
   {
@@ -8840,7 +9072,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 307416,
+   "avaliacoes": 307532,
    "ano": 2020
   },
   {
@@ -8948,7 +9180,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 91307,
+   "avaliacoes": 91320,
    "ano": 2018
   },
   {
@@ -8959,7 +9191,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 175463,
+   "avaliacoes": 175475,
    "ano": 2018
   },
   {
@@ -8969,7 +9201,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10158,
+   "avaliacoes": 10162,
    "ano": 2018
   },
   {
@@ -8989,7 +9221,17 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 162490,
+   "avaliacoes": 162545,
+   "ano": 2017
+  },
+  {
+   "appid": 553260,
+   "titulo": "Realpolitiks",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 911,
    "ano": 2017
   },
   {
@@ -9019,7 +9261,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4590,
+   "avaliacoes": 4593,
    "ano": 2023
   },
   {
@@ -9030,7 +9272,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 861027,
+   "avaliacoes": 861161,
    "ano": 2024
   },
   {
@@ -9063,6 +9305,17 @@
    "ano": 2017
   },
   {
+   "appid": 555450,
+   "titulo": "Deus Ex: Breach",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 386,
+   "ano": 2017
+  },
+  {
    "appid": 555510,
    "titulo": "MachiaVillain",
    "componentes": [
@@ -9079,6 +9332,17 @@
     "texto"
    ],
    "avaliacoes": 33921,
+   "ano": 2016
+  },
+  {
+   "appid": 557040,
+   "titulo": "99Vidas",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 411,
    "ano": 2016
   },
   {
@@ -9145,7 +9409,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 14772,
+   "avaliacoes": 14774,
    "ano": 2018
   },
   {
@@ -9285,7 +9549,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3253,
+   "avaliacoes": 3252,
    "ano": 2018
   },
   {
@@ -9473,7 +9737,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2741646,
+   "avaliacoes": 2741310,
    "ano": 2017
   },
   {
@@ -9506,6 +9770,17 @@
    "ano": 2017
   },
   {
+   "appid": 579490,
+   "titulo": "RUSH: A Disney • PIXAR Adventure",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 321,
+   "ano": 2018
+  },
+  {
    "appid": 580200,
    "titulo": "Yonder: The Cloud Catcher Chronicles",
    "componentes": [
@@ -9531,7 +9806,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 104677,
+   "avaliacoes": 104685,
    "ano": 2018
   },
   {
@@ -9541,7 +9816,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 319970,
+   "avaliacoes": 319991,
    "ano": 2018
   },
   {
@@ -9572,8 +9847,18 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 63610,
+   "avaliacoes": 63611,
    "ano": 2017
+  },
+  {
+   "appid": 583950,
+   "titulo": "Artifact",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 24754,
+   "ano": 2018
   },
   {
    "appid": 584640,
@@ -9601,7 +9886,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 34967,
+   "avaliacoes": 34978,
    "ano": 2019
   },
   {
@@ -9679,7 +9964,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 9677,
+   "avaliacoes": 9680,
    "ano": 2019
   },
   {
@@ -9741,7 +10026,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 26899,
+   "avaliacoes": 26903,
    "ano": 2020
   },
   {
@@ -9781,7 +10066,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 19235,
+   "avaliacoes": 19241,
    "ano": 2018
   },
   {
@@ -9820,7 +10105,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4228,
+   "avaliacoes": 4229,
    "ano": 2017
   },
   {
@@ -9871,7 +10156,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 216676,
+   "avaliacoes": 216723,
    "ano": 2019
   },
   {
@@ -9910,7 +10195,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6230,
+   "avaliacoes": 6236,
    "ano": 2022
   },
   {
@@ -9920,7 +10205,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8118,
+   "avaliacoes": 8121,
    "ano": 2019
   },
   {
@@ -9970,7 +10255,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6111,
+   "avaliacoes": 6112,
    "ano": 2003
   },
   {
@@ -10017,7 +10302,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 120947,
+   "avaliacoes": 120997,
    "ano": 2019
   },
   {
@@ -10049,7 +10334,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 45174,
+   "avaliacoes": 45175,
    "ano": 2017
   },
   {
@@ -10079,7 +10364,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 63602,
+   "avaliacoes": 63736,
    "ano": 2023
   },
   {
@@ -10138,7 +10423,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3305,
+   "avaliacoes": 3304,
    "ano": 2017
   },
   {
@@ -10168,7 +10453,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 17444,
+   "avaliacoes": 17447,
    "ano": 2018
   },
   {
@@ -10284,7 +10569,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1842,
+   "avaliacoes": 1845,
    "ano": 2018
   },
   {
@@ -10413,7 +10698,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 93066,
+   "avaliacoes": 93072,
    "ano": 2018
   },
   {
@@ -10492,7 +10777,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3279,
+   "avaliacoes": 3278,
    "ano": 2018
   },
   {
@@ -10549,7 +10834,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1720,
+   "avaliacoes": 1721,
    "ano": 2017
   },
   {
@@ -10724,7 +11009,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 59642,
+   "avaliacoes": 59667,
    "ano": 2024
   },
   {
@@ -10754,7 +11039,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 243605,
+   "avaliacoes": 243673,
    "ano": 2020
   },
   {
@@ -10823,7 +11108,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 8105,
+   "avaliacoes": 8107,
    "ano": 2017
   },
   {
@@ -10934,7 +11219,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 17929,
+   "avaliacoes": 17930,
    "ano": 2019
   },
   {
@@ -11035,7 +11320,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 1256,
+   "avaliacoes": 1257,
    "ano": 2017
   },
   {
@@ -11088,6 +11373,17 @@
    "ano": 2018
   },
   {
+   "appid": 647570,
+   "titulo": "Transference",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 477,
+   "ano": 2018
+  },
+  {
    "appid": 647830,
    "titulo": "LEGO Marvel Super Heroes 2",
    "componentes": [
@@ -11115,7 +11411,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 326206,
+   "avaliacoes": 326243,
    "ano": 2022
   },
   {
@@ -11125,7 +11421,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3306,
+   "avaliacoes": 3307,
    "ano": 2019
   },
   {
@@ -11303,6 +11599,15 @@
    "ano": 2019
   },
   {
+   "appid": 666220,
+   "titulo": "CS2D",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 10521,
+   "ano": 2004
+  },
+  {
    "appid": 666570,
    "titulo": "Infectonator 3: Apocalypse",
    "componentes": [
@@ -11361,7 +11666,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 47411,
+   "avaliacoes": 47516,
    "ano": 2023
   },
   {
@@ -11408,7 +11713,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2318,
+   "avaliacoes": 2317,
    "ano": 2019
   },
   {
@@ -11417,7 +11722,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 127712,
+   "avaliacoes": 127709,
    "ano": 2023
   },
   {
@@ -11620,7 +11925,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 110272,
+   "avaliacoes": 110271,
    "ano": 2019
   },
   {
@@ -11639,7 +11944,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 55415,
+   "avaliacoes": 55420,
    "ano": 2018
   },
   {
@@ -11691,7 +11996,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 20451,
+   "avaliacoes": 20464,
    "ano": 2019
   },
   {
@@ -11747,7 +12052,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 66215,
+   "avaliacoes": 66292,
    "ano": 2026
   },
   {
@@ -11765,7 +12070,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 100370,
+   "avaliacoes": 100385,
    "ano": 2021
   },
   {
@@ -11811,7 +12116,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 9308,
+   "avaliacoes": 9310,
    "ano": 2020
   },
   {
@@ -11821,7 +12126,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11787,
+   "avaliacoes": 11788,
    "ano": 2019
   },
   {
@@ -11852,7 +12157,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 23627,
+   "avaliacoes": 23637,
    "ano": 2025
   },
   {
@@ -11920,7 +12225,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3239,
+   "avaliacoes": 3240,
    "ano": 2024
   },
   {
@@ -11999,7 +12304,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 237241,
+   "avaliacoes": 237275,
    "ano": 2017
   },
   {
@@ -12018,7 +12323,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 33512,
+   "avaliacoes": 33596,
    "ano": 2018
   },
   {
@@ -12049,7 +12354,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1890,
+   "avaliacoes": 1891,
    "ano": 2017
   },
   {
@@ -12179,7 +12484,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 139824,
+   "avaliacoes": 139861,
    "ano": 2023
   },
   {
@@ -12315,7 +12620,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 8518,
+   "avaliacoes": 8519,
    "ano": 2018
   },
   {
@@ -12409,6 +12714,17 @@
    "ano": 2020
   },
   {
+   "appid": 725340,
+   "titulo": "Lines X Free",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 1996,
+   "ano": 2017
+  },
+  {
    "appid": 726110,
    "titulo": "Overcrowd: A Commute 'Em Up",
    "componentes": [
@@ -12447,7 +12763,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 1649,
+   "avaliacoes": 1648,
    "ano": 2017
   },
   {
@@ -12467,7 +12783,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10245,
+   "avaliacoes": 10244,
    "ano": 2018
   },
   {
@@ -12479,6 +12795,17 @@
    ],
    "avaliacoes": 2228,
    "ano": 2020
+  },
+  {
+   "appid": 730580,
+   "titulo": "MegaRace 1",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 25,
+   "ano": 1994
   },
   {
    "appid": 731040,
@@ -12496,7 +12823,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1568,
+   "avaliacoes": 1569,
    "ano": 2021
   },
   {
@@ -12586,7 +12913,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 19009,
+   "avaliacoes": 19011,
    "ano": 2018
   },
   {
@@ -12644,7 +12971,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 689147,
+   "avaliacoes": 689195,
    "ano": 2020
   },
   {
@@ -12743,7 +13070,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7378,
+   "avaliacoes": 7379,
    "ano": 2018
   },
   {
@@ -12875,8 +13202,18 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 73253,
+   "avaliacoes": 73270,
    "ano": 2018
+  },
+  {
+   "appid": 751690,
+   "titulo": "The Mammoth: A Cave Painting",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 1186,
+   "ano": 2015
   },
   {
    "appid": 751780,
@@ -12884,7 +13221,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 35718,
+   "avaliacoes": 35737,
    "ano": 2019
   },
   {
@@ -13218,7 +13555,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 31554,
+   "avaliacoes": 31558,
    "ano": 2018
   },
   {
@@ -13268,7 +13605,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 6434,
+   "avaliacoes": 6439,
    "ano": 2023
   },
   {
@@ -13349,6 +13686,17 @@
    ],
    "avaliacoes": 13665,
    "ano": 2019
+  },
+  {
+   "appid": 775430,
+   "titulo": "Discovery Tour by Assassin’s Creed: Ancient Egypt",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 177,
+   "ano": 2018
   },
   {
    "appid": 775500,
@@ -13438,7 +13786,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 25860,
+   "avaliacoes": 25878,
    "ano": 2024
   },
   {
@@ -13585,7 +13933,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1233,
+   "avaliacoes": 1234,
    "ano": 2018
   },
   {
@@ -13809,7 +14157,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4124,
+   "avaliacoes": 4125,
    "ano": 2020
   },
   {
@@ -13851,6 +14199,16 @@
    ],
    "avaliacoes": 4213,
    "ano": 2019
+  },
+  {
+   "appid": 809500,
+   "titulo": "Brazilian Root",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "avaliacoes": 88,
+   "ano": 2018
   },
   {
    "appid": 809880,
@@ -13901,7 +14259,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 161665,
+   "avaliacoes": 161701,
    "ano": 2019
   },
   {
@@ -13940,7 +14298,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4574,
+   "avaliacoes": 4575,
    "ano": 2018
   },
   {
@@ -13968,7 +14326,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 7851,
+   "avaliacoes": 7856,
    "ano": 2018
   },
   {
@@ -14009,7 +14367,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4700,
+   "avaliacoes": 4711,
    "ano": 2025
   },
   {
@@ -14028,7 +14386,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3673,
+   "avaliacoes": 3674,
    "ano": 2025
   },
   {
@@ -14047,7 +14405,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 38804,
+   "avaliacoes": 38817,
    "ano": 2018
   },
   {
@@ -14109,7 +14467,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 617,
+   "avaliacoes": 618,
    "ano": 2018
   },
   {
@@ -14177,7 +14535,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 39577,
+   "avaliacoes": 39584,
    "ano": 2020
   },
   {
@@ -14227,6 +14585,17 @@
    ],
    "avaliacoes": 1354,
    "ano": 2020
+  },
+  {
+   "appid": 840390,
+   "titulo": "Spacebase Startopia",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 378,
+   "ano": 2021
   },
   {
    "appid": 840800,
@@ -14283,7 +14652,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 45048,
+   "avaliacoes": 45052,
    "ano": 2021
   },
   {
@@ -14395,7 +14764,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 14432,
+   "avaliacoes": 14437,
    "ano": 2024
   },
   {
@@ -14473,7 +14842,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 13063,
+   "avaliacoes": 13065,
    "ano": 2024
   },
   {
@@ -14511,7 +14880,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 50919,
+   "avaliacoes": 50932,
    "ano": 2021
   },
   {
@@ -14646,7 +15015,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2794,
+   "avaliacoes": 2797,
    "ano": 2020
   },
   {
@@ -14779,7 +15148,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4853,
+   "avaliacoes": 4857,
    "ano": 2020
   },
   {
@@ -14838,7 +15207,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 46456,
+   "avaliacoes": 46457,
    "ano": 2018
   },
   {
@@ -14848,7 +15217,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 41657,
+   "avaliacoes": 41671,
    "ano": 2024
   },
   {
@@ -14916,7 +15285,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 161930,
+   "avaliacoes": 161993,
    "ano": 2019
   },
   {
@@ -15024,7 +15393,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4741,
+   "avaliacoes": 4745,
    "ano": 2018
   },
   {
@@ -15174,7 +15543,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 107288,
+   "avaliacoes": 107290,
    "ano": 2024
   },
   {
@@ -15274,7 +15643,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1820,
+   "avaliacoes": 1822,
    "ano": 2021
   },
   {
@@ -15502,7 +15871,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1754,
+   "avaliacoes": 1753,
    "ano": 2018
   },
   {
@@ -15544,7 +15913,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 55499,
+   "avaliacoes": 55511,
    "ano": 2021
   },
   {
@@ -15563,7 +15932,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 11848,
+   "avaliacoes": 11852,
    "ano": 2025
   },
   {
@@ -15602,7 +15971,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1780,
+   "avaliacoes": 1782,
    "ano": 2019
   },
   {
@@ -15624,7 +15993,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 37512,
+   "avaliacoes": 37518,
    "ano": 2020
   },
   {
@@ -15712,7 +16081,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4297,
+   "avaliacoes": 4298,
    "ano": 2021
   },
   {
@@ -15772,7 +16141,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 757,
+   "avaliacoes": 765,
    "ano": 2026
   },
   {
@@ -15889,7 +16258,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1874,
+   "avaliacoes": 1875,
    "ano": 2021
   },
   {
@@ -15898,7 +16267,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 65770,
+   "avaliacoes": 65854,
    "ano": 2023
   },
   {
@@ -15949,7 +16318,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7710,
+   "avaliacoes": 7712,
    "ano": 2019
   },
   {
@@ -15959,7 +16328,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 92861,
+   "avaliacoes": 92893,
    "ano": 2020
   },
   {
@@ -15971,6 +16340,17 @@
    ],
    "avaliacoes": 1454,
    "ano": 2019
+  },
+  {
+   "appid": 953310,
+   "titulo": "Trajes Fatais: Suits of Fate",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": null
   },
   {
    "appid": 953490,
@@ -16059,7 +16439,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2253,
+   "avaliacoes": 2254,
    "ano": 2026
   },
   {
@@ -16079,7 +16459,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 355832,
+   "avaliacoes": 356011,
    "ano": 2018
   },
   {
@@ -16146,7 +16526,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 76562,
+   "avaliacoes": 76599,
    "ano": 2022
   },
   {
@@ -16166,7 +16546,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 18398,
+   "avaliacoes": 18397,
    "ano": 2020
   },
   {
@@ -16269,6 +16649,15 @@
    "ano": 2020
   },
   {
+   "appid": 967960,
+   "titulo": "Spray Dynamite X Radioactive Insects",
+   "componentes": [
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": 2018
+  },
+  {
    "appid": 968970,
    "titulo": "Lumberjack's Dynasty",
    "componentes": [
@@ -16335,7 +16724,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 8188,
+   "avaliacoes": 8187,
    "ano": 2022
   },
   {
@@ -16376,7 +16765,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 790,
+   "avaliacoes": 792,
    "ano": 2026
   },
   {
@@ -16606,7 +16995,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 26458,
+   "avaliacoes": 26455,
    "ano": 2021
   },
   {
@@ -16696,7 +17085,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2255,
+   "avaliacoes": 2259,
    "ano": 2025
   },
   {
@@ -16775,7 +17164,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5351,
+   "avaliacoes": 5352,
    "ano": 2020
   },
   {
@@ -16784,8 +17173,19 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 514,
+   "avaliacoes": 515,
    "ano": 2019
+  },
+  {
+   "appid": 995270,
+   "titulo": "DeMagnete VR",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 22,
+   "ano": 2021
   },
   {
    "appid": 996580,
@@ -16835,7 +17235,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5173,
+   "avaliacoes": 5174,
    "ano": 2019
   },
   {
@@ -16961,7 +17361,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1751,
+   "avaliacoes": 1752,
    "ano": 2021
   },
   {
@@ -17002,7 +17402,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 7172,
+   "avaliacoes": 7175,
    "ano": 2024
   },
   {
@@ -17120,7 +17520,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 4143,
+   "avaliacoes": 4145,
    "ano": 2023
   },
   {
@@ -17129,7 +17529,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3163,
+   "avaliacoes": 3174,
    "ano": 2025
   },
   {
@@ -17150,7 +17550,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 23971,
+   "avaliacoes": 23973,
    "ano": 2019
   },
   {
@@ -17236,7 +17636,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 17469,
+   "avaliacoes": 17470,
    "ano": 2026
   },
   {
@@ -17288,7 +17688,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 29637,
+   "avaliacoes": 29656,
    "ano": 2020
   },
   {
@@ -17298,7 +17698,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 90377,
+   "avaliacoes": 90437,
    "ano": 2020
   },
   {
@@ -17358,7 +17758,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4893,
+   "avaliacoes": 4894,
    "ano": 2022
   },
   {
@@ -17367,7 +17767,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1158,
+   "avaliacoes": 1159,
    "ano": 2019
   },
   {
@@ -17456,7 +17856,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4644,
+   "avaliacoes": 4645,
    "ano": 2020
   },
   {
@@ -17484,7 +17884,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 24813,
+   "avaliacoes": 24823,
    "ano": 2025
   },
   {
@@ -17618,7 +18018,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 10028,
+   "avaliacoes": 10030,
    "ano": 2020
   },
   {
@@ -17627,7 +18027,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4111,
+   "avaliacoes": 4114,
    "ano": 2025
   },
   {
@@ -17682,6 +18082,17 @@
    "ano": 2019
   },
   {
+   "appid": 1056970,
+   "titulo": "Wolfenstein: Cyberpilot",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 324,
+   "ano": 2019
+  },
+  {
    "appid": 1057090,
    "titulo": "Ori and the Will of the Wisps",
    "componentes": [
@@ -17702,6 +18113,16 @@
    "ano": 2025
   },
   {
+   "appid": 1057850,
+   "titulo": "Neon Boost",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 2459,
+   "ano": 2019
+  },
+  {
    "appid": 1058200,
    "titulo": "Pixel Puzzles Traditional Jigsaw Puzzles",
    "componentes": [
@@ -17709,7 +18130,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 589,
+   "avaliacoes": 590,
    "ano": 2019
   },
   {
@@ -17885,7 +18306,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6614,
+   "avaliacoes": 6618,
    "ano": 2024
   },
   {
@@ -17905,7 +18326,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 14986,
+   "avaliacoes": 14988,
    "ano": 2022
   },
   {
@@ -17955,7 +18376,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7175,
+   "avaliacoes": 7174,
    "ano": 2019
   },
   {
@@ -18118,6 +18539,16 @@
    "ano": 2021
   },
   {
+   "appid": 1076500,
+   "titulo": "Valgrave: Immortal Plains",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "avaliacoes": 933,
+   "ano": 2020
+  },
+  {
    "appid": 1076550,
    "titulo": "SAMURAI SHODOWN V SPECIAL / サムライスピリッツ零スペシャル",
    "componentes": [
@@ -18164,7 +18595,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 7622,
+   "avaliacoes": 7626,
    "ano": 2020
   },
   {
@@ -18271,7 +18702,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 665489,
+   "avaliacoes": 665529,
    "ano": 2019
   },
   {
@@ -18300,7 +18731,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 770193,
+   "avaliacoes": 770364,
    "ano": 2023
   },
   {
@@ -18321,7 +18752,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 7071,
+   "avaliacoes": 7070,
    "ano": 2021
   },
   {
@@ -18372,7 +18803,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 914038,
+   "avaliacoes": 915015,
    "ano": 2020
   },
   {
@@ -18383,7 +18814,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 1206,
+   "avaliacoes": 1207,
    "ano": 2023
   },
   {
@@ -18393,7 +18824,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6654,
+   "avaliacoes": 6655,
    "ano": 2019
   },
   {
@@ -18415,6 +18846,17 @@
    ],
    "avaliacoes": 744,
    "ano": 2021
+  },
+  {
+   "appid": 1094920,
+   "titulo": "Hazel Sky",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 256,
+   "ano": 2022
   },
   {
    "appid": 1096200,
@@ -18482,7 +18924,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3997,
+   "avaliacoes": 3998,
    "ano": 2022
   },
   {
@@ -18504,7 +18946,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 21523,
+   "avaliacoes": 21526,
    "ano": 2019
   },
   {
@@ -18655,7 +19097,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 8338,
+   "avaliacoes": 8337,
    "ano": 2022
   },
   {
@@ -18665,7 +19107,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2793,
+   "avaliacoes": 2794,
    "ano": 2019
   },
   {
@@ -18764,7 +19206,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1490,
+   "avaliacoes": 1492,
    "ano": 2019
   },
   {
@@ -18774,7 +19216,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10846,
+   "avaliacoes": 10851,
    "ano": 2021
   },
   {
@@ -18876,12 +19318,21 @@
    "ano": 2021
   },
   {
+   "appid": 1118310,
+   "titulo": "RetroArch",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 10069,
+   "ano": 2010
+  },
+  {
    "appid": 1118520,
    "titulo": "Paralives",
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 21994,
+   "avaliacoes": 22023,
    "ano": 2026
   },
   {
@@ -18930,7 +19381,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7879,
+   "avaliacoes": 7885,
    "ano": 2025
   },
   {
@@ -19036,7 +19487,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 42073,
+   "avaliacoes": 42080,
    "ano": 2020
   },
   {
@@ -19076,7 +19527,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 43873,
+   "avaliacoes": 43879,
    "ano": 2021
   },
   {
@@ -19136,7 +19587,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5610,
+   "avaliacoes": 5615,
    "ano": 2025
   },
   {
@@ -19146,7 +19597,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1451,
+   "avaliacoes": 1452,
    "ano": 2022
   },
   {
@@ -19156,7 +19607,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6132,
+   "avaliacoes": 6134,
    "ano": 2023
   },
   {
@@ -19283,7 +19734,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 16974,
+   "avaliacoes": 16977,
    "ano": 2020
   },
   {
@@ -19341,7 +19792,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 108984,
+   "avaliacoes": 109037,
    "ano": 2022
   },
   {
@@ -19381,7 +19832,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 117119,
+   "avaliacoes": 117167,
    "ano": 2025
   },
   {
@@ -19479,7 +19930,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 57350,
+   "avaliacoes": 57362,
    "ano": 2021
   },
   {
@@ -19547,7 +19998,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 79545,
+   "avaliacoes": 79573,
    "ano": 2020
   },
   {
@@ -19557,7 +20008,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1177,
+   "avaliacoes": 1179,
    "ano": 2025
   },
   {
@@ -19588,7 +20039,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5463,
+   "avaliacoes": 5466,
    "ano": 2025
   },
   {
@@ -19627,7 +20078,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4200,
+   "avaliacoes": 4201,
    "ano": 2020
   },
   {
@@ -19665,7 +20116,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 22399,
+   "avaliacoes": 22408,
    "ano": 2023
   },
   {
@@ -19705,7 +20156,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1952,
+   "avaliacoes": 1953,
    "ano": 2021
   },
   {
@@ -19714,7 +20165,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 8463,
+   "avaliacoes": 8465,
    "ano": 2023
   },
   {
@@ -19842,7 +20293,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5116,
+   "avaliacoes": 5118,
    "ano": 2020
   },
   {
@@ -19890,7 +20341,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 25011,
+   "avaliacoes": 25016,
    "ano": 2025
   },
   {
@@ -19929,7 +20380,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 11157,
+   "avaliacoes": 11158,
    "ano": 2022
   },
   {
@@ -19938,7 +20389,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2364,
+   "avaliacoes": 2365,
    "ano": 2018
   },
   {
@@ -19987,7 +20438,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1083695,
+   "avaliacoes": 1083869,
    "ano": 2020
   },
   {
@@ -19997,7 +20448,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 324144,
+   "avaliacoes": 324176,
    "ano": 2020
   },
   {
@@ -20007,7 +20458,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 69823,
+   "avaliacoes": 69837,
    "ano": 2025
   },
   {
@@ -20016,7 +20467,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 8340,
+   "avaliacoes": 8351,
    "ano": 2021
   },
   {
@@ -20025,7 +20476,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3355,
+   "avaliacoes": 3358,
    "ano": 2021
   },
   {
@@ -20034,7 +20485,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2713,
+   "avaliacoes": 2717,
    "ano": 2021
   },
   {
@@ -20043,7 +20494,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2887,
+   "avaliacoes": 2888,
    "ano": 2021
   },
   {
@@ -20061,7 +20512,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4748,
+   "avaliacoes": 4753,
    "ano": 2022
   },
   {
@@ -20071,7 +20522,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 885621,
+   "avaliacoes": 887029,
    "ano": 2019
   },
   {
@@ -20091,7 +20542,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9378,
+   "avaliacoes": 9385,
    "ano": 2026
   },
   {
@@ -20163,7 +20614,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2214,
+   "avaliacoes": 2215,
    "ano": 2026
   },
   {
@@ -20254,7 +20705,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7859,
+   "avaliacoes": 7870,
    "ano": 2020
   },
   {
@@ -20273,7 +20724,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 37962,
+   "avaliacoes": 37968,
    "ano": 2021
   },
   {
@@ -20303,7 +20754,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 17261,
+   "avaliacoes": 17266,
    "ano": 2023
   },
   {
@@ -20413,7 +20864,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 110274,
+   "avaliacoes": 110291,
    "ano": 2021
   },
   {
@@ -20487,6 +20938,16 @@
    "ano": 2024
   },
   {
+   "appid": 1201630,
+   "titulo": "Mineirinho Director's Cut",
+   "componentes": [
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 1381,
+   "ano": 2019
+  },
+  {
    "appid": 1201700,
    "titulo": "Warnament",
    "componentes": [
@@ -20502,7 +20963,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9316,
+   "avaliacoes": 9317,
    "ano": 2022
   },
   {
@@ -20511,7 +20972,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2121,
+   "avaliacoes": 2122,
    "ano": 2023
   },
   {
@@ -20540,7 +21001,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 107549,
+   "avaliacoes": 107693,
    "ano": 2026
   },
   {
@@ -20583,13 +21044,24 @@
    "ano": 2021
   },
   {
+   "appid": 1205480,
+   "titulo": "Monster Jam Steel Titans 2",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 330,
+   "ano": 2021
+  },
+  {
    "appid": 1205520,
    "titulo": "Pentiment",
    "componentes": [
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9480,
+   "avaliacoes": 9485,
    "ano": 2022
   },
   {
@@ -20599,7 +21071,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4790,
+   "avaliacoes": 4795,
    "ano": 2022
   },
   {
@@ -20668,7 +21140,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3431,
+   "avaliacoes": 3430,
    "ano": 2020
   },
   {
@@ -20695,7 +21167,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 34172,
+   "avaliacoes": 34181,
    "ano": 2025
   },
   {
@@ -20705,8 +21177,17 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5491,
+   "avaliacoes": 5501,
    "ano": 2026
+  },
+  {
+   "appid": 1212450,
+   "titulo": "Mineirinho Shooter DC",
+   "componentes": [
+    "dublagem"
+   ],
+   "avaliacoes": 20,
+   "ano": 2020
   },
   {
    "appid": 1212620,
@@ -20758,6 +21239,17 @@
    "ano": 2024
   },
   {
+   "appid": 1214980,
+   "titulo": "The Line",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 45,
+   "ano": 2020
+  },
+  {
    "appid": 1215940,
    "titulo": "Forever Ago",
    "componentes": [
@@ -20775,7 +21267,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 3624,
+   "avaliacoes": 3623,
    "ano": 2020
   },
   {
@@ -20794,7 +21286,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 88861,
+   "avaliacoes": 88863,
    "ano": 2021
   },
   {
@@ -20874,7 +21366,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 204019,
+   "avaliacoes": 204106,
    "ano": 2014
   },
   {
@@ -20883,7 +21375,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 131529,
+   "avaliacoes": 131619,
    "ano": 2020
   },
   {
@@ -20994,6 +21486,17 @@
    "ano": 2020
   },
   {
+   "appid": 1230170,
+   "titulo": "Gunsmith Simulator: Prologue",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 1585,
+   "ano": 2023
+  },
+  {
    "appid": 1230530,
    "titulo": "Atlas Fallen: Reign Of Sand",
    "componentes": [
@@ -21050,7 +21553,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1978,
+   "avaliacoes": 1977,
    "ano": 2022
   },
   {
@@ -21109,7 +21612,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 88566,
+   "avaliacoes": 88597,
    "ano": 2017
   },
   {
@@ -21150,7 +21653,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 238712,
+   "avaliacoes": 238752,
    "ano": 2018
   },
   {
@@ -21161,7 +21664,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 204551,
+   "avaliacoes": 204600,
    "ano": 2016
   },
   {
@@ -21181,7 +21684,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 4154,
+   "avaliacoes": 4164,
    "ano": 2015
   },
   {
@@ -21190,7 +21693,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 12584,
+   "avaliacoes": 12598,
    "ano": 2025
   },
   {
@@ -21319,7 +21822,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2209,
+   "avaliacoes": 2208,
    "ano": 2024
   },
   {
@@ -21407,7 +21910,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6731,
+   "avaliacoes": 6732,
    "ano": 2024
   },
   {
@@ -21466,7 +21969,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1364,
+   "avaliacoes": 1367,
    "ano": 2021
   },
   {
@@ -21495,7 +21998,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1576,
+   "avaliacoes": 1577,
    "ano": 2022
   },
   {
@@ -21505,7 +22008,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2034,
+   "avaliacoes": 2036,
    "ano": 2021
   },
   {
@@ -21526,7 +22029,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 84211,
+   "avaliacoes": 84315,
    "ano": 2021
   },
   {
@@ -21565,7 +22068,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 57196,
+   "avaliacoes": 57190,
    "ano": 2023
   },
   {
@@ -21583,7 +22086,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1743,
+   "avaliacoes": 1744,
    "ano": 2023
   },
   {
@@ -21732,7 +22235,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2562,
+   "avaliacoes": 2563,
    "ano": 2024
   },
   {
@@ -21780,7 +22283,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 29850,
+   "avaliacoes": 29857,
    "ano": 2024
   },
   {
@@ -21800,6 +22303,15 @@
    ],
    "avaliacoes": 771,
    "ano": 2024
+  },
+  {
+   "appid": 1269150,
+   "titulo": "Fly Punch Boom: First Impact!",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 565,
+   "ano": 2020
   },
   {
    "appid": 1269370,
@@ -21837,7 +22349,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 51616,
+   "avaliacoes": 51634,
    "ano": 2023
   },
   {
@@ -21847,7 +22359,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8263,
+   "avaliacoes": 8266,
    "ano": 2021
   },
   {
@@ -21857,7 +22369,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11248,
+   "avaliacoes": 11252,
    "ano": 2024
   },
   {
@@ -21916,7 +22428,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 69199,
+   "avaliacoes": 69201,
    "ano": 2021
   },
   {
@@ -21926,7 +22438,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4795,
+   "avaliacoes": 4797,
    "ano": 2023
   },
   {
@@ -21956,7 +22468,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 34436,
+   "avaliacoes": 34439,
    "ano": 2021
   },
   {
@@ -22008,7 +22520,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11937,
+   "avaliacoes": 11936,
    "ano": 2021
   },
   {
@@ -22046,7 +22558,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5560,
+   "avaliacoes": 5564,
    "ano": 2023
   },
   {
@@ -22096,7 +22608,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 47318,
+   "avaliacoes": 47326,
    "ano": 2023
   },
   {
@@ -22167,7 +22679,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 70764,
+   "avaliacoes": 70787,
    "ano": 2024
   },
   {
@@ -22187,7 +22699,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 59917,
+   "avaliacoes": 59940,
    "ano": 2025
   },
   {
@@ -22275,7 +22787,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2192,
+   "avaliacoes": 2191,
    "ano": 2021
   },
   {
@@ -22303,7 +22815,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 732,
+   "avaliacoes": 733,
    "ano": 2026
   },
   {
@@ -22423,7 +22935,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 46043,
+   "avaliacoes": 46060,
    "ano": 2025
   },
   {
@@ -22481,7 +22993,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 29297,
+   "avaliacoes": 29314,
    "ano": 2026
   },
   {
@@ -22552,7 +23064,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 12600,
+   "avaliacoes": 12601,
    "ano": 2020
   },
   {
@@ -22699,7 +23211,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 115210,
+   "avaliacoes": 115238,
    "ano": 2022
   },
   {
@@ -22750,6 +23262,16 @@
    ],
    "avaliacoes": 2064,
    "ano": 2021
+  },
+  {
+   "appid": 1318420,
+   "titulo": "Summer in Mara Prologue",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 1043,
+   "ano": 2020
   },
   {
    "appid": 1318690,
@@ -22854,7 +23376,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 15804,
+   "avaliacoes": 15815,
    "ano": 2020
   },
   {
@@ -22893,7 +23415,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 290817,
+   "avaliacoes": 290856,
    "ano": 2024
   },
   {
@@ -22931,7 +23453,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3555,
+   "avaliacoes": 3557,
    "ano": 2024
   },
   {
@@ -22989,7 +23511,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 15066,
+   "avaliacoes": 15071,
    "ano": 2026
   },
   {
@@ -23066,6 +23588,16 @@
    "ano": 2023
   },
   {
+   "appid": 1335270,
+   "titulo": "Cursed Letters",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 0,
+   "ano": null
+  },
+  {
    "appid": 1335790,
    "titulo": "Operation: Tango",
    "componentes": [
@@ -23081,7 +23613,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 6018,
+   "avaliacoes": 6019,
    "ano": 2025
   },
   {
@@ -23101,7 +23633,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 33965,
+   "avaliacoes": 33988,
    "ano": 2023
   },
   {
@@ -23358,7 +23890,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 10172,
+   "avaliacoes": 10173,
    "ano": 2021
   },
   {
@@ -23378,6 +23910,17 @@
    ],
    "avaliacoes": 1106,
    "ano": 2021
+  },
+  {
+   "appid": 1353150,
+   "titulo": "The Path of Calydra",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": null
   },
   {
    "appid": 1353230,
@@ -23404,7 +23947,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 11175,
+   "avaliacoes": 11188,
    "ano": 2020
   },
   {
@@ -23424,7 +23967,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1231,
+   "avaliacoes": 1241,
    "ano": 2023
   },
   {
@@ -23453,7 +23996,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2265,
+   "avaliacoes": 2268,
    "ano": 2023
   },
   {
@@ -23559,7 +24102,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 79067,
+   "avaliacoes": 79110,
    "ano": 2024
   },
   {
@@ -23590,7 +24133,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 624,
+   "avaliacoes": 625,
    "ano": 2023
   },
   {
@@ -23608,7 +24151,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2845,
+   "avaliacoes": 2844,
    "ano": 2021
   },
   {
@@ -23618,7 +24161,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 52407,
+   "avaliacoes": 52412,
    "ano": 2023
   },
   {
@@ -23637,7 +24180,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 10123,
+   "avaliacoes": 10125,
    "ano": 2020
   },
   {
@@ -23677,7 +24220,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3525,
+   "avaliacoes": 3529,
    "ano": 2026
   },
   {
@@ -23705,7 +24248,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 9279,
+   "avaliacoes": 9283,
    "ano": 2021
   },
   {
@@ -23715,7 +24258,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1407,
+   "avaliacoes": 1408,
    "ano": 2026
   },
   {
@@ -23764,7 +24307,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 67850,
+   "avaliacoes": 67881,
    "ano": 2024
   },
   {
@@ -23784,7 +24327,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3147,
+   "avaliacoes": 3148,
    "ano": 2023
   },
   {
@@ -23814,7 +24357,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 34945,
+   "avaliacoes": 34964,
    "ano": 2026
   },
   {
@@ -23838,6 +24381,17 @@
    "ano": 2022
   },
   {
+   "appid": 1374990,
+   "titulo": "PAW Patrol Mighty Pups Save Adventure Bay",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 141,
+   "ano": 2020
+  },
+  {
    "appid": 1375530,
    "titulo": "Exo One: Prologue",
    "componentes": [
@@ -23859,6 +24413,16 @@
    "ano": 2025
   },
   {
+   "appid": 1377150,
+   "titulo": "Operation: Tango - Friend Pass",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 2300,
+   "ano": 2020
+  },
+  {
    "appid": 1377380,
    "titulo": "Night of the Dead",
    "componentes": [
@@ -23866,6 +24430,17 @@
    ],
    "avaliacoes": 10424,
    "ano": 2020
+  },
+  {
+   "appid": 1378800,
+   "titulo": "Squad 51 vs. the Flying Saucers",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 202,
+   "ano": 2022
   },
   {
    "appid": 1378990,
@@ -23953,7 +24528,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 48175,
+   "avaliacoes": 48191,
    "ano": 2021
   },
   {
@@ -23974,6 +24549,17 @@
    ],
    "avaliacoes": 2536,
    "ano": 2020
+  },
+  {
+   "appid": 1388350,
+   "titulo": "Parallel",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 26,
+   "ano": 2022
   },
   {
    "appid": 1388880,
@@ -24102,7 +24688,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 22799,
+   "avaliacoes": 22805,
    "ano": 2023
   },
   {
@@ -24122,7 +24708,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3081,
+   "avaliacoes": 3083,
    "ano": 2023
   },
   {
@@ -24162,7 +24748,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 59811,
+   "avaliacoes": 59808,
    "ano": 2020
   },
   {
@@ -24202,7 +24788,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 103040,
+   "avaliacoes": 103123,
    "ano": 2021
   },
   {
@@ -24253,6 +24839,16 @@
    ],
    "avaliacoes": 711,
    "ano": 2024
+  },
+  {
+   "appid": 1412170,
+   "titulo": "Janosik",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 692,
+   "ano": 2020
   },
   {
    "appid": 1413660,
@@ -24330,7 +24926,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 51184,
+   "avaliacoes": 51196,
    "ano": 2021
   },
   {
@@ -24380,8 +24976,30 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3991,
+   "avaliacoes": 3993,
    "ano": 2025
+  },
+  {
+   "appid": 1422820,
+   "titulo": "Hidden Shelter",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 25,
+   "ano": 2021
+  },
+  {
+   "appid": 1424290,
+   "titulo": "MARS 2120",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 55,
+   "ano": 2024
   },
   {
    "appid": 1424980,
@@ -24399,7 +25017,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2499,
+   "avaliacoes": 2500,
    "ano": 2025
   },
   {
@@ -24550,7 +25168,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 16851,
+   "avaliacoes": 16869,
    "ano": 2025
   },
   {
@@ -24590,7 +25208,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 12927,
+   "avaliacoes": 12928,
    "ano": 2026
   },
   {
@@ -24663,6 +25281,17 @@
    "ano": 2022
   },
   {
+   "appid": 1434310,
+   "titulo": "PAW Patrol The Movie: Adventure City Calls",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 59,
+   "ano": 2021
+  },
+  {
    "appid": 1435790,
    "titulo": "Escape Simulator",
    "componentes": [
@@ -24670,7 +25299,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 16710,
+   "avaliacoes": 16713,
    "ano": 2021
   },
   {
@@ -24712,6 +25341,16 @@
    "ano": 2023
   },
   {
+   "appid": 1438440,
+   "titulo": "Aurora: A Child's Journey",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 996,
+   "ano": 2020
+  },
+  {
    "appid": 1442430,
    "titulo": "Storage Hunter Simulator",
    "componentes": [
@@ -24730,6 +25369,17 @@
    ],
    "avaliacoes": 1023,
    "ano": 2025
+  },
+  {
+   "appid": 1442750,
+   "titulo": "Invasion Vill",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 27,
+   "ano": 2022
   },
   {
    "appid": 1444300,
@@ -24756,7 +25406,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 82036,
+   "avaliacoes": 82056,
    "ano": 2022
   },
   {
@@ -24786,7 +25436,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8862,
+   "avaliacoes": 8896,
    "ano": 2025
   },
   {
@@ -24806,7 +25456,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 103943,
+   "avaliacoes": 103961,
    "ano": 2022
   },
   {
@@ -24857,7 +25507,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 857,
+   "avaliacoes": 858,
    "ano": 2026
   },
   {
@@ -24887,7 +25537,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3772,
+   "avaliacoes": 3771,
    "ano": 2020
   },
   {
@@ -25023,7 +25673,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 46832,
+   "avaliacoes": 47005,
    "ano": 2022
   },
   {
@@ -25041,7 +25691,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2787,
+   "avaliacoes": 2789,
    "ano": 2021
   },
   {
@@ -25050,7 +25700,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 48369,
+   "avaliacoes": 48408,
    "ano": 2021
   },
   {
@@ -25060,7 +25710,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 17043,
+   "avaliacoes": 17054,
    "ano": 2024
   },
   {
@@ -25080,7 +25730,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 35039,
+   "avaliacoes": 35047,
    "ano": 2025
   },
   {
@@ -25105,13 +25755,24 @@
    "ano": 2021
   },
   {
+   "appid": 1468250,
+   "titulo": "Kukoos: Lost Pets",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 16,
+   "ano": 2021
+  },
+  {
    "appid": 1469280,
    "titulo": "SuchArt: Creative Space",
    "componentes": [
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7151,
+   "avaliacoes": 7150,
    "ano": 2021
   },
   {
@@ -25210,7 +25871,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4908,
+   "avaliacoes": 4909,
    "ano": 2020
   },
   {
@@ -25219,7 +25880,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 55032,
+   "avaliacoes": 55095,
    "ano": 2026
   },
   {
@@ -25268,7 +25929,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1925,
+   "avaliacoes": 1927,
    "ano": 2024
   },
   {
@@ -25278,7 +25939,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 12478,
+   "avaliacoes": 12477,
    "ano": 2021
   },
   {
@@ -25359,7 +26020,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5287,
+   "avaliacoes": 5303,
    "ano": 2026
   },
   {
@@ -25388,7 +26049,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5111,
+   "avaliacoes": 5112,
    "ano": 2025
   },
   {
@@ -25398,7 +26059,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1707,
+   "avaliacoes": 1708,
    "ano": 2025
   },
   {
@@ -25508,7 +26169,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 931,
+   "avaliacoes": 936,
    "ano": 2025
   },
   {
@@ -25538,7 +26199,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 587,
+   "avaliacoes": 588,
    "ano": 2026
   },
   {
@@ -25724,7 +26385,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 260733,
+   "avaliacoes": 260743,
    "ano": 2021
   },
   {
@@ -25734,7 +26395,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1759,
+   "avaliacoes": 1761,
    "ano": 2021
   },
   {
@@ -25784,7 +26445,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 28052,
+   "avaliacoes": 28053,
    "ano": 2021
   },
   {
@@ -25833,7 +26494,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 13046,
+   "avaliacoes": 13065,
    "ano": 2021
   },
   {
@@ -25852,7 +26513,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 32761,
+   "avaliacoes": 32774,
    "ano": 2023
   },
   {
@@ -25930,7 +26591,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 17510,
+   "avaliacoes": 17519,
    "ano": 2022
   },
   {
@@ -26098,8 +26759,19 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5301,
+   "avaliacoes": 5306,
    "ano": 2023
+  },
+  {
+   "appid": 1545700,
+   "titulo": "Guns N' Runs",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 31,
+   "ano": 2021
   },
   {
    "appid": 1545820,
@@ -26147,7 +26819,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8224,
+   "avaliacoes": 8237,
    "ano": 2023
   },
   {
@@ -26157,7 +26829,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10018,
+   "avaliacoes": 10032,
    "ano": 2023
   },
   {
@@ -26167,8 +26839,19 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 17283,
+   "avaliacoes": 17313,
    "ano": 2023
+  },
+  {
+   "appid": 1548430,
+   "titulo": "Sacrifice of The Spirit",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 14,
+   "ano": 2022
   },
   {
    "appid": 1548850,
@@ -26187,7 +26870,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 20843,
+   "avaliacoes": 20844,
    "ano": 2022
   },
   {
@@ -26247,7 +26930,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10627,
+   "avaliacoes": 10700,
    "ano": 2026
   },
   {
@@ -26267,6 +26950,17 @@
     "legendas"
    ],
    "avaliacoes": 1035,
+   "ano": 2021
+  },
+  {
+   "appid": 1552960,
+   "titulo": "John Christian",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 26,
    "ano": 2021
   },
   {
@@ -26328,7 +27022,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4682,
+   "avaliacoes": 4683,
    "ano": 2021
   },
   {
@@ -26337,7 +27031,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 14600,
+   "avaliacoes": 14603,
    "ano": 2022
   },
   {
@@ -26375,6 +27069,17 @@
     "texto"
    ],
    "avaliacoes": 4221,
+   "ano": 2026
+  },
+  {
+   "appid": 1562140,
+   "titulo": "Sophie: Starlight Whispers",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 31,
    "ano": 2026
   },
   {
@@ -26501,7 +27206,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1526,
+   "avaliacoes": 1527,
    "ano": 2023
   },
   {
@@ -26659,7 +27364,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 890,
+   "avaliacoes": 891,
    "ano": 2022
   },
   {
@@ -26753,6 +27458,17 @@
    "ano": 2022
   },
   {
+   "appid": 1583850,
+   "titulo": "Asleep: Act 1",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 319,
+   "ano": 2024
+  },
+  {
    "appid": 1585020,
    "titulo": "JUNKPUNK",
    "componentes": [
@@ -26798,7 +27514,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 21982,
+   "avaliacoes": 22004,
    "ano": 2026
   },
   {
@@ -26906,7 +27622,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8323,
+   "avaliacoes": 8327,
    "ano": 2023
   },
   {
@@ -27035,7 +27751,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 21401,
+   "avaliacoes": 21410,
    "ano": 2024
   },
   {
@@ -27045,7 +27761,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2318,
+   "avaliacoes": 2340,
    "ano": 2026
   },
   {
@@ -27074,7 +27790,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2643,
+   "avaliacoes": 2644,
    "ano": 2023
   },
   {
@@ -27114,7 +27830,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 26961,
+   "avaliacoes": 26989,
    "ano": 2025
   },
   {
@@ -27245,6 +27961,17 @@
    "ano": 2021
   },
   {
+   "appid": 1611070,
+   "titulo": "Descent: Legends of the Dark",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 290,
+   "ano": 2021
+  },
+  {
    "appid": 1611910,
    "titulo": "Warhammer 40,000: Chaos Gate - Daemonhunters",
    "componentes": [
@@ -27270,6 +27997,16 @@
     "texto"
    ],
    "avaliacoes": 591,
+   "ano": 2021
+  },
+  {
+   "appid": 1614040,
+   "titulo": "How We Got Here",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 569,
    "ano": 2021
   },
   {
@@ -27299,7 +28036,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2497,
+   "avaliacoes": 2500,
    "ano": 2026
   },
   {
@@ -27318,7 +28055,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 17597,
+   "avaliacoes": 17638,
    "ano": 2025
   },
   {
@@ -27336,7 +28073,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 702,
+   "avaliacoes": 703,
    "ano": 2025
   },
   {
@@ -27374,7 +28111,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4916,
+   "avaliacoes": 4925,
    "ano": 2025
   },
   {
@@ -27444,7 +28181,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 431537,
+   "avaliacoes": 431641,
    "ano": 2026
   },
   {
@@ -27514,7 +28251,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 13044,
+   "avaliacoes": 13061,
    "ano": 2026
   },
   {
@@ -27568,13 +28305,35 @@
    "ano": 2021
   },
   {
+   "appid": 1635600,
+   "titulo": "PJ MASKS: HEROES OF THE NIGHT",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 24,
+   "ano": 2021
+  },
+  {
+   "appid": 1636030,
+   "titulo": "Crossfire: Sierra Squad",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 484,
+   "ano": 2023
+  },
+  {
    "appid": 1636440,
    "titulo": "SILENT HILL: Townfall",
    "componentes": [
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4373,
+   "avaliacoes": 4403,
    "ano": 2026
   },
   {
@@ -27583,7 +28342,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 19546,
+   "avaliacoes": 19555,
    "ano": 2022
   },
   {
@@ -27631,7 +28390,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1272,
+   "avaliacoes": 1273,
    "ano": 2025
   },
   {
@@ -27681,7 +28440,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 110562,
+   "avaliacoes": 110604,
    "ano": 2024
   },
   {
@@ -27720,7 +28479,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5062,
+   "avaliacoes": 5064,
    "ano": 2025
   },
   {
@@ -27749,7 +28508,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2073,
+   "avaliacoes": 2074,
    "ano": 2023
   },
   {
@@ -27770,7 +28529,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 6754,
+   "avaliacoes": 6762,
    "ano": 2023
   },
   {
@@ -27800,7 +28559,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6893,
+   "avaliacoes": 6898,
    "ano": 2024
   },
   {
@@ -27900,7 +28659,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3125,
+   "avaliacoes": 3127,
    "ano": 2025
   },
   {
@@ -27920,7 +28679,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1243,
+   "avaliacoes": 1244,
    "ano": 2021
   },
   {
@@ -27932,6 +28691,17 @@
    ],
    "avaliacoes": 507,
    "ano": 2022
+  },
+  {
+   "appid": 1661580,
+   "titulo": "Sur 2D Horror",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 18,
+   "ano": 2021
   },
   {
    "appid": 1661630,
@@ -27994,13 +28764,23 @@
    "ano": 2022
   },
   {
+   "appid": 1664350,
+   "titulo": "Ship Graveyard Simulator: Prologue",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 909,
+   "ano": 2021
+  },
+  {
    "appid": 1665460,
    "titulo": "eFootball",
    "componentes": [
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 121684,
+   "avaliacoes": 121863,
    "ano": 2021
   },
   {
@@ -28040,7 +28820,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2170,
+   "avaliacoes": 2172,
    "ano": 2025
   },
   {
@@ -28120,7 +28900,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1710,
+   "avaliacoes": 1712,
    "ano": 2025
   },
   {
@@ -28150,7 +28930,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5488,
+   "avaliacoes": 5493,
    "ano": 2024
   },
   {
@@ -28169,7 +28949,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 13149,
+   "avaliacoes": 13152,
    "ano": 2023
   },
   {
@@ -28179,7 +28959,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5630,
+   "avaliacoes": 5646,
    "ano": 2026
   },
   {
@@ -28189,7 +28969,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 25650,
+   "avaliacoes": 25664,
    "ano": 2023
   },
   {
@@ -28198,7 +28978,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 140380,
+   "avaliacoes": 140423,
    "ano": 2021
   },
   {
@@ -28208,7 +28988,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10010,
+   "avaliacoes": 10013,
    "ano": 2022
   },
   {
@@ -28346,7 +29126,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 753,
+   "avaliacoes": 754,
    "ano": 2022
   },
   {
@@ -28416,7 +29196,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1382,
+   "avaliacoes": 1383,
    "ano": 2021
   },
   {
@@ -28454,7 +29234,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5508,
+   "avaliacoes": 5513,
    "ano": 2024
   },
   {
@@ -28473,7 +29253,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 7630,
+   "avaliacoes": 7631,
    "ano": 2026
   },
   {
@@ -28493,7 +29273,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3860,
+   "avaliacoes": 3863,
    "ano": 2022
   },
   {
@@ -28522,7 +29302,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 6734,
+   "avaliacoes": 6737,
    "ano": 2024
   },
   {
@@ -28542,7 +29322,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 562,
+   "avaliacoes": 563,
    "ano": 2026
   },
   {
@@ -28582,7 +29362,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5544,
+   "avaliacoes": 5552,
    "ano": 2024
   },
   {
@@ -28617,6 +29397,17 @@
    "ano": 2021
   },
   {
+   "appid": 1710930,
+   "titulo": "Bubble People",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 6091,
+   "ano": 2021
+  },
+  {
    "appid": 1711610,
    "titulo": "Dungeon 100",
    "componentes": [
@@ -28632,7 +29423,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 785,
+   "avaliacoes": 786,
    "ano": 2026
   },
   {
@@ -28721,7 +29512,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 115896,
+   "avaliacoes": 115919,
    "ano": 2023
   },
   {
@@ -28781,7 +29572,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 145428,
+   "avaliacoes": 145430,
    "ano": 2021
   },
   {
@@ -28879,7 +29670,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3433,
+   "avaliacoes": 3435,
    "ano": 2022
   },
   {
@@ -28917,7 +29708,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4374,
+   "avaliacoes": 4380,
    "ano": 2026
   },
   {
@@ -28947,7 +29738,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1346,
+   "avaliacoes": 1350,
    "ano": 2026
   },
   {
@@ -28996,7 +29787,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 639,
+   "avaliacoes": 644,
    "ano": 2026
   },
   {
@@ -29016,7 +29807,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 858,
+   "avaliacoes": 860,
    "ano": 2022
   },
   {
@@ -29050,13 +29841,24 @@
    "ano": 2024
   },
   {
+   "appid": 1749400,
+   "titulo": "Lendas",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": null
+  },
+  {
    "appid": 1749630,
    "titulo": "Chill Corner",
    "componentes": [
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9667,
+   "avaliacoes": 9666,
    "ano": 2021
   },
   {
@@ -29115,7 +29917,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11672,
+   "avaliacoes": 11679,
    "ano": 2025
   },
   {
@@ -29205,7 +30007,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11963,
+   "avaliacoes": 11968,
    "ano": 2026
   },
   {
@@ -29245,7 +30047,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1558,
+   "avaliacoes": 1562,
    "ano": 2026
   },
   {
@@ -29254,8 +30056,19 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1425,
+   "avaliacoes": 1426,
    "ano": 2025
+  },
+  {
+   "appid": 1770490,
+   "titulo": "PAW Patrol: Grand Prix",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 71,
+   "ano": 2022
   },
   {
    "appid": 1771300,
@@ -29264,7 +30077,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 150724,
+   "avaliacoes": 150798,
    "ano": 2025
   },
   {
@@ -29332,7 +30145,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 47064,
+   "avaliacoes": 47104,
    "ano": 2024
   },
   {
@@ -29353,7 +30166,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 14725,
+   "avaliacoes": 14744,
    "ano": 2024
   },
   {
@@ -29394,7 +30207,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 14623,
+   "avaliacoes": 14670,
    "ano": 2025
   },
   {
@@ -29412,7 +30225,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 10945,
+   "avaliacoes": 10944,
    "ano": 2023
   },
   {
@@ -29431,7 +30244,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 50956,
+   "avaliacoes": 50966,
    "ano": 2024
   },
   {
@@ -29460,7 +30273,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 254578,
+   "avaliacoes": 254592,
    "ano": 2022
   },
   {
@@ -29528,7 +30341,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 14981,
+   "avaliacoes": 15352,
    "ano": 2026
   },
   {
@@ -29548,7 +30361,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1045,
+   "avaliacoes": 1047,
    "ano": 2022
   },
   {
@@ -29606,7 +30419,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4166,
+   "avaliacoes": 4170,
    "ano": 2026
   },
   {
@@ -29626,7 +30439,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 314243,
+   "avaliacoes": 314327,
    "ano": 2025
   },
   {
@@ -29636,7 +30449,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3550,
+   "avaliacoes": 3554,
    "ano": 2024
   },
   {
@@ -29687,7 +30500,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 20645,
+   "avaliacoes": 20652,
    "ano": 2024
   },
   {
@@ -29697,7 +30510,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1123,
+   "avaliacoes": 1126,
    "ano": 2025
   },
   {
@@ -29745,7 +30558,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 105436,
+   "avaliacoes": 105589,
    "ano": 2022
   },
   {
@@ -29756,7 +30569,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 40447,
+   "avaliacoes": 40482,
    "ano": 2022
   },
   {
@@ -29847,7 +30660,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1634,
+   "avaliacoes": 1635,
    "ano": 2022
   },
   {
@@ -29969,7 +30782,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 1503,
+   "avaliacoes": 1506,
    "ano": 2022
   },
   {
@@ -30039,7 +30852,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 41770,
+   "avaliacoes": 41785,
    "ano": 2024
   },
   {
@@ -30107,7 +30920,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 52413,
+   "avaliacoes": 52485,
    "ano": 2022
   },
   {
@@ -30117,7 +30930,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 12785,
+   "avaliacoes": 12787,
    "ano": 2025
   },
   {
@@ -30127,7 +30940,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5814,
+   "avaliacoes": 5818,
    "ano": 2022
   },
   {
@@ -30148,7 +30961,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9160,
+   "avaliacoes": 9165,
    "ano": 2024
   },
   {
@@ -30157,7 +30970,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 12543,
+   "avaliacoes": 12555,
    "ano": 2025
   },
   {
@@ -30223,7 +31036,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2418,
+   "avaliacoes": 2419,
    "ano": 2026
   },
   {
@@ -30242,7 +31055,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 765,
+   "avaliacoes": 766,
    "ano": 2025
   },
   {
@@ -30261,7 +31074,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1772,
+   "avaliacoes": 1773,
    "ano": 2026
   },
   {
@@ -30280,7 +31093,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 188671,
+   "avaliacoes": 189004,
    "ano": 2026
   },
   {
@@ -30300,7 +31113,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 146417,
+   "avaliacoes": 146462,
    "ano": 2023
   },
   {
@@ -30329,7 +31142,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 879,
+   "avaliacoes": 881,
    "ano": 2025
   },
   {
@@ -30358,7 +31171,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7977,
+   "avaliacoes": 7984,
    "ano": 2024
   },
   {
@@ -30378,7 +31191,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 54374,
+   "avaliacoes": 54435,
    "ano": 2023
   },
   {
@@ -30392,12 +31205,21 @@
    "ano": 2024
   },
   {
+   "appid": 1875280,
+   "titulo": "Miner Ultra Adventures 2",
+   "componentes": [
+    "dublagem"
+   ],
+   "avaliacoes": 540,
+   "ano": 2022
+  },
+  {
    "appid": 1875580,
    "titulo": "Mina the Hollower",
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 9168,
+   "avaliacoes": 9187,
    "ano": 2026
   },
   {
@@ -30426,7 +31248,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1007,
+   "avaliacoes": 1010,
    "ano": 2026
   },
   {
@@ -30436,8 +31258,17 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3103,
+   "avaliacoes": 3102,
    "ano": 2024
+  },
+  {
+   "appid": 1879340,
+   "titulo": "MuseSwipr",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 695,
+   "ano": 2022
   },
   {
    "appid": 1881120,
@@ -30455,7 +31286,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3250,
+   "avaliacoes": 3252,
    "ano": 2022
   },
   {
@@ -30665,7 +31496,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5016,
+   "avaliacoes": 5017,
    "ano": 2022
   },
   {
@@ -30734,7 +31565,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2953,
+   "avaliacoes": 2954,
    "ano": 2022
   },
   {
@@ -30743,7 +31574,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1576,
+   "avaliacoes": 1579,
    "ano": 2022
   },
   {
@@ -30763,7 +31594,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1307,
+   "avaliacoes": 1306,
    "ano": 2026
   },
   {
@@ -30794,7 +31625,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 701,
+   "avaliacoes": 702,
    "ano": 2023
   },
   {
@@ -30815,7 +31646,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 11746,
+   "avaliacoes": 11785,
    "ano": 2026
   },
   {
@@ -30920,7 +31751,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 46520,
+   "avaliacoes": 46539,
    "ano": 2022
   },
   {
@@ -31049,7 +31880,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 2032,
+   "avaliacoes": 2038,
    "ano": 2025
   },
   {
@@ -31058,7 +31889,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 19302,
+   "avaliacoes": 19306,
    "ano": 2023
   },
   {
@@ -31185,7 +32016,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 438568,
+   "avaliacoes": 438966,
    "ano": 2022
   },
   {
@@ -31215,7 +32046,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 24803,
+   "avaliacoes": 24810,
    "ano": 2023
   },
   {
@@ -31225,7 +32056,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 21588,
+   "avaliacoes": 21605,
    "ano": 2025
   },
   {
@@ -31262,7 +32093,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 116447,
+   "avaliacoes": 116494,
    "ano": 2023
   },
   {
@@ -31281,7 +32112,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 142680,
+   "avaliacoes": 142717,
    "ano": 2025
   },
   {
@@ -31330,7 +32161,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2710,
+   "avaliacoes": 2711,
    "ano": 2023
   },
   {
@@ -31370,6 +32201,17 @@
     "texto"
    ],
    "avaliacoes": 1845,
+   "ano": 2023
+  },
+  {
+   "appid": 1952520,
+   "titulo": "PAW Patrol World",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 152,
    "ano": 2023
   },
   {
@@ -31418,7 +32260,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 16893,
+   "avaliacoes": 16894,
    "ano": 2022
   },
   {
@@ -31487,7 +32329,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 52041,
+   "avaliacoes": 52056,
    "ano": 2022
   },
   {
@@ -31497,7 +32339,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 132423,
+   "avaliacoes": 132818,
    "ano": 2026
   },
   {
@@ -31547,7 +32389,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 28009,
+   "avaliacoes": 28016,
    "ano": 2023
   },
   {
@@ -31576,7 +32418,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4261,
+   "avaliacoes": 4263,
    "ano": 2024
   },
   {
@@ -31716,13 +32558,24 @@
    "ano": 2022
   },
   {
+   "appid": 1981230,
+   "titulo": "Tales Of The Death",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": 2028
+  },
+  {
    "appid": 1981820,
    "titulo": "Strike Force Heroes",
    "componentes": [
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4269,
+   "avaliacoes": 4270,
    "ano": 2023
   },
   {
@@ -31741,7 +32594,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2503,
+   "avaliacoes": 2506,
    "ano": 2024
   },
   {
@@ -31771,7 +32624,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 16266,
+   "avaliacoes": 16267,
    "ano": 2025
   },
   {
@@ -31792,7 +32645,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 22611,
+   "avaliacoes": 22636,
    "ano": 2023
   },
   {
@@ -31814,6 +32667,16 @@
    ],
    "avaliacoes": 1827,
    "ano": 2024
+  },
+  {
+   "appid": 1986760,
+   "titulo": "Police Stories: The Academy",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 1540,
+   "ano": 2022
   },
   {
    "appid": 1989070,
@@ -31843,7 +32706,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 745,
+   "avaliacoes": 744,
    "ano": 2022
   },
   {
@@ -31882,7 +32745,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8087,
+   "avaliacoes": 8095,
    "ano": 2024
   },
   {
@@ -31945,12 +32808,23 @@
    "ano": 2022
   },
   {
+   "appid": 1998980,
+   "titulo": "Peppa Pig: World Adventures",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 80,
+   "ano": 2023
+  },
+  {
    "appid": 1999360,
    "titulo": "Placid Plastic Duck Simulator",
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 18082,
+   "avaliacoes": 18085,
    "ano": 2022
   },
   {
@@ -31980,7 +32854,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2170,
+   "avaliacoes": 2171,
    "ano": 2026
   },
   {
@@ -31990,7 +32864,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 80148,
+   "avaliacoes": 80220,
    "ano": 2025
   },
   {
@@ -32041,7 +32915,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 3430,
+   "avaliacoes": 3433,
    "ano": 2026
   },
   {
@@ -32065,12 +32939,22 @@
    "ano": 2022
   },
   {
+   "appid": 2006770,
+   "titulo": "Benja (180 Seconds)",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 8,
+   "ano": 2022
+  },
+  {
    "appid": 2008980,
    "titulo": "XENOTILT: HOSTILE PINBALL ACTION",
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 795,
+   "avaliacoes": 797,
    "ano": 2024
   },
   {
@@ -32167,7 +33051,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2865,
+   "avaliacoes": 2867,
    "ano": 2024
   },
   {
@@ -32178,7 +33062,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 7630,
+   "avaliacoes": 7629,
    "ano": 2026
   },
   {
@@ -32197,7 +33081,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 90329,
+   "avaliacoes": 90354,
    "ano": 2024
   },
   {
@@ -32226,7 +33110,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 915,
+   "avaliacoes": 914,
    "ano": 2023
   },
   {
@@ -32350,13 +33234,24 @@
    "ano": 2022
   },
   {
+   "appid": 2058100,
+   "titulo": "Capytales: A Folk Adventure",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 2,
+   "ano": 2023
+  },
+  {
    "appid": 2058750,
    "titulo": "Monster Energy Supercross - The Official Videogame 6",
    "componentes": [
     "texto",
     "legendas"
    ],
-   "avaliacoes": 531,
+   "avaliacoes": 533,
    "ano": 2023
   },
   {
@@ -32366,7 +33261,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8621,
+   "avaliacoes": 8634,
    "ano": 2026
   },
   {
@@ -32416,7 +33311,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 837,
+   "avaliacoes": 838,
    "ano": 2023
   },
   {
@@ -32485,7 +33380,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 817,
+   "avaliacoes": 818,
    "ano": 2026
   },
   {
@@ -32504,7 +33399,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 8263,
+   "avaliacoes": 8264,
    "ano": 2025
   },
   {
@@ -32543,7 +33438,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1866,
+   "avaliacoes": 1867,
    "ano": 2025
   },
   {
@@ -32563,7 +33458,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 17472,
+   "avaliacoes": 17480,
    "ano": 2024
   },
   {
@@ -32602,7 +33497,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11629,
+   "avaliacoes": 11635,
    "ano": 2025
   },
   {
@@ -32612,7 +33507,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6305,
+   "avaliacoes": 6308,
    "ano": 2025
   },
   {
@@ -32621,7 +33516,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 91714,
+   "avaliacoes": 91793,
    "ano": 2025
   },
   {
@@ -32631,7 +33526,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 282971,
+   "avaliacoes": 283041,
    "ano": 2023
   },
   {
@@ -32651,8 +33546,19 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 113205,
+   "avaliacoes": 113206,
    "ano": 2024
+  },
+  {
+   "appid": 2075240,
+   "titulo": "Baby Shark: Sing & Swim Party",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 22,
+   "ano": 2023
   },
   {
    "appid": 2075800,
@@ -32661,7 +33567,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 24982,
+   "avaliacoes": 25062,
    "ano": 2026
   },
   {
@@ -32700,7 +33606,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 508,
+   "avaliacoes": 509,
    "ano": 2025
   },
   {
@@ -32730,7 +33636,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 678,
+   "avaliacoes": 679,
    "ano": 2025
   },
   {
@@ -32798,7 +33704,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1884,
+   "avaliacoes": 1885,
    "ano": 2024
   },
   {
@@ -32808,7 +33714,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3036,
+   "avaliacoes": 3039,
    "ano": 2026
   },
   {
@@ -32898,7 +33804,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1007,
+   "avaliacoes": 1008,
    "ano": 2026
   },
   {
@@ -32955,7 +33861,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 7638,
+   "avaliacoes": 7656,
    "ano": 2026
   },
   {
@@ -32965,7 +33871,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8339,
+   "avaliacoes": 8372,
    "ano": 2025
   },
   {
@@ -32975,7 +33881,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1595,
+   "avaliacoes": 1596,
    "ano": 2022
   },
   {
@@ -32985,7 +33891,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4691,
+   "avaliacoes": 4692,
    "ano": 2025
   },
   {
@@ -33005,7 +33911,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 15332,
+   "avaliacoes": 15337,
    "ano": 2024
   },
   {
@@ -33025,7 +33931,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 14027,
+   "avaliacoes": 14046,
    "ano": 2025
   },
   {
@@ -33065,7 +33971,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 8437,
+   "avaliacoes": 8440,
    "ano": 2024
   },
   {
@@ -33076,7 +33982,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 693,
+   "avaliacoes": 694,
    "ano": 2026
   },
   {
@@ -33106,8 +34012,18 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1000,
+   "avaliacoes": 1002,
    "ano": 2024
+  },
+  {
+   "appid": 2113050,
+   "titulo": "RUNGORE: Beginner Experience",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 861,
+   "ano": 2022
   },
   {
    "appid": 2113850,
@@ -33115,7 +34031,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 15731,
+   "avaliacoes": 15736,
    "ano": 2024
   },
   {
@@ -33135,7 +34051,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1461,
+   "avaliacoes": 1462,
    "ano": 2024
   },
   {
@@ -33145,7 +34061,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 21721,
+   "avaliacoes": 21730,
    "ano": 2025
   },
   {
@@ -33165,7 +34081,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2234,
+   "avaliacoes": 2253,
    "ano": 2026
   },
   {
@@ -33185,7 +34101,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 13263,
+   "avaliacoes": 13313,
    "ano": 2026
   },
   {
@@ -33226,7 +34142,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 15566,
+   "avaliacoes": 15582,
    "ano": 2026
   },
   {
@@ -33277,7 +34193,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 43719,
+   "avaliacoes": 43751,
    "ano": 2025
   },
   {
@@ -33328,7 +34244,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 44268,
+   "avaliacoes": 44286,
    "ano": 2022
   },
   {
@@ -33465,8 +34381,17 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4923,
+   "avaliacoes": 4928,
    "ano": 2025
+  },
+  {
+   "appid": 2157110,
+   "titulo": "FUCK HITLER",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 10670,
+   "ano": 2022
   },
   {
    "appid": 2157560,
@@ -33485,7 +34410,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6669,
+   "avaliacoes": 6677,
    "ano": 2026
   },
   {
@@ -33515,7 +34440,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 692,
+   "avaliacoes": 693,
    "ano": 2023
   },
   {
@@ -33599,6 +34524,16 @@
    ],
    "avaliacoes": 3779,
    "ano": 2024
+  },
+  {
+   "appid": 2173600,
+   "titulo": "Beer Factory - Prologue",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 2024,
+   "ano": 2023
   },
   {
    "appid": 2174560,
@@ -33723,7 +34658,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 177982,
+   "avaliacoes": 178190,
    "ano": 2024
   },
   {
@@ -33733,7 +34668,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10281,
+   "avaliacoes": 10292,
    "ano": 2025
   },
   {
@@ -33752,7 +34687,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3648,
+   "avaliacoes": 3649,
    "ano": 2023
   },
   {
@@ -33771,7 +34706,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11604,
+   "avaliacoes": 11606,
    "ano": 2023
   },
   {
@@ -33871,7 +34806,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 2073,
+   "avaliacoes": 2074,
    "ano": 2023
   },
   {
@@ -33882,6 +34817,17 @@
    ],
    "avaliacoes": 23312,
    "ano": 2024
+  },
+  {
+   "appid": 2198650,
+   "titulo": "Surrealidade - Definitive Edition",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 29,
+   "ano": 2022
   },
   {
    "appid": 2200190,
@@ -33909,7 +34855,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3726,
+   "avaliacoes": 3727,
    "ano": 2023
   },
   {
@@ -33919,7 +34865,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2687,
+   "avaliacoes": 2688,
    "ano": 2026
   },
   {
@@ -33977,7 +34923,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3629,
+   "avaliacoes": 3636,
    "ano": 2025
   },
   {
@@ -33988,8 +34934,18 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 42461,
+   "avaliacoes": 42482,
    "ano": 2022
+  },
+  {
+   "appid": 2209150,
+   "titulo": "Above Snakes: Prologue",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 1879,
+   "ano": 2023
   },
   {
    "appid": 2209680,
@@ -34016,7 +34972,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 899,
+   "avaliacoes": 898,
    "ano": 2022
   },
   {
@@ -34048,6 +35004,16 @@
    ],
    "avaliacoes": 1011,
    "ano": 2026
+  },
+  {
+   "appid": 2213890,
+   "titulo": "BREU: Shadow Hunt",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": 2023
   },
   {
    "appid": 2214880,
@@ -34088,7 +35054,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 67106,
+   "avaliacoes": 67261,
    "ano": 2024
   },
   {
@@ -34108,7 +35074,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 7207,
+   "avaliacoes": 7217,
    "ano": 2024
   },
   {
@@ -34127,7 +35093,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3000,
+   "avaliacoes": 2999,
    "ano": 2025
   },
   {
@@ -34147,7 +35113,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1122,
+   "avaliacoes": 1125,
    "ano": 2023
   },
   {
@@ -34158,7 +35124,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 34980,
+   "avaliacoes": 35007,
    "ano": 2023
   },
   {
@@ -34200,7 +35166,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2257,
+   "avaliacoes": 2282,
    "ano": 2026
   },
   {
@@ -34229,7 +35195,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1618,
+   "avaliacoes": 1619,
    "ano": 2025
   },
   {
@@ -34238,7 +35204,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 6010,
+   "avaliacoes": 6017,
    "ano": 2025
   },
   {
@@ -34378,7 +35344,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2449,
+   "avaliacoes": 2451,
    "ano": 2026
   },
   {
@@ -34407,7 +35373,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4642,
+   "avaliacoes": 4641,
    "ano": 2022
   },
   {
@@ -34427,7 +35393,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3462,
+   "avaliacoes": 3469,
    "ano": 2025
   },
   {
@@ -34447,7 +35413,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 23499,
+   "avaliacoes": 23512,
    "ano": 2024
   },
   {
@@ -34468,7 +35434,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9634,
+   "avaliacoes": 9640,
    "ano": 2025
   },
   {
@@ -34510,7 +35476,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4341,
+   "avaliacoes": 4345,
    "ano": 2026
   },
   {
@@ -34530,7 +35496,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 205507,
+   "avaliacoes": 205541,
    "ano": 2025
   },
   {
@@ -34539,7 +35505,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 20570,
+   "avaliacoes": 20573,
    "ano": 2024
   },
   {
@@ -34559,7 +35525,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3932,
+   "avaliacoes": 3934,
    "ano": 2026
   },
   {
@@ -34579,7 +35545,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7766,
+   "avaliacoes": 7769,
    "ano": 2024
   },
   {
@@ -34697,7 +35663,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3668,
+   "avaliacoes": 6262,
    "ano": 2026
   },
   {
@@ -34837,7 +35803,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 45576,
+   "avaliacoes": 45578,
    "ano": 2025
   },
   {
@@ -34847,7 +35813,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1390,
+   "avaliacoes": 1393,
    "ano": 2026
   },
   {
@@ -34935,7 +35901,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 25050,
+   "avaliacoes": 25115,
    "ano": 2026
   },
   {
@@ -34945,7 +35911,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2778,
+   "avaliacoes": 2779,
    "ano": 2025
   },
   {
@@ -34965,7 +35931,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5837,
+   "avaliacoes": 5847,
    "ano": 2025
   },
   {
@@ -34993,7 +35959,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 33346,
+   "avaliacoes": 33417,
    "ano": 2023
   },
   {
@@ -35003,7 +35969,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2455,
+   "avaliacoes": 2457,
    "ano": 2023
   },
   {
@@ -35033,7 +35999,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2966,
+   "avaliacoes": 2979,
    "ano": 2026
   },
   {
@@ -35043,7 +36009,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 12231,
+   "avaliacoes": 12240,
    "ano": 2026
   },
   {
@@ -35093,7 +36059,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1240,
+   "avaliacoes": 1252,
    "ano": 2025
   },
   {
@@ -35123,7 +36089,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3799,
+   "avaliacoes": 3800,
    "ano": 2026
   },
   {
@@ -35133,6 +36099,15 @@
     "texto"
    ],
    "avaliacoes": 6075,
+   "ano": 2023
+  },
+  {
+   "appid": 2304990,
+   "titulo": "Crypto Miner Tycoon Simulator Starter Edition",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 1364,
    "ano": 2023
   },
   {
@@ -35219,7 +36194,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3063,
+   "avaliacoes": 3068,
    "ano": 2025
   },
   {
@@ -35240,7 +36215,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 2916,
+   "avaliacoes": 2937,
    "ano": 2026
   },
   {
@@ -35272,6 +36247,16 @@
    ],
    "avaliacoes": 916,
    "ano": 2024
+  },
+  {
+   "appid": 2316660,
+   "titulo": "Halls of Torment: Prelude",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 1426,
+   "ano": 2023
   },
   {
    "appid": 2317640,
@@ -35328,7 +36313,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1892,
+   "avaliacoes": 1900,
    "ano": 2026
   },
   {
@@ -35337,7 +36322,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 47018,
+   "avaliacoes": 47032,
    "ano": 2025
   },
   {
@@ -35357,7 +36342,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 571,
+   "avaliacoes": 573,
    "ano": 2026
   },
   {
@@ -35368,7 +36353,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 33682,
+   "avaliacoes": 33702,
    "ano": 2024
   },
   {
@@ -35378,7 +36363,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1590,
+   "avaliacoes": 1591,
    "ano": 2023
   },
   {
@@ -35454,7 +36439,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1210,
+   "avaliacoes": 1211,
    "ano": 2023
   },
   {
@@ -35464,7 +36449,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7047,
+   "avaliacoes": 7096,
    "ano": 2026
   },
   {
@@ -35473,7 +36458,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2877,
+   "avaliacoes": 2880,
    "ano": 2024
   },
   {
@@ -35553,7 +36538,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1152,
+   "avaliacoes": 1157,
    "ano": 2026
   },
   {
@@ -35708,7 +36693,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 434413,
+   "avaliacoes": 434512,
    "ano": 2023
   },
   {
@@ -35728,7 +36713,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1121,
+   "avaliacoes": 1123,
    "ano": 2025
   },
   {
@@ -35918,7 +36903,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 163803,
+   "avaliacoes": 163869,
    "ano": 2024
   },
   {
@@ -35958,6 +36943,17 @@
     "legendas"
    ],
    "avaliacoes": 1752,
+   "ano": 2023
+  },
+  {
+   "appid": 2383760,
+   "titulo": "Monopoly Madness",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 99,
    "ano": 2023
   },
   {
@@ -36063,7 +37059,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2278,
+   "avaliacoes": 2279,
    "ano": 2024
   },
   {
@@ -36082,7 +37078,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 841,
+   "avaliacoes": 846,
    "ano": 2026
   },
   {
@@ -36102,7 +37098,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 16086,
+   "avaliacoes": 16103,
    "ano": 2025
   },
   {
@@ -36112,7 +37108,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 111515,
+   "avaliacoes": 111552,
    "ano": 2023
   },
   {
@@ -36121,7 +37117,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2631,
+   "avaliacoes": 2633,
    "ano": 2024
   },
   {
@@ -36167,7 +37163,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3155,
+   "avaliacoes": 3165,
    "ano": 2026
   },
   {
@@ -36187,7 +37183,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10453,
+   "avaliacoes": 10460,
    "ano": 2025
   },
   {
@@ -36207,7 +37203,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 23311,
+   "avaliacoes": 23315,
    "ano": 2025
   },
   {
@@ -36227,7 +37223,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11416,
+   "avaliacoes": 11422,
    "ano": 2024
   },
   {
@@ -36247,7 +37243,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6729,
+   "avaliacoes": 6730,
    "ano": 2024
   },
   {
@@ -36277,7 +37273,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1956,
+   "avaliacoes": 1961,
    "ano": 2025
   },
   {
@@ -36307,7 +37303,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 17308,
+   "avaliacoes": 17331,
    "ano": 2026
   },
   {
@@ -36326,7 +37322,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4597,
+   "avaliacoes": 4602,
    "ano": 2025
   },
   {
@@ -36366,7 +37362,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 9719,
+   "avaliacoes": 9734,
    "ano": 2024
   },
   {
@@ -36394,7 +37390,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4118,
+   "avaliacoes": 4125,
    "ano": 2026
   },
   {
@@ -36414,7 +37410,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2486,
+   "avaliacoes": 2489,
    "ano": 2026
   },
   {
@@ -36424,7 +37420,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11024,
+   "avaliacoes": 11025,
    "ano": 2024
   },
   {
@@ -36445,6 +37441,17 @@
    ],
    "avaliacoes": 2392,
    "ano": 2025
+  },
+  {
+   "appid": 2428810,
+   "titulo": "LEGO Horizon Adventures",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 414,
+   "ano": 2024
   },
   {
    "appid": 2428980,
@@ -36523,7 +37530,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 614,
+   "avaliacoes": 619,
    "ano": 2026
   },
   {
@@ -36543,7 +37550,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 13442,
+   "avaliacoes": 13458,
    "ano": 2026
   },
   {
@@ -36573,7 +37580,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 13888,
+   "avaliacoes": 13905,
    "ano": 2026
   },
   {
@@ -36582,7 +37589,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 25038,
+   "avaliacoes": 25061,
    "ano": 2024
   },
   {
@@ -36601,7 +37608,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1081,
+   "avaliacoes": 1082,
    "ano": 2024
   },
   {
@@ -36640,7 +37647,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 608,
+   "avaliacoes": 611,
    "ano": 2026
   },
   {
@@ -36664,12 +37671,21 @@
    "ano": 2025
   },
   {
+   "appid": 2445260,
+   "titulo": "Tyr",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 5216,
+   "ano": 2026
+  },
+  {
    "appid": 2445660,
    "titulo": "Shipping Manager",
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 603,
+   "avaliacoes": 604,
    "ano": 2023
   },
   {
@@ -36679,7 +37695,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11632,
+   "avaliacoes": 11642,
    "ano": 2026
   },
   {
@@ -36729,7 +37745,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 29636,
+   "avaliacoes": 29644,
    "ano": 2025
   },
   {
@@ -36816,7 +37832,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 30997,
+   "avaliacoes": 31053,
    "ano": 2025
   },
   {
@@ -36826,7 +37842,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 12947,
+   "avaliacoes": 12960,
    "ano": 2025
   },
   {
@@ -36895,7 +37911,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3498,
+   "avaliacoes": 3500,
    "ano": 2024
   },
   {
@@ -36904,7 +37920,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 729,
+   "avaliacoes": 738,
    "ano": 2026
   },
   {
@@ -36915,6 +37931,17 @@
     "legendas"
    ],
    "avaliacoes": 621,
+   "ano": 2026
+  },
+  {
+   "appid": 2467880,
+   "titulo": "Fading Echo",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 113,
    "ano": 2026
   },
   {
@@ -36991,7 +38018,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1093,
+   "avaliacoes": 1094,
    "ano": 2023
   },
   {
@@ -37062,7 +38089,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 72237,
+   "avaliacoes": 72283,
    "ano": 2024
   },
   {
@@ -37071,7 +38098,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 697,
+   "avaliacoes": 698,
    "ano": 2025
   },
   {
@@ -37082,7 +38109,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 103123,
+   "avaliacoes": 103223,
    "ano": 2026
   },
   {
@@ -37092,7 +38119,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 989,
+   "avaliacoes": 990,
    "ano": 2024
   },
   {
@@ -37120,7 +38147,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 12391,
+   "avaliacoes": 12400,
    "ano": 2025
   },
   {
@@ -37150,7 +38177,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1427,
+   "avaliacoes": 1429,
    "ano": 2025
   },
   {
@@ -37160,7 +38187,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 590,
+   "avaliacoes": 602,
    "ano": 2026
   },
   {
@@ -37189,7 +38216,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7572,
+   "avaliacoes": 7576,
    "ano": 2025
   },
   {
@@ -37219,7 +38246,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3791,
+   "avaliacoes": 3796,
    "ano": 2025
   },
   {
@@ -37229,7 +38256,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3584,
+   "avaliacoes": 3585,
    "ano": 2026
   },
   {
@@ -37249,7 +38276,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1464,
+   "avaliacoes": 1470,
    "ano": 2026
   },
   {
@@ -37279,7 +38306,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10285,
+   "avaliacoes": 10309,
    "ano": 2025
   },
   {
@@ -37299,7 +38326,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2141,
+   "avaliacoes": 2142,
    "ano": 2024
   },
   {
@@ -37338,7 +38365,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1259,
+   "avaliacoes": 1260,
    "ano": 2023
   },
   {
@@ -37368,7 +38395,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 202903,
+   "avaliacoes": 203004,
    "ano": 2024
   },
   {
@@ -37407,7 +38434,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2544,
+   "avaliacoes": 2545,
    "ano": 2026
   },
   {
@@ -37427,7 +38454,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 24945,
+   "avaliacoes": 24972,
    "ano": 2024
   },
   {
@@ -37467,7 +38494,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1281,
+   "avaliacoes": 1282,
    "ano": 2024
   },
   {
@@ -37515,7 +38542,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 638,
+   "avaliacoes": 640,
    "ano": 2026
   },
   {
@@ -37536,7 +38563,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2303,
+   "avaliacoes": 2306,
    "ano": 2026
   },
   {
@@ -37546,7 +38573,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3878,
+   "avaliacoes": 3884,
    "ano": 2026
   },
   {
@@ -37595,7 +38622,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 3011,
+   "avaliacoes": 3012,
    "ano": 2024
   },
   {
@@ -37626,7 +38653,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2115,
+   "avaliacoes": 2117,
    "ano": 2026
   },
   {
@@ -37666,7 +38693,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 37472,
+   "avaliacoes": 37535,
    "ano": 2025
   },
   {
@@ -37718,7 +38745,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 7301,
+   "avaliacoes": 7324,
    "ano": 2026
   },
   {
@@ -37739,7 +38766,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 23086,
+   "avaliacoes": 23112,
    "ano": 2024
   },
   {
@@ -37790,7 +38817,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 2247,
+   "avaliacoes": 2257,
    "ano": 2026
   },
   {
@@ -37849,7 +38876,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 558,
+   "avaliacoes": 560,
    "ano": 2026
   },
   {
@@ -37917,7 +38944,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1313,
+   "avaliacoes": 1314,
    "ano": 2023
   },
   {
@@ -37947,7 +38974,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1341,
+   "avaliacoes": 1340,
    "ano": 2026
   },
   {
@@ -37957,7 +38984,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3458,
+   "avaliacoes": 3461,
    "ano": 2026
   },
   {
@@ -37969,6 +38996,16 @@
    ],
    "avaliacoes": 2712,
    "ano": 2026
+  },
+  {
+   "appid": 2570390,
+   "titulo": "Dave's Fun Algebra Class: Remastered",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 1142,
+   "ano": 2024
   },
   {
    "appid": 2572040,
@@ -37996,7 +39033,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 833,
+   "avaliacoes": 834,
    "ano": 2025
   },
   {
@@ -38016,7 +39053,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 630,
+   "avaliacoes": 632,
    "ano": 2026
   },
   {
@@ -38036,7 +39073,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3544,
+   "avaliacoes": 3546,
    "ano": 2025
   },
   {
@@ -38046,7 +39083,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2130,
+   "avaliacoes": 2136,
    "ano": 2026
   },
   {
@@ -38076,7 +39113,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 22653,
+   "avaliacoes": 22676,
    "ano": 2026
   },
   {
@@ -38110,13 +39147,24 @@
    "ano": 2024
   },
   {
+   "appid": 2590240,
+   "titulo": "METRO 2039",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": 2027
+  },
+  {
    "appid": 2590250,
    "titulo": "The Windows Are Gone",
    "componentes": [
     "texto",
     "legendas"
    ],
-   "avaliacoes": 617,
+   "avaliacoes": 618,
    "ano": 2023
   },
   {
@@ -38146,7 +39194,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 178150,
+   "avaliacoes": 178208,
    "ano": 2025
   },
   {
@@ -38194,7 +39242,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5297,
+   "avaliacoes": 5300,
    "ano": 2026
   },
   {
@@ -38225,7 +39273,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 1520,
+   "avaliacoes": 1522,
    "ano": 2023
   },
   {
@@ -38276,7 +39324,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 16877,
+   "avaliacoes": 16908,
    "ano": 2026
   },
   {
@@ -38285,7 +39333,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1054,
+   "avaliacoes": 1057,
    "ano": 2024
   },
   {
@@ -38294,7 +39342,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 10530,
+   "avaliacoes": 10531,
    "ano": 2023
   },
   {
@@ -38314,7 +39362,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2200,
+   "avaliacoes": 2201,
    "ano": 2024
   },
   {
@@ -38334,7 +39382,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3458,
+   "avaliacoes": 3468,
    "ano": 2026
   },
   {
@@ -38354,7 +39402,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3712,
+   "avaliacoes": 3721,
    "ano": 2025
   },
   {
@@ -38394,7 +39442,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 130979,
+   "avaliacoes": 131037,
    "ano": 2025
   },
   {
@@ -38404,7 +39452,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 60383,
+   "avaliacoes": 60408,
    "ano": 2025
   },
   {
@@ -38424,7 +39472,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5126,
+   "avaliacoes": 5140,
    "ano": 2026
   },
   {
@@ -38433,7 +39481,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 18584,
+   "avaliacoes": 18590,
    "ano": 2025
   },
   {
@@ -38503,7 +39551,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 642,
+   "avaliacoes": 641,
    "ano": 2023
   },
   {
@@ -38547,6 +39595,17 @@
    "ano": 2024
   },
   {
+   "appid": 2639950,
+   "titulo": "Umbral",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 18,
+   "ano": 2024
+  },
+  {
    "appid": 2640950,
    "titulo": "Scott Pilgrim EX",
    "componentes": [
@@ -38555,6 +39614,16 @@
    ],
    "avaliacoes": 536,
    "ano": 2026
+  },
+  {
+   "appid": 2642570,
+   "titulo": "Pinball Storm: Lokanta",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 503,
+   "ano": 2025
   },
   {
    "appid": 2644050,
@@ -38614,7 +39683,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 1428,
+   "avaliacoes": 1427,
    "ano": 2024
   },
   {
@@ -38703,8 +39772,17 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1280,
+   "avaliacoes": 1283,
    "ano": 2025
+  },
+  {
+   "appid": 2658820,
+   "titulo": "Watermelon Game",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 1193,
+   "ano": 2023
   },
   {
    "appid": 2659050,
@@ -38734,7 +39812,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 23055,
+   "avaliacoes": 23091,
    "ano": 2025
   },
   {
@@ -38755,7 +39833,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6415,
+   "avaliacoes": 6417,
    "ano": 2026
   },
   {
@@ -38766,7 +39844,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 14003,
+   "avaliacoes": 14006,
    "ano": 2024
   },
   {
@@ -38785,7 +39863,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 21577,
+   "avaliacoes": 21600,
    "ano": 2024
   },
   {
@@ -38815,7 +39893,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 80365,
+   "avaliacoes": 80378,
    "ano": 2025
   },
   {
@@ -38845,7 +39923,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1971,
+   "avaliacoes": 1972,
    "ano": 2024
   },
   {
@@ -38866,7 +39944,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 13460,
+   "avaliacoes": 13467,
    "ano": 2024
   },
   {
@@ -38895,7 +39973,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2105,
+   "avaliacoes": 2106,
    "ano": 2026
   },
   {
@@ -38925,7 +40003,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 972,
+   "avaliacoes": 977,
    "ano": 2026
   },
   {
@@ -38935,7 +40013,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3924,
+   "avaliacoes": 3927,
    "ano": 2025
   },
   {
@@ -38945,7 +40023,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2102,
+   "avaliacoes": 2104,
    "ano": 2026
   },
   {
@@ -38974,7 +40052,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2074,
+   "avaliacoes": 2080,
    "ano": 2025
   },
   {
@@ -39011,7 +40089,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 13706,
+   "avaliacoes": 13711,
    "ano": 2024
   },
   {
@@ -39051,7 +40129,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 3531,
+   "avaliacoes": 3532,
    "ano": 2024
   },
   {
@@ -39102,7 +40180,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2135,
+   "avaliacoes": 2137,
    "ano": 2026
   },
   {
@@ -39122,7 +40200,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1846,
+   "avaliacoes": 1849,
    "ano": 2026
   },
   {
@@ -39132,7 +40210,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 26201,
+   "avaliacoes": 26218,
    "ano": 2024
   },
   {
@@ -39209,7 +40287,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 45626,
+   "avaliacoes": 45631,
    "ano": 2024
   },
   {
@@ -39219,7 +40297,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 102530,
+   "avaliacoes": 102572,
    "ano": 2024
   },
   {
@@ -39271,6 +40349,16 @@
    "ano": 2023
   },
   {
+   "appid": 2716120,
+   "titulo": "Kaetram",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 500,
+   "ano": 2026
+  },
+  {
    "appid": 2716140,
    "titulo": "Milo and the Christmas Gift",
    "componentes": [
@@ -39287,7 +40375,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3889,
+   "avaliacoes": 3892,
    "ano": 2024
   },
   {
@@ -39481,7 +40569,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2804,
+   "avaliacoes": 2805,
    "ano": 2024
   },
   {
@@ -39560,7 +40648,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1286,
+   "avaliacoes": 1290,
    "ano": 2026
   },
   {
@@ -39570,7 +40658,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8934,
+   "avaliacoes": 8939,
    "ano": 2025
   },
   {
@@ -39598,7 +40686,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 11186,
+   "avaliacoes": 11201,
    "ano": 2025
   },
   {
@@ -39617,7 +40705,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1675,
+   "avaliacoes": 1677,
    "ano": 2025
   },
   {
@@ -39657,7 +40745,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7354,
+   "avaliacoes": 7359,
    "ano": 2024
   },
   {
@@ -39675,7 +40763,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 8418,
+   "avaliacoes": 8423,
    "ano": 2026
   },
   {
@@ -39684,7 +40772,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 9436,
+   "avaliacoes": 9439,
    "ano": 2025
   },
   {
@@ -39704,7 +40792,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1202,
+   "avaliacoes": 1201,
    "ano": 2026
   },
   {
@@ -39775,7 +40863,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6363,
+   "avaliacoes": 6381,
    "ano": 2026
   },
   {
@@ -39804,7 +40892,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 430499,
+   "avaliacoes": 430682,
    "ano": 2024
   },
   {
@@ -39827,13 +40915,24 @@
    "ano": 2026
   },
   {
+   "appid": 2769570,
+   "titulo": "Fable",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": 2027
+  },
+  {
    "appid": 2771670,
    "titulo": "Psychopomp",
    "componentes": [
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7801,
+   "avaliacoes": 7802,
    "ano": 2024
   },
   {
@@ -39854,7 +40953,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1096,
+   "avaliacoes": 1099,
    "ano": 2025
   },
   {
@@ -39863,7 +40962,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5832,
+   "avaliacoes": 5833,
    "ano": 2025
   },
   {
@@ -39912,6 +41011,16 @@
    ],
    "avaliacoes": 2728,
    "ano": 2024
+  },
+  {
+   "appid": 2778430,
+   "titulo": "Deconstruction Simulator: Prologue",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 1310,
+   "ano": 2025
   },
   {
    "appid": 2778610,
@@ -39980,7 +41089,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 24965,
+   "avaliacoes": 25004,
    "ano": 2026
   },
   {
@@ -40021,7 +41130,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1405,
+   "avaliacoes": 1406,
    "ano": 2026
   },
   {
@@ -40040,7 +41149,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 688,
+   "avaliacoes": 690,
    "ano": 2026
   },
   {
@@ -40107,7 +41216,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7653,
+   "avaliacoes": 7656,
    "ano": 2024
   },
   {
@@ -40137,7 +41246,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11287,
+   "avaliacoes": 11288,
    "ano": 2025
   },
   {
@@ -40165,7 +41274,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 13674,
+   "avaliacoes": 13692,
    "ano": 2026
   },
   {
@@ -40176,7 +41285,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 306865,
+   "avaliacoes": 307087,
    "ano": 2025
   },
   {
@@ -40225,7 +41334,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 639,
+   "avaliacoes": 640,
    "ano": 2026
   },
   {
@@ -40275,7 +41384,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7489,
+   "avaliacoes": 7490,
    "ano": 2025
   },
   {
@@ -40285,7 +41394,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1779,
+   "avaliacoes": 1783,
    "ano": 2025
   },
   {
@@ -40304,7 +41413,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 560,
+   "avaliacoes": 561,
    "ano": 2024
   },
   {
@@ -40333,7 +41442,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3963,
+   "avaliacoes": 3965,
    "ano": 2025
   },
   {
@@ -40353,7 +41462,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1851,
+   "avaliacoes": 1856,
    "ano": 2026
   },
   {
@@ -40392,7 +41501,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8923,
+   "avaliacoes": 8931,
    "ano": 2025
   },
   {
@@ -40431,7 +41540,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3449,
+   "avaliacoes": 3456,
    "ano": 2026
   },
   {
@@ -40473,7 +41582,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 732,
+   "avaliacoes": 733,
    "ano": 2025
   },
   {
@@ -40516,7 +41625,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 15712,
+   "avaliacoes": 15732,
    "ano": 2024
   },
   {
@@ -40538,7 +41647,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 1202,
+   "avaliacoes": 1205,
    "ano": 2025
   },
   {
@@ -40601,7 +41710,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 10729,
+   "avaliacoes": 10733,
    "ano": 2024
   },
   {
@@ -40621,7 +41730,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6157,
+   "avaliacoes": 6159,
    "ano": 2026
   },
   {
@@ -40668,7 +41777,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5301,
+   "avaliacoes": 5305,
    "ano": 2025
   },
   {
@@ -40700,7 +41809,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 596,
+   "avaliacoes": 597,
    "ano": 2026
   },
   {
@@ -40768,8 +41877,19 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1276,
+   "avaliacoes": 1289,
    "ano": 2026
+  },
+  {
+   "appid": 2872300,
+   "titulo": "ABYSS X ZERO",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": null
   },
   {
    "appid": 2873080,
@@ -40807,7 +41927,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4466,
+   "avaliacoes": 4467,
    "ano": 2024
   },
   {
@@ -40828,7 +41948,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4768,
+   "avaliacoes": 4772,
    "ano": 2025
   },
   {
@@ -40847,7 +41967,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1085,
+   "avaliacoes": 1089,
    "ano": 2026
   },
   {
@@ -40896,7 +42016,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 583,
+   "avaliacoes": 582,
    "ano": 2024
   },
   {
@@ -40994,7 +42114,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 16485,
+   "avaliacoes": 16614,
    "ano": 2026
   },
   {
@@ -41039,6 +42159,16 @@
    "ano": 2024
   },
   {
+   "appid": 2909020,
+   "titulo": "Delic",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": null
+  },
+  {
    "appid": 2909400,
    "titulo": "FINAL FANTASY VII REBIRTH",
    "componentes": [
@@ -41074,7 +42204,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5039,
+   "avaliacoes": 5046,
    "ano": 2026
   },
   {
@@ -41094,7 +42224,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8913,
+   "avaliacoes": 8924,
    "ano": 2024
   },
   {
@@ -41153,7 +42283,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1674,
+   "avaliacoes": 1680,
    "ano": 2026
   },
   {
@@ -41163,7 +42293,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3285,
+   "avaliacoes": 3287,
    "ano": 2024
   },
   {
@@ -41195,6 +42325,17 @@
    ],
    "avaliacoes": 1128,
    "ano": 2025
+  },
+  {
+   "appid": 2924540,
+   "titulo": "Crazy Taxi: World Tour",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": 2027
   },
   {
    "appid": 2925320,
@@ -41243,7 +42384,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 9312,
+   "avaliacoes": 9343,
    "ano": 2026
   },
   {
@@ -41272,7 +42413,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10440,
+   "avaliacoes": 10449,
    "ano": 2024
   },
   {
@@ -41299,7 +42440,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2874,
+   "avaliacoes": 2876,
    "ano": 2025
   },
   {
@@ -41309,7 +42450,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1596,
+   "avaliacoes": 1598,
    "ano": 2026
   },
   {
@@ -41328,7 +42469,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1274,
+   "avaliacoes": 1278,
    "ano": 2026
   },
   {
@@ -41357,7 +42498,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 51299,
+   "avaliacoes": 51304,
    "ano": 2025
   },
   {
@@ -41380,13 +42521,24 @@
    "ano": 2025
   },
   {
+   "appid": 2948680,
+   "titulo": "Outlive 25",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 228,
+   "ano": 2026
+  },
+  {
    "appid": 2950340,
    "titulo": "LEGO Harry Potter Collection",
    "componentes": [
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1593,
+   "avaliacoes": 1597,
    "ano": 2024
   },
   {
@@ -41413,7 +42565,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5487,
+   "avaliacoes": 5493,
    "ano": 2025
   },
   {
@@ -41444,7 +42596,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 12220,
+   "avaliacoes": 12241,
    "ano": 2025
   },
   {
@@ -41543,7 +42695,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 666,
+   "avaliacoes": 675,
    "ano": 2026
   },
   {
@@ -41552,7 +42704,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 11323,
+   "avaliacoes": 11338,
    "ano": 2025
   },
   {
@@ -41572,7 +42724,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3301,
+   "avaliacoes": 3309,
    "ano": 2026
   },
   {
@@ -41594,6 +42746,16 @@
    ],
    "avaliacoes": 5305,
    "ano": 2024
+  },
+  {
+   "appid": 2980260,
+   "titulo": "Hypogea",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 858,
+   "ano": 2025
   },
   {
    "appid": 2980270,
@@ -41713,7 +42875,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4299,
+   "avaliacoes": 4302,
    "ano": 2024
   },
   {
@@ -41785,7 +42947,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 62416,
+   "avaliacoes": 62435,
    "ano": 2025
   },
   {
@@ -41846,7 +43008,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 12946,
+   "avaliacoes": 13028,
    "ano": 2026
   },
   {
@@ -41857,7 +43019,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 2003,
+   "avaliacoes": 2004,
    "ano": 2024
   },
   {
@@ -41887,7 +43049,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 33713,
+   "avaliacoes": 33745,
    "ano": 2025
   },
   {
@@ -41921,6 +43083,17 @@
    "ano": 2024
   },
   {
+   "appid": 3023930,
+   "titulo": "UFL",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": null
+  },
+  {
    "appid": 3024040,
    "titulo": "Stronghold Crusader: Definitive Edition",
    "componentes": [
@@ -41938,7 +43111,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1290,
+   "avaliacoes": 1300,
    "ano": 2026
   },
   {
@@ -41957,7 +43130,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3950,
+   "avaliacoes": 3965,
    "ano": 2026
   },
   {
@@ -41997,7 +43170,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2108,
+   "avaliacoes": 2115,
    "ano": 2026
   },
   {
@@ -42028,7 +43201,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 12227,
+   "avaliacoes": 12232,
    "ano": 2024
   },
   {
@@ -42067,7 +43240,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 515,
+   "avaliacoes": 517,
    "ano": 2025
   },
   {
@@ -42127,7 +43300,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 783,
+   "avaliacoes": 784,
    "ano": 2024
   },
   {
@@ -42138,7 +43311,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 521,
+   "avaliacoes": 524,
    "ano": 2026
   },
   {
@@ -42177,7 +43350,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5874,
+   "avaliacoes": 5895,
    "ano": 2024
   },
   {
@@ -42197,7 +43370,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2616,
+   "avaliacoes": 2619,
    "ano": 2026
   },
   {
@@ -42215,7 +43388,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 8667,
+   "avaliacoes": 8665,
    "ano": 2025
   },
   {
@@ -42226,7 +43399,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 27590,
+   "avaliacoes": 27612,
    "ano": 2025
   },
   {
@@ -42264,7 +43437,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6408,
+   "avaliacoes": 6412,
    "ano": 2024
   },
   {
@@ -42275,7 +43448,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 46767,
+   "avaliacoes": 46800,
    "ano": 2026
   },
   {
@@ -42284,7 +43457,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5008,
+   "avaliacoes": 5020,
    "ano": 2026
   },
   {
@@ -42345,7 +43518,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 50804,
+   "avaliacoes": 50821,
    "ano": 2026
   },
   {
@@ -42355,7 +43528,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1817,
+   "avaliacoes": 1823,
    "ano": 2024
   },
   {
@@ -42395,7 +43568,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 582,
+   "avaliacoes": 583,
    "ano": 2024
   },
   {
@@ -42406,7 +43579,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 789,
+   "avaliacoes": 790,
    "ano": 2025
   },
   {
@@ -42446,7 +43619,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 11896,
+   "avaliacoes": 11904,
    "ano": 2026
   },
   {
@@ -42456,7 +43629,18 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11028,
+   "avaliacoes": 11036,
+   "ano": 2025
+  },
+  {
+   "appid": 3079600,
+   "titulo": "Au Revoir",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 100,
    "ano": 2025
   },
   {
@@ -42485,7 +43669,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 506,
+   "avaliacoes": 507,
    "ano": 2025
   },
   {
@@ -42505,7 +43689,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 558,
+   "avaliacoes": 559,
    "ano": 2026
   },
   {
@@ -42535,7 +43719,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1454,
+   "avaliacoes": 1455,
    "ano": 2026
   },
   {
@@ -42546,7 +43730,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 754,
+   "avaliacoes": 756,
    "ano": 2026
   },
   {
@@ -42584,7 +43768,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11160,
+   "avaliacoes": 11181,
    "ano": 2026
   },
   {
@@ -42614,7 +43798,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2203,
+   "avaliacoes": 2208,
    "ano": 2026
   },
   {
@@ -42624,7 +43808,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2215,
+   "avaliacoes": 2217,
    "ano": 2026
   },
   {
@@ -42644,7 +43828,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 22439,
+   "avaliacoes": 22458,
    "ano": 2026
   },
   {
@@ -42654,7 +43838,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2721,
+   "avaliacoes": 2722,
    "ano": 2024
   },
   {
@@ -42673,7 +43857,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2482,
+   "avaliacoes": 2483,
    "ano": 2025
   },
   {
@@ -42731,7 +43915,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 6908,
+   "avaliacoes": 6907,
    "ano": 2026
   },
   {
@@ -42771,7 +43955,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1387,
+   "avaliacoes": 1388,
    "ano": 2025
   },
   {
@@ -42781,7 +43965,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 37425,
+   "avaliacoes": 37493,
    "ano": 2026
   },
   {
@@ -42801,7 +43985,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1656,
+   "avaliacoes": 1657,
    "ano": 2025
   },
   {
@@ -42839,7 +44023,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1908,
+   "avaliacoes": 1911,
    "ano": 2025
   },
   {
@@ -42916,7 +44100,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 533,
+   "avaliacoes": 537,
    "ano": 2026
   },
   {
@@ -42985,7 +44169,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1611,
+   "avaliacoes": 1614,
    "ano": 2025
   },
   {
@@ -43005,7 +44189,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 17832,
+   "avaliacoes": 17856,
    "ano": 2024
   },
   {
@@ -43015,7 +44199,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1875,
+   "avaliacoes": 1876,
    "ano": 2026
   },
   {
@@ -43046,7 +44230,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11150,
+   "avaliacoes": 11184,
    "ano": 2025
   },
   {
@@ -43087,7 +44271,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 7164,
+   "avaliacoes": 7167,
    "ano": 2025
   },
   {
@@ -43097,7 +44281,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2943,
+   "avaliacoes": 2947,
    "ano": 2026
   },
   {
@@ -43157,7 +44341,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4276,
+   "avaliacoes": 4284,
    "ano": 2024
   },
   {
@@ -43197,7 +44381,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3295,
+   "avaliacoes": 3299,
    "ano": 2025
   },
   {
@@ -43207,7 +44391,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 574,
+   "avaliacoes": 575,
    "ano": 2026
   },
   {
@@ -43236,7 +44420,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 830,
+   "avaliacoes": 845,
    "ano": 2026
   },
   {
@@ -43276,7 +44460,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3117,
+   "avaliacoes": 3123,
    "ano": 2026
   },
   {
@@ -43294,7 +44478,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1847,
+   "avaliacoes": 1846,
    "ano": 2025
   },
   {
@@ -43315,7 +44499,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 1121,
+   "avaliacoes": 1122,
    "ano": 2025
   },
   {
@@ -43354,7 +44538,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 546,
+   "avaliacoes": 547,
    "ano": 2026
   },
   {
@@ -43363,7 +44547,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5126,
+   "avaliacoes": 5136,
    "ano": 2025
   },
   {
@@ -43373,7 +44557,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5544,
+   "avaliacoes": 5566,
    "ano": 2026
   },
   {
@@ -43382,7 +44566,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2389,
+   "avaliacoes": 2391,
    "ano": 2025
   },
   {
@@ -43391,7 +44575,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4458,
+   "avaliacoes": 4463,
    "ano": 2024
   },
   {
@@ -43452,7 +44636,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 7591,
+   "avaliacoes": 7625,
    "ano": 2026
   },
   {
@@ -43482,7 +44666,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 15840,
+   "avaliacoes": 15850,
    "ano": 2026
   },
   {
@@ -43501,7 +44685,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1367,
+   "avaliacoes": 1369,
    "ano": 2026
   },
   {
@@ -43534,6 +44718,17 @@
    "ano": 2025
   },
   {
+   "appid": 3230430,
+   "titulo": "Atomic Heart: The CUBE",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": null
+  },
+  {
    "appid": 3232380,
    "titulo": "FROGGY HATES SNOW",
    "componentes": [
@@ -43561,7 +44756,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 242250,
+   "avaliacoes": 242842,
    "ano": 2025
   },
   {
@@ -43571,7 +44766,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 358996,
+   "avaliacoes": 359051,
    "ano": 2025
   },
   {
@@ -43609,7 +44804,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 19129,
+   "avaliacoes": 19133,
    "ano": 2025
   },
   {
@@ -43639,7 +44834,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 806,
+   "avaliacoes": 810,
    "ano": 2026
   },
   {
@@ -43668,7 +44863,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2958,
+   "avaliacoes": 2962,
    "ano": 2025
   },
   {
@@ -43677,7 +44872,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 23176,
+   "avaliacoes": 23181,
    "ano": 2026
   },
   {
@@ -43727,7 +44922,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2793,
+   "avaliacoes": 2794,
    "ano": 2026
   },
   {
@@ -43748,7 +44943,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 17062,
+   "avaliacoes": 17063,
    "ano": 2026
   },
   {
@@ -43768,7 +44963,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 924,
+   "avaliacoes": 923,
    "ano": 2025
   },
   {
@@ -43778,7 +44973,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3301,
+   "avaliacoes": 3337,
    "ano": 2026
   },
   {
@@ -43829,7 +45024,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 874,
+   "avaliacoes": 875,
    "ano": 2026
   },
   {
@@ -43859,7 +45054,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 15047,
+   "avaliacoes": 15073,
    "ano": 2026
   },
   {
@@ -43958,7 +45153,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1299,
+   "avaliacoes": 1310,
    "ano": 2026
   },
   {
@@ -43978,7 +45173,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1151,
+   "avaliacoes": 1152,
    "ano": 2026
   },
   {
@@ -43989,7 +45184,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 127892,
+   "avaliacoes": 128051,
    "ano": 2026
   },
   {
@@ -44008,7 +45203,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5396,
+   "avaliacoes": 5402,
    "ano": 2026
   },
   {
@@ -44028,7 +45223,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 664,
+   "avaliacoes": 666,
    "ano": 2026
   },
   {
@@ -44151,7 +45346,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 729,
+   "avaliacoes": 737,
    "ano": 2026
   },
   {
@@ -44160,7 +45355,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 540,
+   "avaliacoes": 555,
    "ano": 2026
   },
   {
@@ -44190,7 +45385,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 93844,
+   "avaliacoes": 93910,
    "ano": 2025
   },
   {
@@ -44204,6 +45399,17 @@
    "ano": 2026
   },
   {
+   "appid": 3355360,
+   "titulo": "4:LOOP",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": null
+  },
+  {
    "appid": 3357650,
    "titulo": "PRAGMATA",
    "componentes": [
@@ -44211,7 +45417,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 37444,
+   "avaliacoes": 37469,
    "ano": 2026
   },
   {
@@ -44221,7 +45427,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2984,
+   "avaliacoes": 2992,
    "ano": 2026
   },
   {
@@ -44231,7 +45437,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1661,
+   "avaliacoes": 1662,
    "ano": 2025
   },
   {
@@ -44261,7 +45467,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9766,
+   "avaliacoes": 9807,
    "ano": 2026
   },
   {
@@ -44271,7 +45477,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2357,
+   "avaliacoes": 2358,
    "ano": 2026
   },
   {
@@ -44291,7 +45497,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1196,
+   "avaliacoes": 1197,
    "ano": 2026
   },
   {
@@ -44300,7 +45506,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1189,
+   "avaliacoes": 1193,
    "ano": 2026
   },
   {
@@ -44309,8 +45515,17 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2678,
+   "avaliacoes": 2683,
    "ano": 2025
+  },
+  {
+   "appid": 3376480,
+   "titulo": "Delivery & Beyond",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 2648,
+   "ano": 2026
   },
   {
    "appid": 3376990,
@@ -44380,7 +45595,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 55413,
+   "avaliacoes": 55548,
    "ano": 2026
   },
   {
@@ -44390,7 +45605,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1318,
+   "avaliacoes": 1321,
    "ano": 2026
   },
   {
@@ -44439,7 +45654,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 8675,
+   "avaliacoes": 8679,
    "ano": 2025
   },
   {
@@ -44487,7 +45702,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 16203,
+   "avaliacoes": 16248,
    "ano": 2026
   },
   {
@@ -44516,7 +45731,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 105596,
+   "avaliacoes": 105652,
    "ano": 2025
   },
   {
@@ -44536,7 +45751,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4014,
+   "avaliacoes": 4017,
    "ano": 2026
   },
   {
@@ -44604,7 +45819,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 925,
+   "avaliacoes": 927,
    "ano": 2025
   },
   {
@@ -44634,7 +45849,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 850,
+   "avaliacoes": 851,
    "ano": 2025
   },
   {
@@ -44673,7 +45888,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 118676,
+   "avaliacoes": 118814,
    "ano": 2025
   },
   {
@@ -44683,7 +45898,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 13786,
+   "avaliacoes": 13799,
    "ano": 2026
   },
   {
@@ -44712,7 +45927,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1370,
+   "avaliacoes": 1371,
    "ano": 2026
   },
   {
@@ -44741,7 +45956,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1432,
+   "avaliacoes": 1435,
    "ano": 2026
   },
   {
@@ -44799,7 +46014,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1551,
+   "avaliacoes": 1552,
    "ano": 2025
   },
   {
@@ -44894,7 +46109,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 504,
+   "avaliacoes": 523,
    "ano": 2026
   },
   {
@@ -45035,6 +46250,17 @@
    "ano": 2025
   },
   {
+   "appid": 3485810,
+   "titulo": "Kena: Scars of Kosmora",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": null
+  },
+  {
    "appid": 3489420,
    "titulo": "They Killed Your Cat",
    "componentes": [
@@ -45061,7 +46287,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9123,
+   "avaliacoes": 9152,
    "ano": 2026
   },
   {
@@ -45104,7 +46330,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 717,
+   "avaliacoes": 718,
    "ano": 2026
   },
   {
@@ -45124,7 +46350,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 800,
+   "avaliacoes": 802,
    "ano": 2025
   },
   {
@@ -45135,7 +46361,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 5062,
+   "avaliacoes": 5065,
    "ano": 2025
   },
   {
@@ -45156,7 +46382,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 3900,
+   "avaliacoes": 3908,
    "ano": 2025
   },
   {
@@ -45166,7 +46392,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 61273,
+   "avaliacoes": 61280,
    "ano": 2025
   },
   {
@@ -45215,7 +46441,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 320309,
+   "avaliacoes": 320562,
    "ano": 2025
   },
   {
@@ -45244,7 +46470,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3041,
+   "avaliacoes": 3043,
    "ano": 2025
   },
   {
@@ -45263,7 +46489,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1622,
+   "avaliacoes": 1623,
    "ano": 2026
   },
   {
@@ -45315,6 +46541,17 @@
    "ano": 2026
   },
   {
+   "appid": 3558670,
+   "titulo": "Tomb Raider: Legacy of Atlantis",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": 2027
+  },
+  {
    "appid": 3560360,
    "titulo": "Forsworn",
    "componentes": [
@@ -45342,7 +46579,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 119299,
+   "avaliacoes": 119349,
    "ano": 2025
   },
   {
@@ -45352,7 +46589,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1598,
+   "avaliacoes": 1616,
    "ano": 2026
   },
   {
@@ -45391,7 +46628,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1872,
+   "avaliacoes": 1873,
    "ano": 2026
   },
   {
@@ -45437,7 +46674,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1033,
+   "avaliacoes": 1038,
    "ano": 2026
   },
   {
@@ -45456,7 +46693,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 731,
+   "avaliacoes": 741,
    "ano": 2026
   },
   {
@@ -45467,7 +46704,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 4390,
+   "avaliacoes": 4409,
    "ano": 2025
   },
   {
@@ -45477,7 +46714,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1093,
+   "avaliacoes": 1094,
    "ano": 2025
   },
   {
@@ -45506,7 +46743,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1116,
+   "avaliacoes": 1117,
    "ano": 2025
   },
   {
@@ -45538,7 +46775,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2302,
+   "avaliacoes": 2314,
    "ano": 2026
   },
   {
@@ -45547,7 +46784,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 517,
+   "avaliacoes": 519,
    "ano": 2026
   },
   {
@@ -45556,7 +46793,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 690,
+   "avaliacoes": 691,
    "ano": 2025
   },
   {
@@ -45627,7 +46864,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4088,
+   "avaliacoes": 4095,
    "ano": 2025
   },
   {
@@ -45637,7 +46874,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1319,
+   "avaliacoes": 1323,
    "ano": 2025
   },
   {
@@ -45671,6 +46908,17 @@
    "ano": 2026
   },
   {
+   "appid": 3621390,
+   "titulo": "Tom Clancy’s Rainbow Six Tactics",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": 2027
+  },
+  {
    "appid": 3622640,
    "titulo": "Vending Machine Co.",
    "componentes": [
@@ -45678,7 +46926,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 527,
+   "avaliacoes": 529,
    "ano": 2026
   },
   {
@@ -45688,7 +46936,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3814,
+   "avaliacoes": 3819,
    "ano": 2026
   },
   {
@@ -45698,7 +46946,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3242,
+   "avaliacoes": 3281,
    "ano": 2026
   },
   {
@@ -45764,6 +47012,17 @@
    "ano": 2026
   },
   {
+   "appid": 3637800,
+   "titulo": "Tales of The Nightmares Episode One",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 55,
+   "ano": 2025
+  },
+  {
    "appid": 3640200,
    "titulo": "Dawson Oaks Trailer Park",
    "componentes": [
@@ -45787,7 +47046,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4663,
+   "avaliacoes": 4665,
    "ano": 2026
   },
   {
@@ -45797,6 +47056,15 @@
     "texto"
    ],
    "avaliacoes": 3763,
+   "ano": 2026
+  },
+  {
+   "appid": 3649730,
+   "titulo": "Legend Battles",
+   "componentes": [
+    "texto"
+   ],
+   "avaliacoes": 503,
    "ano": 2026
   },
   {
@@ -45836,7 +47104,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 826,
+   "avaliacoes": 827,
    "ano": 2025
   },
   {
@@ -45846,7 +47114,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 2777,
+   "avaliacoes": 2781,
    "ano": 2025
   },
   {
@@ -45856,7 +47124,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1262,
+   "avaliacoes": 1268,
    "ano": 2025
   },
   {
@@ -45912,7 +47180,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 6924,
+   "avaliacoes": 6973,
    "ano": 2026
   },
   {
@@ -45923,7 +47191,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 18807,
+   "avaliacoes": 18867,
    "ano": 2026
   },
   {
@@ -45933,7 +47201,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9341,
+   "avaliacoes": 9359,
    "ano": 2026
   },
   {
@@ -45971,7 +47239,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 62974,
+   "avaliacoes": 63057,
    "ano": 2026
   },
   {
@@ -45981,7 +47249,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 16938,
+   "avaliacoes": 16940,
    "ano": 2026
   },
   {
@@ -45991,7 +47259,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 12527,
+   "avaliacoes": 12537,
    "ano": 2026
   },
   {
@@ -46021,7 +47289,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1128,
+   "avaliacoes": 1129,
    "ano": 2026
   },
   {
@@ -46042,7 +47310,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2139,
+   "avaliacoes": 2167,
    "ano": 2026
   },
   {
@@ -46061,7 +47329,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1479,
+   "avaliacoes": 1480,
    "ano": 2026
   },
   {
@@ -46070,7 +47338,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3847,
+   "avaliacoes": 3856,
    "ano": 2025
   },
   {
@@ -46080,7 +47348,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3095,
+   "avaliacoes": 3094,
    "ano": 2025
   },
   {
@@ -46090,7 +47358,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5512,
+   "avaliacoes": 5544,
    "ano": 2026
   },
   {
@@ -46110,7 +47378,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1171,
+   "avaliacoes": 1172,
    "ano": 2026
   },
   {
@@ -46130,7 +47398,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3646,
+   "avaliacoes": 3653,
    "ano": 2026
   },
   {
@@ -46172,7 +47440,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 14735,
+   "avaliacoes": 14745,
    "ano": 2026
   },
   {
@@ -46221,7 +47489,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 807,
+   "avaliacoes": 827,
    "ano": 2026
   },
   {
@@ -46254,6 +47522,16 @@
    "ano": 2026
   },
   {
+   "appid": 3743260,
+   "titulo": "Virtue and a Sledgehammer",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 500,
+   "ano": 2026
+  },
+  {
    "appid": 3747730,
    "titulo": "Legacy of Kain: Defiance Remastered",
    "componentes": [
@@ -46261,7 +47539,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 783,
+   "avaliacoes": 786,
    "ano": 2026
   },
   {
@@ -46281,7 +47559,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3177,
+   "avaliacoes": 3189,
    "ano": 2026
   },
   {
@@ -46291,7 +47569,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 23533,
+   "avaliacoes": 23622,
    "ano": 2026
   },
   {
@@ -46341,7 +47619,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 119649,
+   "avaliacoes": 119672,
    "ano": 2026
   },
   {
@@ -46359,7 +47637,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5074,
+   "avaliacoes": 5079,
    "ano": 2026
   },
   {
@@ -46369,7 +47647,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 40665,
+   "avaliacoes": 40900,
    "ano": 2026
   },
   {
@@ -46378,7 +47656,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 8437,
+   "avaliacoes": 8440,
    "ano": 2025
   },
   {
@@ -46429,7 +47707,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5326,
+   "avaliacoes": 5362,
    "ano": 2026
   },
   {
@@ -46440,7 +47718,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 5283,
+   "avaliacoes": 5285,
    "ano": 2026
   },
   {
@@ -46451,8 +47729,19 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 2334,
+   "avaliacoes": 2335,
    "ano": 2025
+  },
+  {
+   "appid": 3788800,
+   "titulo": "Atomic Heart 2",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": null
   },
   {
    "appid": 3793580,
@@ -46489,7 +47778,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 6116,
+   "avaliacoes": 6137,
    "ano": 2026
   },
   {
@@ -46498,7 +47787,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1247,
+   "avaliacoes": 1248,
    "ano": 2025
   },
   {
@@ -46526,7 +47815,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1433,
+   "avaliacoes": 1438,
    "ano": 2026
   },
   {
@@ -46555,7 +47844,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 2410,
+   "avaliacoes": 2413,
    "ano": 2026
   },
   {
@@ -46565,7 +47854,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1104,
+   "avaliacoes": 1105,
    "ano": 2025
   },
   {
@@ -46585,7 +47874,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 2071,
+   "avaliacoes": 2073,
    "ano": 2026
   },
   {
@@ -46603,7 +47892,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 9801,
+   "avaliacoes": 9829,
    "ano": 2026
   },
   {
@@ -46640,7 +47929,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 6236,
+   "avaliacoes": 6245,
    "ano": 2026
   },
   {
@@ -46649,7 +47938,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1200,
+   "avaliacoes": 1207,
    "ano": 2026
   },
   {
@@ -46727,7 +48016,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1561,
+   "avaliacoes": 1562,
    "ano": 2025
   },
   {
@@ -46736,7 +48025,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2048,
+   "avaliacoes": 2090,
    "ano": 2026
   },
   {
@@ -46746,7 +48035,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 29042,
+   "avaliacoes": 29076,
    "ano": 2026
   },
   {
@@ -46792,7 +48081,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 958,
+   "avaliacoes": 960,
    "ano": 2026
   },
   {
@@ -46802,7 +48091,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 918,
+   "avaliacoes": 921,
    "ano": 2026
   },
   {
@@ -46851,7 +48140,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2127,
+   "avaliacoes": 2132,
    "ano": 2026
   },
   {
@@ -46880,7 +48169,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 543,
+   "avaliacoes": 544,
    "ano": 2026
   },
   {
@@ -46901,7 +48190,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 62632,
+   "avaliacoes": 62727,
    "ano": 2025
   },
   {
@@ -46926,6 +48215,17 @@
    "ano": 2026
   },
   {
+   "appid": 3936610,
+   "titulo": "Monopoly: Star Wars Heroes vs. Villains",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 101,
+   "ano": 2026
+  },
+  {
    "appid": 3937550,
    "titulo": "Yakuza Kiwami 3 & Dark Ties",
    "componentes": [
@@ -46941,7 +48241,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1380,
+   "avaliacoes": 1383,
    "ano": 2026
   },
   {
@@ -46963,7 +48263,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 6028,
+   "avaliacoes": 6050,
    "ano": 2026
   },
   {
@@ -46992,7 +48292,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 78931,
+   "avaliacoes": 78967,
    "ano": 2025
   },
   {
@@ -47002,7 +48302,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 907,
+   "avaliacoes": 909,
    "ano": 2026
   },
   {
@@ -47012,7 +48312,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 768,
+   "avaliacoes": 769,
    "ano": 2025
   },
   {
@@ -47059,7 +48359,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2016,
+   "avaliacoes": 2020,
    "ano": 2026
   },
   {
@@ -47097,7 +48397,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1157,
+   "avaliacoes": 1159,
    "ano": 2026
   },
   {
@@ -47108,7 +48408,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 101623,
+   "avaliacoes": 101732,
    "ano": 2026
   },
   {
@@ -47167,7 +48467,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1400,
+   "avaliacoes": 1403,
    "ano": 2026
   },
   {
@@ -47252,7 +48552,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 10898,
+   "avaliacoes": 10903,
    "ano": 2026
   },
   {
@@ -47271,7 +48571,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2283,
+   "avaliacoes": 2288,
    "ano": 2026
   },
   {
@@ -47291,7 +48591,7 @@
     "texto",
     "dublagem"
    ],
-   "avaliacoes": 1442,
+   "avaliacoes": 1443,
    "ano": 2026
   },
   {
@@ -47301,7 +48601,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9030,
+   "avaliacoes": 9083,
    "ano": 2026
   },
   {
@@ -47312,7 +48612,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 16795,
+   "avaliacoes": 17101,
    "ano": 2026
   },
   {
@@ -47332,6 +48632,17 @@
     "texto"
    ],
    "avaliacoes": 810,
+   "ano": 2026
+  },
+  {
+   "appid": 4084710,
+   "titulo": "Rayman Legends Retold",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 610,
    "ano": 2026
   },
   {
@@ -47390,7 +48701,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 999,
+   "avaliacoes": 1005,
    "ano": 2026
   },
   {
@@ -47409,7 +48720,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 7001,
+   "avaliacoes": 7000,
    "ano": 2026
   },
   {
@@ -47440,7 +48751,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 1281,
+   "avaliacoes": 1282,
    "ano": 2026
   },
   {
@@ -47460,7 +48771,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 35839,
+   "avaliacoes": 35916,
    "ano": 2026
   },
   {
@@ -47470,7 +48781,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2802,
+   "avaliacoes": 2804,
    "ano": 2026
   },
   {
@@ -47490,7 +48801,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 579,
+   "avaliacoes": 582,
    "ano": 2026
   },
   {
@@ -47500,7 +48811,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5478,
+   "avaliacoes": 5504,
    "ano": 2026
   },
   {
@@ -47521,7 +48832,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 783,
+   "avaliacoes": 803,
    "ano": 2026
   },
   {
@@ -47540,7 +48851,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 576,
+   "avaliacoes": 580,
    "ano": 2026
   },
   {
@@ -47549,7 +48860,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 5903,
+   "avaliacoes": 5913,
    "ano": 2025
   },
   {
@@ -47559,7 +48870,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 666,
+   "avaliacoes": 668,
    "ano": 2026
   },
   {
@@ -47610,7 +48921,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 3515,
+   "avaliacoes": 3525,
    "ano": 2026
   },
   {
@@ -47620,7 +48931,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 29890,
+   "avaliacoes": 30102,
    "ano": 2026
   },
   {
@@ -47659,7 +48970,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 672,
+   "avaliacoes": 690,
    "ano": 2026
   },
   {
@@ -47728,7 +49039,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 854,
+   "avaliacoes": 857,
    "ano": 2026
   },
   {
@@ -47747,7 +49058,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1380,
+   "avaliacoes": 1388,
    "ano": 2026
   },
   {
@@ -47815,7 +49126,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 538,
+   "avaliacoes": 539,
    "ano": 2026
   },
   {
@@ -47825,7 +49136,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 640,
+   "avaliacoes": 641,
    "ano": 2026
   },
   {
@@ -47865,7 +49176,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 10417,
+   "avaliacoes": 10426,
    "ano": 2026
   },
   {
@@ -47886,7 +49197,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1194,
+   "avaliacoes": 1195,
    "ano": 2026
   },
   {
@@ -47906,7 +49217,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3808,
+   "avaliacoes": 3811,
    "ano": 2026
   },
   {
@@ -47926,7 +49237,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 936,
+   "avaliacoes": 937,
    "ano": 2026
   },
   {
@@ -47956,7 +49267,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1586,
+   "avaliacoes": 1789,
    "ano": 2026
   },
   {
@@ -47975,7 +49286,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 6196,
+   "avaliacoes": 6206,
    "ano": 2026
   },
   {
@@ -47985,7 +49296,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1452,
+   "avaliacoes": 1453,
    "ano": 2026
   },
   {
@@ -47995,7 +49306,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 155587,
+   "avaliacoes": 160301,
    "ano": 2026
   },
   {
@@ -48083,7 +49394,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 593,
+   "avaliacoes": 594,
    "ano": 2026
   },
   {
@@ -48113,7 +49424,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5728,
+   "avaliacoes": 5758,
    "ano": 2026
   },
   {
@@ -48151,7 +49462,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 705,
+   "avaliacoes": 706,
    "ano": 2026
   },
   {
@@ -48181,7 +49492,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3964,
+   "avaliacoes": 3992,
    "ano": 2026
   },
   {
@@ -48220,7 +49531,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 586,
+   "avaliacoes": 598,
    "ano": 2026
   },
   {
@@ -48229,7 +49540,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4164,
+   "avaliacoes": 4217,
    "ano": 2026
   },
   {
@@ -48239,7 +49550,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 13943,
+   "avaliacoes": 13975,
    "ano": 2026
   },
   {
@@ -48249,7 +49560,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1444,
+   "avaliacoes": 1449,
    "ano": 2026
   },
   {
@@ -48268,7 +49579,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1737,
+   "avaliacoes": 1742,
    "ano": 2026
   },
   {
@@ -48278,7 +49589,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 652,
+   "avaliacoes": 654,
    "ano": 2026
   },
   {
@@ -48288,7 +49599,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9746,
+   "avaliacoes": 9758,
    "ano": 2026
   },
   {
@@ -48308,7 +49619,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1980,
+   "avaliacoes": 1983,
    "ano": 2026
   },
   {
@@ -48317,7 +49628,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 904,
+   "avaliacoes": 905,
    "ano": 2026
   },
   {
@@ -48386,7 +49697,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1114,
+   "avaliacoes": 1134,
    "ano": 2026
   },
   {
@@ -48397,7 +49708,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 13061,
+   "avaliacoes": 13118,
    "ano": 2026
   },
   {
@@ -48407,7 +49718,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2500,
+   "avaliacoes": 2501,
    "ano": 2026
   },
   {
@@ -48417,7 +49728,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3241,
+   "avaliacoes": 3309,
    "ano": 2026
   },
   {
@@ -48447,7 +49758,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1529,
+   "avaliacoes": 1531,
    "ano": 2026
   },
   {
@@ -48466,7 +49777,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 524,
+   "avaliacoes": 525,
    "ano": 2026
   },
   {
@@ -48477,7 +49788,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 921,
+   "avaliacoes": 923,
    "ano": 2026
   },
   {
@@ -48487,7 +49798,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1498,
+   "avaliacoes": 1506,
    "ano": 2026
   },
   {
@@ -48497,7 +49808,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1424,
+   "avaliacoes": 1427,
    "ano": 2026
   },
   {
@@ -48557,7 +49868,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1942,
+   "avaliacoes": 1948,
    "ano": 2026
   },
   {
@@ -48576,7 +49887,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 11939,
+   "avaliacoes": 11947,
    "ano": 2026
   },
   {
@@ -48585,7 +49896,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 613,
+   "avaliacoes": 620,
    "ano": 2026
   },
   {
@@ -48595,7 +49906,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5282,
+   "avaliacoes": 5293,
    "ano": 2026
   },
   {
@@ -48604,7 +49915,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 4383,
+   "avaliacoes": 4438,
    "ano": 2026
   },
   {
@@ -48644,7 +49955,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4133,
+   "avaliacoes": 4138,
    "ano": 2026
   },
   {
@@ -48664,7 +49975,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 9834,
+   "avaliacoes": 9867,
    "ano": 2026
   },
   {
@@ -48683,8 +49994,19 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 608,
+   "avaliacoes": 609,
    "ano": 2026
+  },
+  {
+   "appid": 4665290,
+   "titulo": "Alien: Isolation 2",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": null
   },
   {
    "appid": 4665590,
@@ -48693,7 +50015,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 582,
+   "avaliacoes": 589,
    "ano": 2026
   },
   {
@@ -48734,7 +50056,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 595,
+   "avaliacoes": 597,
    "ano": 2026
   },
   {
@@ -48744,7 +50066,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 103987,
+   "avaliacoes": 104034,
    "ano": 2026
   },
   {
@@ -48773,7 +50095,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 7188,
+   "avaliacoes": 7234,
    "ano": 2026
   },
   {
@@ -48783,7 +50105,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1089,
+   "avaliacoes": 1118,
    "ano": 2026
   },
   {
@@ -48803,7 +50125,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 914,
+   "avaliacoes": 916,
    "ano": 2026
   },
   {
@@ -48818,12 +50140,12 @@
   },
   {
    "appid": 4753960,
-   "titulo": "Meow Squad: Incremental Fishing",
+   "titulo": "Captain Whiskers: Incremental Monsters",
    "componentes": [
     "texto",
     "legendas"
    ],
-   "avaliacoes": 524,
+   "avaliacoes": 536,
    "ano": 2026
   },
   {
@@ -48833,8 +50155,29 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 579,
+   "avaliacoes": 582,
    "ano": 2026
+  },
+  {
+   "appid": 4775410,
+   "titulo": "Jeffrey Eggstein",
+   "componentes": [
+    "texto",
+    "legendas"
+   ],
+   "avaliacoes": 501,
+   "ano": 2026
+  },
+  {
+   "appid": 4824610,
+   "titulo": "Resident Evil Veronica",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 0,
+   "ano": 2027
   },
   {
    "appid": 4836540,
@@ -48862,7 +50205,18 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 749,
+   "avaliacoes": 762,
+   "ano": 2026
+  },
+  {
+   "appid": 4888150,
+   "titulo": "Masters of the Universe: Legends Unite",
+   "componentes": [
+    "texto",
+    "legendas",
+    "dublagem"
+   ],
+   "avaliacoes": 5,
    "ano": 2026
   },
   {
@@ -48891,7 +50245,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 2468,
+   "avaliacoes": 2471,
    "ano": 2026
   },
   {
@@ -48931,7 +50285,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 795,
+   "avaliacoes": 798,
    "ano": 2026
   },
   {
@@ -48962,7 +50316,7 @@
     "legendas",
     "dublagem"
    ],
-   "avaliacoes": 6428,
+   "avaliacoes": 6479,
    "ano": 2026
   },
   {
@@ -48971,7 +50325,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 904,
+   "avaliacoes": 911,
    "ano": 2026
   },
   {
@@ -48991,7 +50345,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 657,
+   "avaliacoes": 667,
    "ano": 2026
   },
   {
@@ -49010,7 +50364,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 610,
+   "avaliacoes": 619,
    "ano": 2026
   },
   {
@@ -49039,7 +50393,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3004,
+   "avaliacoes": 3012,
    "ano": 2026
   },
   {
@@ -49049,7 +50403,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 594,
+   "avaliacoes": 604,
    "ano": 2026
   },
   {
@@ -49058,7 +50412,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3122,
+   "avaliacoes": 3162,
    "ano": 2026
   },
   {
@@ -49068,7 +50422,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2513,
+   "avaliacoes": 2556,
    "ano": 2026
   },
   {
@@ -49088,7 +50442,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 578,
+   "avaliacoes": 581,
    "ano": 2026
   },
   {
@@ -49098,7 +50452,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1979,
+   "avaliacoes": 1988,
    "ano": 2026
   },
   {
@@ -49107,7 +50461,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1288,
+   "avaliacoes": 1305,
    "ano": 2026
   },
   {
@@ -49117,7 +50471,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 546,
+   "avaliacoes": 642,
    "ano": 2026
   },
   {
@@ -49127,7 +50481,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 5045,
+   "avaliacoes": 5082,
    "ano": 2026
   },
   {
@@ -49137,7 +50491,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1630,
+   "avaliacoes": 1667,
    "ano": 2026
   },
   {
@@ -49184,7 +50538,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1184,
+   "avaliacoes": 1186,
    "ano": 2026
   },
   {
@@ -49193,7 +50547,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1552,
+   "avaliacoes": 1640,
    "ano": 2026
   },
   {
@@ -49213,7 +50567,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1881,
+   "avaliacoes": 1942,
    "ano": 2026
   },
   {
@@ -49222,7 +50576,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 655,
+   "avaliacoes": 656,
    "ano": 2026
   },
   {
@@ -49231,7 +50585,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 3159,
+   "avaliacoes": 3201,
    "ano": 2026
   },
   {
@@ -49241,7 +50595,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2266,
+   "avaliacoes": 2302,
    "ano": 2026
   },
   {
@@ -49251,7 +50605,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 4769,
+   "avaliacoes": 4817,
    "ano": 2026
   },
   {
@@ -49261,7 +50615,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 648,
+   "avaliacoes": 1477,
    "ano": 2026
   },
   {
@@ -49271,7 +50625,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 1359,
+   "avaliacoes": 1373,
    "ano": 2026
   },
   {
@@ -49281,7 +50635,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 626,
+   "avaliacoes": 633,
    "ano": 2026
   },
   {
@@ -49290,7 +50644,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 17942,
+   "avaliacoes": 18098,
    "ano": 2026
   },
   {
@@ -49300,7 +50654,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2854,
+   "avaliacoes": 2868,
    "ano": 2026
   },
   {
@@ -49318,7 +50672,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 1476,
+   "avaliacoes": 1539,
    "ano": 2026
   },
   {
@@ -49328,7 +50682,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 3998,
+   "avaliacoes": 4475,
    "ano": 2026
   },
   {
@@ -49337,7 +50691,7 @@
    "componentes": [
     "texto"
    ],
-   "avaliacoes": 738,
+   "avaliacoes": 743,
    "ano": 2026
   },
   {
@@ -49347,7 +50701,7 @@
     "texto",
     "legendas"
    ],
-   "avaliacoes": 2913,
+   "avaliacoes": 3245,
    "ano": 2026
   }
  ]
