@@ -1,0 +1,7084 @@
+{
+ "fonte": "dubdb.com.br",
+ "url": "https://dubdb.com.br/catalogo",
+ "coletado_em": "2026-12-08",
+ "nota": "Catálogo do DubDB (GamingByNumbers), só jogos de PC. Ficaram de fora os registros só de legenda/texto e os de áudio não confirmado.",
+ "jogos": [
+  {
+   "titulo": "007 First Light",
+   "ano": 2026,
+   "ids": {
+    "steam": 3768760
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/007firstlight/mods/32",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "171",
+   "ano": 2022,
+   "ids": {
+    "steam": 1269370
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1269370/"
+  },
+  {
+   "titulo": "7 Days To Die",
+   "ano": 2024,
+   "ids": {
+    "steam": 251570
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/7daystodie/mods/12412",
+   "observacoes": "Dublagem parcial feita pela comunidade."
+  },
+  {
+   "titulo": "99Vidas",
+   "ano": 2016,
+   "ids": {
+    "steam": 557040
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/557040/"
+  },
+  {
+   "titulo": "A Plague Tale: Innocence",
+   "ano": 2019,
+   "ids": {
+    "steam": 752590
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/aplaguetaleinnocence/mods/47",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "A.I.L.A",
+   "ano": 2025,
+   "ids": {
+    "steam": 2695430
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2695430/"
+  },
+  {
+   "titulo": "Ace Combat 7: Skies Unknown",
+   "ano": 2019,
+   "ids": {
+    "steam": 502500
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/acecombat7skiesunknown/mods/3802",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Achilles: Legends Untold",
+   "ano": 2023,
+   "ids": {
+    "steam": 1314000
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/achilleslegendsuntold/mods/8",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Age of Empires II: Definitive Edition",
+   "ano": 2019,
+   "ids": {
+    "steam": 813780
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/813780/"
+  },
+  {
+   "titulo": "Age of Empires III: Definitive Edition",
+   "ano": 2020,
+   "ids": {
+    "steam": 933110
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/933110/"
+  },
+  {
+   "titulo": "Age of Empires IV: Anniversary Edition",
+   "ano": 2021,
+   "ids": {
+    "steam": 1466860
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1466860/"
+  },
+  {
+   "titulo": "Age of Mythology: Retold",
+   "ano": 2024,
+   "ids": {
+    "steam": 1934680
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1934680/"
+  },
+  {
+   "titulo": "Alien: Isolation",
+   "ano": 2014,
+   "ids": {
+    "steam": 214490
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/214490/"
+  },
+  {
+   "titulo": "Ara History Untold: Anniversary Edition",
+   "ano": 2024,
+   "ids": {
+    "steam": 2021880
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2021880/"
+  },
+  {
+   "titulo": "ARIDA: Backland's Awakening",
+   "ano": 2019,
+   "ids": {
+    "steam": 907760
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/907760/"
+  },
+  {
+   "titulo": "ARMA 3",
+   "ano": 2013,
+   "ids": {
+    "steam": 107410
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://dubdb.com.br/game/arma-3",
+   "observacoes": "Dublagem parcial feita pela comunidade."
+  },
+  {
+   "titulo": "Arx Fatalis",
+   "ano": 2026,
+   "ids": {
+    "steam": 1700
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/arxfatalis/mods/28",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "As Dusk Falls",
+   "ano": 2022,
+   "ids": {
+    "steam": 1341820
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1341820/"
+  },
+  {
+   "titulo": "Asleep: Act 1",
+   "ano": 2024,
+   "ids": {
+    "steam": 1583850
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1583850/"
+  },
+  {
+   "titulo": "Assassin's Creed Black Flag Resynced",
+   "ano": 2026,
+   "ids": {
+    "steam": 3751950
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3751950/"
+  },
+  {
+   "titulo": "Assassin's Creed Freedom Cry",
+   "ano": 2014,
+   "ids": {
+    "steam": 277590
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/277590/"
+  },
+  {
+   "titulo": "Assassin's Creed IV: Black Flag",
+   "ano": 2013,
+   "ids": {
+    "steam": 242050
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/242050/"
+  },
+  {
+   "titulo": "Assassin’s Creed Shadows",
+   "ano": 2025,
+   "ids": {
+    "steam": 3159330
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3159330/"
+  },
+  {
+   "titulo": "Assassin's Creed Valhalla",
+   "ano": 2022,
+   "ids": {
+    "steam": 2208920
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2208920/"
+  },
+  {
+   "titulo": "Assassin's Creed: Brotherhood",
+   "ano": 2011,
+   "ids": {
+    "steam": 48190
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/assassinscreedbrotherhood/mods/314",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Assassin's Creed III Remastered",
+   "ano": 2019,
+   "ids": {
+    "steam": 911400
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/911400/"
+  },
+  {
+   "titulo": "Assassin's Creed Odyssey",
+   "ano": 2018,
+   "ids": {
+    "steam": 812140
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/812140/"
+  },
+  {
+   "titulo": "Assassin's Creed Origins",
+   "ano": 2017,
+   "ids": {
+    "steam": 582160
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/582160/"
+  },
+  {
+   "titulo": "Assassin’s Creed Rogue",
+   "ano": 2015,
+   "ids": {
+    "steam": 311560
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/311560/"
+  },
+  {
+   "titulo": "Assassin's Creed Syndicate",
+   "ano": 2015,
+   "ids": {
+    "steam": 368500
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/368500/"
+  },
+  {
+   "titulo": "Atomic Heart",
+   "ano": 2023,
+   "ids": {
+    "steam": 668580
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/668580/"
+  },
+  {
+   "titulo": "Au Revoir",
+   "ano": 2025,
+   "ids": {
+    "steam": 3079600
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3079600/"
+  },
+  {
+   "titulo": "Avatar: Frontiers of Pandora",
+   "ano": 2024,
+   "ids": {
+    "steam": 2840770
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2840770/"
+  },
+  {
+   "titulo": "Avowed",
+   "ano": 2025,
+   "ids": {
+    "steam": 2457220
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://dubdb.com.br/game/avowed",
+   "observacoes": "Mod de voz. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Baby Shark: Sing & Swim Party",
+   "ano": 2023,
+   "ids": {
+    "steam": 2075240
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2075240/"
+  },
+  {
+   "titulo": "Back 4 Blood",
+   "ano": 2021,
+   "ids": {
+    "steam": 924970
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/924970/"
+  },
+  {
+   "titulo": "Baldur's Gate 3",
+   "ano": 2023,
+   "ids": {
+    "steam": 1086940
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/baldursgate3/mods/19285",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Batman: Arkham Knight",
+   "ano": 2015,
+   "ids": {
+    "steam": 208650
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/208650/"
+  },
+  {
+   "titulo": "Batman: Arkham Origins",
+   "ano": 2013,
+   "ids": {
+    "steam": 209000
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/209000/"
+  },
+  {
+   "titulo": "Battlefield 4",
+   "ano": 2020,
+   "ids": {
+    "steam": 1238860
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1238860/"
+  },
+  {
+   "titulo": "Battlefield 1",
+   "ano": 2020,
+   "ids": {
+    "steam": 1238840
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1238840/"
+  },
+  {
+   "titulo": "Battlefield 2042",
+   "ano": 2021,
+   "ids": {
+    "steam": 1517290
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1517290/"
+  },
+  {
+   "titulo": "Battlefield V",
+   "ano": 2020,
+   "ids": {
+    "steam": 1238810
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1238810/"
+  },
+  {
+   "titulo": "Beholder",
+   "ano": 2016,
+   "ids": {
+    "steam": 475550
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/475550/"
+  },
+  {
+   "titulo": "Beyond: Two Souls",
+   "ano": 2020,
+   "ids": {
+    "steam": 960990
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/960990/"
+  },
+  {
+   "titulo": "BioShock Remastered",
+   "ano": 2016,
+   "ids": {
+    "steam": 409710
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://store.steampowered.com/app/409710/",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Black Mesa",
+   "ano": 2020,
+   "ids": {
+    "steam": 362890
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.moddb.com/company/mesapreta/mods",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "BLEACH Rebirth of Souls",
+   "ano": 2025,
+   "ids": {
+    "steam": 1689620
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/bleachrebirthofsouls/mods/90",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "Brazilian Root",
+   "ano": 2018,
+   "ids": {
+    "steam": 809500
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/809500/"
+  },
+  {
+   "titulo": "BREU: Shadow Hunt",
+   "ano": 2023,
+   "ids": {
+    "steam": 2213890
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2213890/"
+  },
+  {
+   "titulo": "Bully: Scholarship Edition",
+   "ano": 2006,
+   "ids": {
+    "steam": 12200
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/bullyscholarshipedition/mods/511",
+   "observacoes": "Dublagem parcial feita pela comunidade."
+  },
+  {
+   "titulo": "Call of Duty: Black Ops 6",
+   "ano": 2024,
+   "ids": {
+    "steam": 2933620
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2933620/"
+  },
+  {
+   "titulo": "Call of Duty: Modern Warfare 3 (2011)",
+   "ano": 2011,
+   "ids": {
+    "steam": 42680
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "beta",
+   "link": "https://www.nexusmods.com/callofdutymodernwarfare3/mods/13",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Call of Duty",
+   "ano": 2022,
+   "ids": {
+    "steam": 1938090
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1938090/"
+  },
+  {
+   "titulo": "Call of Duty: Black Ops 7",
+   "ano": 2025,
+   "ids": {
+    "steam": 3606480
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3606480/"
+  },
+  {
+   "titulo": "Call of Duty: Black Ops Cold War",
+   "ano": 2023,
+   "ids": {
+    "steam": 1985810
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1985810/"
+  },
+  {
+   "titulo": "Call of Duty: Black Ops III",
+   "ano": 2015,
+   "ids": {
+    "steam": 311210
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/311210/"
+  },
+  {
+   "titulo": "Call of Duty: Infinite Warfare",
+   "ano": 2016,
+   "ids": {
+    "steam": 292730
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/292730/"
+  },
+  {
+   "titulo": "Call of Duty: Modern Warfare",
+   "ano": 2023,
+   "ids": {
+    "steam": 2000950
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2000950/"
+  },
+  {
+   "titulo": "Call of Duty: Warzone",
+   "ano": 2022,
+   "ids": {
+    "steam": 1962663
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1962663/"
+  },
+  {
+   "titulo": "Call of Duty: WWII",
+   "ano": 2017,
+   "ids": {
+    "steam": 476600
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/476600/"
+  },
+  {
+   "titulo": "Cannibal",
+   "ano": 2015,
+   "ids": {
+    "steam": 350800
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/350800/"
+  },
+  {
+   "titulo": "Capytales: A Folk Adventure",
+   "ano": 2023,
+   "ids": {
+    "steam": 2058100
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2058100/"
+  },
+  {
+   "titulo": "Castlevania: Belmont's Curse",
+   "ano": 2026,
+   "ids": {
+    "steam": 4231820
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "beta",
+   "link": "https://www.nexusmods.com/castlevaniabelmontscurse/mods/91",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Child of Light",
+   "ano": 2014,
+   "ids": {
+    "steam": 256290
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/256290/"
+  },
+  {
+   "titulo": "Clair Obscur: Expedition 33",
+   "ano": 2025,
+   "ids": {
+    "steam": 1903340
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/clairobscurexpedition33/mods/890",
+   "observacoes": "Dublagem parcial feita pela comunidade."
+  },
+  {
+   "titulo": "CONTROL Resonant",
+   "ano": 2026,
+   "ids": {
+    "steam": 3669870
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3669870/"
+  },
+  {
+   "titulo": "CONVERGENCE: A League of Legends Story",
+   "ano": 2023,
+   "ids": {
+    "steam": 1276800
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1276800/"
+  },
+  {
+   "titulo": "Corsairs Legacy - Pirate Action RPG & Sea Battles",
+   "ano": 2024,
+   "ids": {
+    "steam": 1594880
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1594880/"
+  },
+  {
+   "titulo": "Crash Bandicoot 4: It’s About Time",
+   "ano": 2022,
+   "ids": {
+    "steam": 1378990
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1378990/"
+  },
+  {
+   "titulo": "Crimson Desert",
+   "ano": 2026,
+   "ids": {
+    "steam": 3321460
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3321460/"
+  },
+  {
+   "titulo": "Crossfire: Sierra Squad",
+   "ano": 2023,
+   "ids": {
+    "steam": 1636030
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1636030/"
+  },
+  {
+   "titulo": "Cuphead",
+   "ano": 2017,
+   "ids": {
+    "steam": 268910
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://dubdb.com.br/game/cuphead",
+   "observacoes": "Mod de voz. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Cyberpunk 2077",
+   "ano": 2020,
+   "ids": {
+    "steam": 1091500
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1091500/"
+  },
+  {
+   "titulo": "Dandy Ace",
+   "ano": 2021,
+   "ids": {
+    "steam": 1037130
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1037130/"
+  },
+  {
+   "titulo": "Dark Souls 2",
+   "ano": 2015,
+   "ids": {
+    "steam": 335300
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/darksouls2/mods/1419",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Dark Souls Remastered",
+   "ano": 2018,
+   "ids": {
+    "steam": 570940
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://dubdb.com.br/game/dark-souls-remastered",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Days Gone",
+   "ano": 2021,
+   "ids": {
+    "steam": 1259420
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1259420/"
+  },
+  {
+   "titulo": "DC's Justice League: Cosmic Chaos",
+   "ano": 2023,
+   "ids": {
+    "steam": 1944850
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1944850/"
+  },
+  {
+   "titulo": "Dead Rising 3 Apocalypse Edition",
+   "ano": 2014,
+   "ids": {
+    "steam": 265550
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/265550/"
+  },
+  {
+   "titulo": "Dead Rising 4",
+   "ano": null,
+   "ids": {
+    "steam": 543460
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/543460/"
+  },
+  {
+   "titulo": "Dead Rising Deluxe Remaster",
+   "ano": 2024,
+   "ids": {
+    "steam": 2527390
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2527390/"
+  },
+  {
+   "titulo": "Death Stranding",
+   "ano": 2020,
+   "ids": {
+    "steam": 1190460
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1190460/"
+  },
+  {
+   "titulo": "DEATH STRANDING 2: ON THE BEACH",
+   "ano": 2026,
+   "ids": {
+    "steam": 3280350
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3280350/"
+  },
+  {
+   "titulo": "DEATHLOOP",
+   "ano": 2021,
+   "ids": {
+    "steam": 1252330
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1252330/"
+  },
+  {
+   "titulo": "DeMagnete VR",
+   "ano": 2021,
+   "ids": {
+    "steam": 995270
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/995270/"
+  },
+  {
+   "titulo": "Descent: Legends of the Dark",
+   "ano": 2021,
+   "ids": {
+    "steam": 1611070
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1611070/"
+  },
+  {
+   "titulo": "Destiny 2",
+   "ano": 2019,
+   "ids": {
+    "steam": 1085660
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1085660/"
+  },
+  {
+   "titulo": "Detroit: Become Human",
+   "ano": 2020,
+   "ids": {
+    "steam": 1222140
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1222140/"
+  },
+  {
+   "titulo": "Deus Ex: Breach",
+   "ano": 2017,
+   "ids": {
+    "steam": 555450
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/555450/"
+  },
+  {
+   "titulo": "Deus Ex: Mankind Divided",
+   "ano": 2016,
+   "ids": {
+    "steam": 337000
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/337000/"
+  },
+  {
+   "titulo": "Diablo II: Resurrected – Infernal Edition",
+   "ano": 2021,
+   "ids": {
+    "steam": 2536520
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2536520/"
+  },
+  {
+   "titulo": "Diablo IV",
+   "ano": 2023,
+   "ids": {
+    "steam": 2344520
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2344520/"
+  },
+  {
+   "titulo": "Dino Crisis",
+   "ano": 1999,
+   "ids": {
+    "steam": 4249130
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/dinocrisis/mods/7",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Dino Crisis 2",
+   "ano": 2000,
+   "ids": {
+    "steam": 4249140
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/dinocrisis2/mods/8",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "DIRT 5",
+   "ano": 2020,
+   "ids": {
+    "steam": 1038250
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1038250/"
+  },
+  {
+   "titulo": "DiRT Rally 2.0",
+   "ano": 2019,
+   "ids": {
+    "steam": 690790
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/690790/"
+  },
+  {
+   "titulo": "Discovery Tour by Assassin’s Creed: Ancient Egypt",
+   "ano": 2018,
+   "ids": {
+    "steam": 775430
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/775430/"
+  },
+  {
+   "titulo": "Dishonored 2",
+   "ano": 2016,
+   "ids": {
+    "steam": 403640
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/403640/"
+  },
+  {
+   "titulo": "Dishonored: Death of the Outsider",
+   "ano": 2017,
+   "ids": {
+    "steam": 614570
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/614570/"
+  },
+  {
+   "titulo": "Disney Bolt",
+   "ano": 2015,
+   "ids": {
+    "steam": 340990
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/340990/"
+  },
+  {
+   "titulo": "Disney G-Force",
+   "ano": null,
+   "ids": {
+    "steam": 319170
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/319170/"
+  },
+  {
+   "titulo": "Disney Infinity 1.0: Gold Edition",
+   "ano": 2016,
+   "ids": {
+    "steam": 541640
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/541640/"
+  },
+  {
+   "titulo": "Disney Infinity 2.0: Gold Edition",
+   "ano": 2016,
+   "ids": {
+    "steam": 541660
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/541660/"
+  },
+  {
+   "titulo": "Disney Universe",
+   "ano": 2014,
+   "ids": {
+    "steam": 316260
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/316260/"
+  },
+  {
+   "titulo": "Disney's Chicken Little",
+   "ano": 2015,
+   "ids": {
+    "steam": 339040
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/339040/"
+  },
+  {
+   "titulo": "Disney•Pixar Cars 2: The Video Game",
+   "ano": 2014,
+   "ids": {
+    "steam": 301760
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/301760/"
+  },
+  {
+   "titulo": "Disney•Pixar Cars Toon: Mater's Tall Tales",
+   "ano": 2014,
+   "ids": {
+    "steam": 316320
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/316320/"
+  },
+  {
+   "titulo": "Disney•Pixar Toy Story 3: The Video Game",
+   "ano": 2014,
+   "ids": {
+    "steam": 300820
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/300820/"
+  },
+  {
+   "titulo": "Divinity: Original Sin 2 - Definitive Edition",
+   "ano": 2017,
+   "ids": {
+    "steam": 435150
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/divinityoriginalsin2definitiveedition/mods/546",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Donut County",
+   "ano": 2018,
+   "ids": {
+    "steam": 702670
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/702670/"
+  },
+  {
+   "titulo": "DOOM",
+   "ano": 2016,
+   "ids": {
+    "steam": 379720
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/379720/"
+  },
+  {
+   "titulo": "Doom 3",
+   "ano": 2012,
+   "ids": {
+    "steam": 208200
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.moddb.com/mods/dublagem-de-doom-3-para-portugus-brasileiro",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "DOOM Eternal",
+   "ano": 2020,
+   "ids": {
+    "steam": 782330
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/782330/"
+  },
+  {
+   "titulo": "DOOM VFR",
+   "ano": 2017,
+   "ids": {
+    "steam": 650000
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/650000/"
+  },
+  {
+   "titulo": "DOOM: The Dark Ages",
+   "ano": 2025,
+   "ids": {
+    "steam": 3017860
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3017860/"
+  },
+  {
+   "titulo": "Dragon Ball Z: Kakarot",
+   "ano": 2020,
+   "ids": {
+    "steam": 851850
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/dragonballzkakarot/mods/429",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "Dragon Ball: Sparking ZERO",
+   "ano": 2024,
+   "ids": {
+    "steam": 1790600
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/dragonballsparkingzero/mods/1089",
+   "observacoes": "Dublagem parcial feita pela comunidade."
+  },
+  {
+   "titulo": "Dying Light",
+   "ano": 2015,
+   "ids": {
+    "steam": 239140
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/239140/"
+  },
+  {
+   "titulo": "Dying Light 2 Stay Human: Reloaded Edition",
+   "ano": 2022,
+   "ids": {
+    "steam": 534380
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/534380/"
+  },
+  {
+   "titulo": "Dying Light: The Beast",
+   "ano": 2025,
+   "ids": {
+    "steam": 3008130
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3008130/"
+  },
+  {
+   "titulo": "EA SPORTS FC 25",
+   "ano": 2024,
+   "ids": {
+    "steam": 2669320
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2669320/"
+  },
+  {
+   "titulo": "Eagle Flight",
+   "ano": null,
+   "ids": {
+    "steam": 408250
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/408250/"
+  },
+  {
+   "titulo": "eFootball",
+   "ano": 2021,
+   "ids": {
+    "steam": 1665460
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1665460/"
+  },
+  {
+   "titulo": "Elden Ring",
+   "ano": 2022,
+   "ids": {
+    "steam": 1245620
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/eldenring/mods/4295",
+   "observacoes": "Dublagem com parte das vozes feitas com IA."
+  },
+  {
+   "titulo": "Enigma of Fear",
+   "ano": 2024,
+   "ids": {
+    "steam": 1507580
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1507580/"
+  },
+  {
+   "titulo": "Erica",
+   "ano": 2021,
+   "ids": {
+    "steam": 1514930
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1514930/"
+  },
+  {
+   "titulo": "Everybody's Gone to the Rapture",
+   "ano": 2016,
+   "ids": {
+    "steam": 417880
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/417880/"
+  },
+  {
+   "titulo": "EXD - Extra Dimensional",
+   "ano": 2026,
+   "ids": {},
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/exdextradimensional/mods/12",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Exoprimal",
+   "ano": 2023,
+   "ids": {
+    "steam": 1286320
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://dubdb.com.br/game/exoprimal",
+   "observacoes": "Dublagem parcial feita pela comunidade."
+  },
+  {
+   "titulo": "F.E.A.R.",
+   "ano": 2005,
+   "ids": {
+    "steam": 21090
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/fear/mods/149",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "F1 24",
+   "ano": 2024,
+   "ids": {
+    "steam": 2488620
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2488620/"
+  },
+  {
+   "titulo": "F1 25",
+   "ano": 2025,
+   "ids": {
+    "steam": 3059520
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3059520/"
+  },
+  {
+   "titulo": "F1 Manager 2023",
+   "ano": 2023,
+   "ids": {
+    "steam": 2287220
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2287220/"
+  },
+  {
+   "titulo": "F1 Manager 2024",
+   "ano": 2024,
+   "ids": {
+    "steam": 2591280
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2591280/"
+  },
+  {
+   "titulo": "Fading Echo",
+   "ano": 2026,
+   "ids": {
+    "steam": 2467880
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2467880/"
+  },
+  {
+   "titulo": "Fallout 3",
+   "ano": 2009,
+   "ids": {
+    "steam": 22370
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/fallout3/mods/26052",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Fallout 4",
+   "ano": 2015,
+   "ids": {
+    "steam": 377160
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "beta",
+   "link": "https://www.nexusmods.com/fallout4/mods/80104",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Fallout: New Vegas",
+   "ano": 2010,
+   "ids": {
+    "steam": 22380
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/newvegas/mods/84327",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Far Cry 4",
+   "ano": 2014,
+   "ids": {
+    "steam": 298110
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/298110/"
+  },
+  {
+   "titulo": "Far Cry 5",
+   "ano": 2018,
+   "ids": {
+    "steam": 552520
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/552520/"
+  },
+  {
+   "titulo": "Far Cry 6",
+   "ano": 2023,
+   "ids": {
+    "steam": 2369390
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2369390/"
+  },
+  {
+   "titulo": "Far Cry New Dawn",
+   "ano": 2019,
+   "ids": {
+    "steam": 939960
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/939960/"
+  },
+  {
+   "titulo": "FIFA 22",
+   "ano": 2021,
+   "ids": {
+    "steam": 1506830
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1506830/"
+  },
+  {
+   "titulo": "Final Fantasy VII Rebirth",
+   "ano": 2026,
+   "ids": {
+    "steam": 2909400
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/finalfantasy7rebirth/mods/2277",
+   "observacoes": "Mod de voz. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Final Fantasy VII Remake",
+   "ano": 2026,
+   "ids": {
+    "steam": 1462040
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/finalfantasy7remake/mods/2224",
+   "observacoes": "Mod de voz. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Fobia - St. Dinfna Hotel",
+   "ano": 2022,
+   "ids": {
+    "steam": 1298140
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1298140/"
+  },
+  {
+   "titulo": "FOR HONOR",
+   "ano": 2017,
+   "ids": {
+    "steam": 304390
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/304390/"
+  },
+  {
+   "titulo": "Forza Horizon 5",
+   "ano": 2021,
+   "ids": {
+    "steam": 1551360
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1551360/"
+  },
+  {
+   "titulo": "Forza Horizon 6",
+   "ano": 2026,
+   "ids": {
+    "steam": 2483190
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2483190/"
+  },
+  {
+   "titulo": "Forza Motorsport",
+   "ano": 2023,
+   "ids": {
+    "steam": 2440510
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2440510/"
+  },
+  {
+   "titulo": "Gauntlet Slayer Edition",
+   "ano": 2014,
+   "ids": {
+    "steam": 258970
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/258970/"
+  },
+  {
+   "titulo": "Gears 5",
+   "ano": 2019,
+   "ids": {
+    "steam": 1097840
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1097840/"
+  },
+  {
+   "titulo": "Gears of War: E-Day",
+   "ano": 2026,
+   "ids": {
+    "steam": 3010850
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3010850/"
+  },
+  {
+   "titulo": "Gears of War: Reloaded",
+   "ano": 2025,
+   "ids": {
+    "steam": 2523720
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2523720/"
+  },
+  {
+   "titulo": "Gears Tactics",
+   "ano": 2020,
+   "ids": {
+    "steam": 1184050
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1184050/"
+  },
+  {
+   "titulo": "Ghost of Tsushima DIRECTOR'S CUT",
+   "ano": 2024,
+   "ids": {
+    "steam": 2215430
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2215430/"
+  },
+  {
+   "titulo": "Ghostwire: Tokyo",
+   "ano": 2022,
+   "ids": {
+    "steam": 1475810
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1475810/"
+  },
+  {
+   "titulo": "God of War",
+   "ano": 2022,
+   "ids": {
+    "steam": 1593500
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1593500/"
+  },
+  {
+   "titulo": "God of War Ragnarök",
+   "ano": 2024,
+   "ids": {
+    "steam": 2322010
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2322010/"
+  },
+  {
+   "titulo": "Gotham Knights",
+   "ano": 2022,
+   "ids": {
+    "steam": 1496790
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1496790/"
+  },
+  {
+   "titulo": "Gothic 1 Classic",
+   "ano": 2001,
+   "ids": {
+    "steam": 65540
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/gothic/mods/61",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Gothic 1 Remake",
+   "ano": 2026,
+   "ids": {
+    "steam": 1297900
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/gothic1remake/mods/668",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "GrandChase",
+   "ano": 2021,
+   "ids": {
+    "steam": 985810
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/985810/"
+  },
+  {
+   "titulo": "Gravel",
+   "ano": 2018,
+   "ids": {
+    "steam": 558260
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/558260/"
+  },
+  {
+   "titulo": "Graveyard Keeper 2",
+   "ano": 2026,
+   "ids": {
+    "steam": 4358690
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/graveyardkeeper2/mods/20",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Grim Fandango Remastered",
+   "ano": 2015,
+   "ids": {
+    "steam": 316790
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/316790/"
+  },
+  {
+   "titulo": "GTA: San Andreas — The Definitive Edition",
+   "ano": 2021,
+   "ids": {
+    "steam": 1547000
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://store.steampowered.com/app/1547000/",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "Guilty Gear Strive",
+   "ano": 2021,
+   "ids": {
+    "steam": 1384160
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/guiltygearstrive/mods/78",
+   "observacoes": "Dublagem parcial feita pela comunidade."
+  },
+  {
+   "titulo": "Guns N' Runs",
+   "ano": 2021,
+   "ids": {
+    "steam": 1545700
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1545700/"
+  },
+  {
+   "titulo": "Hades II",
+   "ano": 2025,
+   "ids": {
+    "steam": 1145350
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/hades2/mods/40",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Half-Life",
+   "ano": 1998,
+   "ids": {
+    "steam": 70
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.moddb.com/mods/half-life-1-dublado-pt-br",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "Half-Life 2",
+   "ano": 2004,
+   "ids": {
+    "steam": 220
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.moddb.com/mods/halflife2dublado",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "Half-Life 2: Episode One",
+   "ano": 2006,
+   "ids": {
+    "steam": 380
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://store.steampowered.com/app/380/",
+   "observacoes": "Dublagem de fãs. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Half-Life: Alyx",
+   "ano": 2020,
+   "ids": {
+    "steam": 546560
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.moddb.com/company/mesapreta/mods",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "Half-Life: Blue Shift",
+   "ano": 2001,
+   "ids": {
+    "steam": 130
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3133582628",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "Half-Life: Opposing Force",
+   "ano": 1999,
+   "ids": {
+    "steam": 50
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.moddb.com/mods/half-life-opposing-force-dublado-pt-br",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "Halo Infinite",
+   "ano": 2021,
+   "ids": {
+    "steam": 1240440
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1240440/"
+  },
+  {
+   "titulo": "Harry Potter: Quidditch Champions",
+   "ano": 2024,
+   "ids": {
+    "steam": 2878600
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2878600/"
+  },
+  {
+   "titulo": "Has-Been Heroes",
+   "ano": 2017,
+   "ids": {
+    "steam": 492290
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/492290/"
+  },
+  {
+   "titulo": "HAWKED",
+   "ano": 2024,
+   "ids": {
+    "steam": 1955960
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1955960/"
+  },
+  {
+   "titulo": "Hazel Sky",
+   "ano": 2022,
+   "ids": {
+    "steam": 1094920
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1094920/"
+  },
+  {
+   "titulo": "Hellblade: Senua's Sacrifice",
+   "ano": 2017,
+   "ids": {
+    "steam": 414340
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.centraldetraducoes.net.br/2025/01/dublagem-do-hellblade-senuas-sacrifice-pc.html",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "HELLDIVERS 2",
+   "ano": 2024,
+   "ids": {
+    "steam": 553850
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/553850/"
+  },
+  {
+   "titulo": "HELLDIVERS Dive Harder Edition",
+   "ano": 2015,
+   "ids": {
+    "steam": 394510
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/394510/"
+  },
+  {
+   "titulo": "Hextech Mayhem: A League of Legends Story",
+   "ano": 2021,
+   "ids": {
+    "steam": 1651960
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1651960/"
+  },
+  {
+   "titulo": "Hi-Fi RUSH",
+   "ano": 2023,
+   "ids": {
+    "steam": 1817230
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1817230/"
+  },
+  {
+   "titulo": "Hidden Shelter",
+   "ano": null,
+   "ids": {
+    "steam": 1422820
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1422820/"
+  },
+  {
+   "titulo": "High on Life",
+   "ano": 2026,
+   "ids": {
+    "steam": 1583230
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/highonlife/mods/36",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Highguard",
+   "ano": 2026,
+   "ids": {
+    "steam": 4128260
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/4128260/"
+  },
+  {
+   "titulo": "Hogwarts Legacy",
+   "ano": 2023,
+   "ids": {
+    "steam": 990080
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/990080/"
+  },
+  {
+   "titulo": "Horizon Forbidden West Complete Edition",
+   "ano": 2024,
+   "ids": {
+    "steam": 2420110
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2420110/"
+  },
+  {
+   "titulo": "Horizon Zero Dawn",
+   "ano": 2020,
+   "ids": {
+    "steam": 1151640
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1151640/"
+  },
+  {
+   "titulo": "HOT WHEELS UNLEASHED 2 - Turbocharged",
+   "ano": 2023,
+   "ids": {
+    "steam": 2051120
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2051120/"
+  },
+  {
+   "titulo": "Immortals Fenyx Rising",
+   "ano": 2022,
+   "ids": {
+    "steam": 2221920
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2221920/"
+  },
+  {
+   "titulo": "Indiana Jones and the Great Circle",
+   "ano": 2024,
+   "ids": {
+    "steam": 2677660
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2677660/"
+  },
+  {
+   "titulo": "Injustice: Gods Among Us Ultimate Edition",
+   "ano": 2013,
+   "ids": {
+    "steam": 242700
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/242700/"
+  },
+  {
+   "titulo": "Injustice 2",
+   "ano": 2017,
+   "ids": {
+    "steam": 627270
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/627270/"
+  },
+  {
+   "titulo": "Invasion Vill",
+   "ano": 2022,
+   "ids": {
+    "steam": 1442750
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1442750/"
+  },
+  {
+   "titulo": "It Takes Two",
+   "ano": 2021,
+   "ids": {
+    "steam": 1426210
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "beta",
+   "link": "https://www.nexusmods.com/ittakestwo/mods/21",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "John Christian",
+   "ano": 2021,
+   "ids": {
+    "steam": 1552960
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1552960/"
+  },
+  {
+   "titulo": "JoJo's Bizarre Adventure: All-Star Battle R",
+   "ano": 2022,
+   "ids": {
+    "steam": 1372110
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/jojosbizarreadventureallstarbattler/mods/1366",
+   "observacoes": "Dublagem parcial feita pela comunidade."
+  },
+  {
+   "titulo": "Jurassic World Evolution",
+   "ano": 2018,
+   "ids": {
+    "steam": 648350
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/648350/"
+  },
+  {
+   "titulo": "Jurassic World Evolution 2",
+   "ano": 2021,
+   "ids": {
+    "steam": 1244460
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1244460/"
+  },
+  {
+   "titulo": "Jurassic World Evolution 3",
+   "ano": 2025,
+   "ids": {
+    "steam": 2958130
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2958130/"
+  },
+  {
+   "titulo": "Just Cause 4 Reloaded",
+   "ano": 2018,
+   "ids": {
+    "steam": 517630
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/517630/"
+  },
+  {
+   "titulo": "Just Cause 3",
+   "ano": 2015,
+   "ids": {
+    "steam": 225540
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/225540/"
+  },
+  {
+   "titulo": "Kingdom Hearts II Final Mix",
+   "ano": 2007,
+   "ids": {},
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/kingdomhearts2finalmix/mods/352",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Kukoos: Lost Pets",
+   "ano": 2021,
+   "ids": {
+    "steam": 1468250
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1468250/"
+  },
+  {
+   "titulo": "LEGO 2K Drive",
+   "ano": 2023,
+   "ids": {
+    "steam": 1451810
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1451810/"
+  },
+  {
+   "titulo": "LEGO Batman 3: Beyond Gotham",
+   "ano": 2014,
+   "ids": {
+    "steam": 313690
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/313690/"
+  },
+  {
+   "titulo": "LEGO Batman: Legacy of the Dark Knight",
+   "ano": 2026,
+   "ids": {
+    "steam": 2215200
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2215200/"
+  },
+  {
+   "titulo": "LEGO DC Super-Villains",
+   "ano": 2018,
+   "ids": {
+    "steam": 829110
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/829110/"
+  },
+  {
+   "titulo": "LEGO Horizon Adventures",
+   "ano": 2024,
+   "ids": {
+    "steam": 2428810
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2428810/"
+  },
+  {
+   "titulo": "LEGO Jurassic World",
+   "ano": 2015,
+   "ids": {
+    "steam": 352400
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/352400/"
+  },
+  {
+   "titulo": "LEGO Marvel Super Heroes 2",
+   "ano": 2017,
+   "ids": {
+    "steam": 647830
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/647830/"
+  },
+  {
+   "titulo": "LEGO MARVEL's Avengers",
+   "ano": 2016,
+   "ids": {
+    "steam": 405310
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/405310/"
+  },
+  {
+   "titulo": "LEGO STAR WARS: The Force Awakens",
+   "ano": 2016,
+   "ids": {
+    "steam": 438640
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/438640/"
+  },
+  {
+   "titulo": "LEGO Star Wars: The Skywalker Saga",
+   "ano": 2022,
+   "ids": {
+    "steam": 920210
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/920210/"
+  },
+  {
+   "titulo": "LEGO The Hobbit",
+   "ano": 2014,
+   "ids": {
+    "steam": 285160
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/285160/"
+  },
+  {
+   "titulo": "LEGO The Incredibles",
+   "ano": 2018,
+   "ids": {
+    "steam": 818320
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/818320/"
+  },
+  {
+   "titulo": "Lies of P",
+   "ano": 2023,
+   "ids": {
+    "steam": 1627720
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.centraldetraducoes.net.br/2024/12/dublagem-do-lies-of-p-pc.html",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Life is Feudal: MMO",
+   "ano": 2018,
+   "ids": {
+    "steam": 700030
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/700030/"
+  },
+  {
+   "titulo": "Life is Feudal: Your Own",
+   "ano": 2015,
+   "ids": {
+    "steam": 290080
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/290080/"
+  },
+  {
+   "titulo": "Mandragora: Whispers of the Witch Tree",
+   "ano": 2025,
+   "ids": {
+    "steam": 1721060
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/mandragorawhispersofthewitchtree/mods/30",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Maneater",
+   "ano": 2021,
+   "ids": {
+    "steam": 629820
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/629820/"
+  },
+  {
+   "titulo": "Mansions of Madness",
+   "ano": 2016,
+   "ids": {
+    "steam": 478980
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://dubdb.com.br/game/mansions-of-madness",
+   "observacoes": "Dublagem parcial feita pela comunidade."
+  },
+  {
+   "titulo": "Marathon",
+   "ano": 2026,
+   "ids": {
+    "steam": 3065800
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3065800/"
+  },
+  {
+   "titulo": "MARS 2120",
+   "ano": 2024,
+   "ids": {
+    "steam": 1424290
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1424290/"
+  },
+  {
+   "titulo": "MARVEL Cosmic Invasion",
+   "ano": 2025,
+   "ids": {
+    "steam": 2753970
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/marvelcosmicinvasion/mods/9",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "Marvel Rivals",
+   "ano": 2024,
+   "ids": {
+    "steam": 2767030
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/marvelrivals/mods/1584",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "Marvel's Guardians of the Galaxy",
+   "ano": 2021,
+   "ids": {
+    "steam": 1088850
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1088850/"
+  },
+  {
+   "titulo": "Marvel's Spider-Man 2",
+   "ano": 2025,
+   "ids": {
+    "steam": 2651280
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2651280/"
+  },
+  {
+   "titulo": "Marvel’s Spider-Man: Miles Morales",
+   "ano": 2022,
+   "ids": {
+    "steam": 1817190
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1817190/"
+  },
+  {
+   "titulo": "Max Payne",
+   "ano": 2001,
+   "ids": {
+    "steam": 12140
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=1673565000",
+   "observacoes": "Mod de voz. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Mecha Break",
+   "ano": 2026,
+   "ids": {},
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/mechabreak/mods/5",
+   "observacoes": "Mod de voz. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Medal of Honor: Above and Beyond",
+   "ano": 2020,
+   "ids": {
+    "steam": 1402320
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/medalofhonoraboveandbeyond/mods/4",
+   "observacoes": "Mod de voz. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Medal of Honor: Allied Assault",
+   "ano": 2026,
+   "ids": {},
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://dubdb.com.br/game/medal-of-honor-allied-assault",
+   "observacoes": "Dublagem parcial feita pela comunidade."
+  },
+  {
+   "titulo": "MegaRace 1",
+   "ano": 2017,
+   "ids": {
+    "steam": 730580
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/730580/"
+  },
+  {
+   "titulo": "Microsoft Flight Simulator (2020) 40th Anniversary Edition",
+   "ano": 2020,
+   "ids": {
+    "steam": 1250410
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1250410/"
+  },
+  {
+   "titulo": "Microsoft Flight Simulator 2024",
+   "ano": 2024,
+   "ids": {
+    "steam": 2537590
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2537590/"
+  },
+  {
+   "titulo": "Middle-earth: Shadow of Mordor",
+   "ano": 2014,
+   "ids": {
+    "steam": 241930
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/241930/"
+  },
+  {
+   "titulo": "Middle-earth: Shadow of War",
+   "ano": 2017,
+   "ids": {
+    "steam": 356190
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/356190/"
+  },
+  {
+   "titulo": "Minecraft Dungeons",
+   "ano": 2021,
+   "ids": {
+    "steam": 1672970
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1672970/"
+  },
+  {
+   "titulo": "Minecraft Legends",
+   "ano": 2023,
+   "ids": {
+    "steam": 1928870
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1928870/"
+  },
+  {
+   "titulo": "Mineirinho Director's Cut",
+   "ano": 2020,
+   "ids": {
+    "steam": 1201630
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1201630/"
+  },
+  {
+   "titulo": "Mineirinho Shooter DC",
+   "ano": 2020,
+   "ids": {
+    "steam": 1212450
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1212450/"
+  },
+  {
+   "titulo": "MiSide",
+   "ano": 2024,
+   "ids": {
+    "steam": 2527500
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2527500/"
+  },
+  {
+   "titulo": "Monopoly Madness",
+   "ano": 2023,
+   "ids": {
+    "steam": 2383760
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2383760/"
+  },
+  {
+   "titulo": "Monopoly: Star Wars Heroes vs. Villains",
+   "ano": 2026,
+   "ids": {
+    "steam": 3936610
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3936610/"
+  },
+  {
+   "titulo": "Monster Hunter Wilds",
+   "ano": 2025,
+   "ids": {
+    "steam": 2246340
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2246340/"
+  },
+  {
+   "titulo": "Monster Jam Steel Titans 2",
+   "ano": 2021,
+   "ids": {
+    "steam": 1205480
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1205480/"
+  },
+  {
+   "titulo": "Mortal Kombat 1",
+   "ano": 2023,
+   "ids": {
+    "steam": 1971870
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1971870/"
+  },
+  {
+   "titulo": "Mortal Kombat 11",
+   "ano": 2019,
+   "ids": {
+    "steam": 976310
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/976310/"
+  },
+  {
+   "titulo": "Mortal Kombat X",
+   "ano": 2015,
+   "ids": {
+    "steam": 307780
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/307780/"
+  },
+  {
+   "titulo": "Moss",
+   "ano": 2018,
+   "ids": {
+    "steam": 846470
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/moss/mods/1",
+   "observacoes": "Mod de voz. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Moss: Book II",
+   "ano": 2022,
+   "ids": {
+    "steam": 2059670
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/mossbook2/mods/1",
+   "observacoes": "Mod de voz. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "MotoGP14",
+   "ano": 2014,
+   "ids": {
+    "steam": 256390
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/256390/"
+  },
+  {
+   "titulo": "MotoGP15",
+   "ano": 2015,
+   "ids": {
+    "steam": 355130
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/355130/"
+  },
+  {
+   "titulo": "MotoGP17",
+   "ano": 2017,
+   "ids": {
+    "steam": 561610
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/561610/"
+  },
+  {
+   "titulo": "MotoGP18",
+   "ano": 2018,
+   "ids": {
+    "steam": 775900
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/775900/"
+  },
+  {
+   "titulo": "MotoGP19",
+   "ano": 2019,
+   "ids": {
+    "steam": 984780
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/984780/"
+  },
+  {
+   "titulo": "MotoGP20",
+   "ano": 2020,
+   "ids": {
+    "steam": 1161490
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1161490/"
+  },
+  {
+   "titulo": "MotoGP21",
+   "ano": 2021,
+   "ids": {
+    "steam": 1447000
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1447000/"
+  },
+  {
+   "titulo": "MotoGP22",
+   "ano": 2022,
+   "ids": {
+    "steam": 1710580
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1710580/"
+  },
+  {
+   "titulo": "MotoGP23",
+   "ano": 2023,
+   "ids": {
+    "steam": 2100160
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2100160/"
+  },
+  {
+   "titulo": "MotoGP25",
+   "ano": 2025,
+   "ids": {
+    "steam": 3077390
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3077390/"
+  },
+  {
+   "titulo": "MOUSE: P.I. For Hire",
+   "ano": 2026,
+   "ids": {
+    "steam": 2416450
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/mousepiforhire/mods/16",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "MULLET MADJACK",
+   "ano": 2024,
+   "ids": {
+    "steam": 2111190
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2111190/"
+  },
+  {
+   "titulo": "Mussoumano: Ataque dos Haters",
+   "ano": 2018,
+   "ids": {
+    "steam": 407050
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/407050/"
+  },
+  {
+   "titulo": "MXGP 2019 - The Official Motocross Videogame",
+   "ano": null,
+   "ids": {
+    "steam": 1018160
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1018160/"
+  },
+  {
+   "titulo": "MXGP 2020 - The Official Motocross Videogame",
+   "ano": 2020,
+   "ids": {
+    "steam": 1259800
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1259800/"
+  },
+  {
+   "titulo": "MXGP 2021 - The Official Motocross Videogame",
+   "ano": 2021,
+   "ids": {
+    "steam": 1610470
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1610470/"
+  },
+  {
+   "titulo": "MXGP PRO",
+   "ano": 2018,
+   "ids": {
+    "steam": 798290
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/798290/"
+  },
+  {
+   "titulo": "MXGP2 - The Official Motocross Videogame",
+   "ano": 2016,
+   "ids": {
+    "steam": 400800
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/400800/"
+  },
+  {
+   "titulo": "My Friend Peppa Pig",
+   "ano": 2021,
+   "ids": {
+    "steam": 1635590
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1635590/"
+  },
+  {
+   "titulo": "My Summer Car",
+   "ano": 2016,
+   "ids": {
+    "steam": 516750
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/mysummercar/mods/12400",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "My Winter Car",
+   "ano": 2025,
+   "ids": {
+    "steam": 4164420
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/mywintercar/mods/2957",
+   "observacoes": "Mod de voz. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4",
+   "ano": 2016,
+   "ids": {
+    "steam": 349040
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/349040/"
+  },
+  {
+   "titulo": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+   "ano": 2023,
+   "ids": {
+    "steam": 1020790
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1020790/"
+  },
+  {
+   "titulo": "NEW MONOPOLY",
+   "ano": 2024,
+   "ids": {
+    "steam": 2929170
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2929170/"
+  },
+  {
+   "titulo": "New World: Aeternum",
+   "ano": 2021,
+   "ids": {
+    "steam": 1063730
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1063730/"
+  },
+  {
+   "titulo": "No Man's Sky",
+   "ano": 2016,
+   "ids": {
+    "steam": 275850
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/275850/"
+  },
+  {
+   "titulo": "Oblivion Remastered",
+   "ano": 2025,
+   "ids": {
+    "steam": 2623190
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/oblivionremastered/mods/5437",
+   "observacoes": "Mod de voz."
+  },
+  {
+   "titulo": "Olympic Games Tokyo 2020 – The Official Video Game",
+   "ano": 2021,
+   "ids": {
+    "steam": 981890
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/981890/"
+  },
+  {
+   "titulo": "Onimusha: Way of the Sword",
+   "ano": 2026,
+   "ids": {
+    "steam": 2638890
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2638890/"
+  },
+  {
+   "titulo": "Orcs Must Die!",
+   "ano": 2011,
+   "ids": {
+    "steam": 102600
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/102600/"
+  },
+  {
+   "titulo": "Orcs Must Die! 2",
+   "ano": 2012,
+   "ids": {
+    "steam": 201790
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/201790/"
+  },
+  {
+   "titulo": "Outlive 25",
+   "ano": 2026,
+   "ids": {
+    "steam": 2948680
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2948680/"
+  },
+  {
+   "titulo": "OUTRIDERS",
+   "ano": 2021,
+   "ids": {
+    "steam": 680420
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/680420/"
+  },
+  {
+   "titulo": "Parallel",
+   "ano": 2022,
+   "ids": {
+    "steam": 1388350
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1388350/"
+  },
+  {
+   "titulo": "PAW Patrol Mighty Pups Save Adventure Bay",
+   "ano": 2020,
+   "ids": {
+    "steam": 1374990
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1374990/"
+  },
+  {
+   "titulo": "PAW Patrol The Movie: Adventure City Calls",
+   "ano": 2021,
+   "ids": {
+    "steam": 1434310
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1434310/"
+  },
+  {
+   "titulo": "PAW Patrol World",
+   "ano": 2023,
+   "ids": {
+    "steam": 1952520
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1952520/"
+  },
+  {
+   "titulo": "PAW Patrol: Grand Prix",
+   "ano": 2022,
+   "ids": {
+    "steam": 1770490
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1770490/"
+  },
+  {
+   "titulo": "Peppa Pig: World Adventures",
+   "ano": 2023,
+   "ids": {
+    "steam": 1998980
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1998980/"
+  },
+  {
+   "titulo": "Phantom Blade Zero",
+   "ano": 2026,
+   "ids": {
+    "steam": 4115450
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/phantombladezero/mods/406",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "PJ MASKS: HEROES OF THE NIGHT",
+   "ano": 2021,
+   "ids": {
+    "steam": 1635600
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1635600/"
+  },
+  {
+   "titulo": "Planet Zoo",
+   "ano": 2019,
+   "ids": {
+    "steam": 703080
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/703080/"
+  },
+  {
+   "titulo": "Planet Zoo 2",
+   "ano": 2026,
+   "ids": {
+    "steam": 3219030
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3219030/"
+  },
+  {
+   "titulo": "Pocket Bravery",
+   "ano": 2023,
+   "ids": {
+    "steam": 1555150
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1555150/"
+  },
+  {
+   "titulo": "Portal",
+   "ano": 2007,
+   "ids": {
+    "steam": 400
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.centraldetraducoes.net.br/2024/05/dublagem-do-portal-pc.html",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "PRAGMATA",
+   "ano": 2026,
+   "ids": {
+    "steam": 3357650
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3357650/"
+  },
+  {
+   "titulo": "Prey",
+   "ano": 2017,
+   "ids": {
+    "steam": 480490
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/480490/"
+  },
+  {
+   "titulo": "Prince of Persia: The Forgotten Sands",
+   "ano": 2010,
+   "ids": {
+    "steam": 33320
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/princeofpersiatheforgottensands/mods/21",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Quantum Break",
+   "ano": 2016,
+   "ids": {
+    "steam": 474960
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/474960/"
+  },
+  {
+   "titulo": "Ragamuffins: Feline Fencers",
+   "ano": 2026,
+   "ids": {
+    "steam": 1223220
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1223220/"
+  },
+  {
+   "titulo": "RAGE 2",
+   "ano": 2019,
+   "ids": {
+    "steam": 548570
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/548570/"
+  },
+  {
+   "titulo": "Ratchet & Clank: Rift Apart",
+   "ano": 2023,
+   "ids": {
+    "steam": 1895880
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1895880/"
+  },
+  {
+   "titulo": "Rayman Legends",
+   "ano": 2013,
+   "ids": {
+    "steam": 242550
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/242550/"
+  },
+  {
+   "titulo": "Ready or Not",
+   "ano": 2023,
+   "ids": {
+    "steam": 1144200
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/readyornot/mods/6639",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "ReCore: Definitive Edition",
+   "ano": 2018,
+   "ids": {
+    "steam": 537450
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/537450/"
+  },
+  {
+   "titulo": "Red Dead Redemption",
+   "ano": 2024,
+   "ids": {
+    "steam": 2668510
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/reddeadredemption/mods/855",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Redfall",
+   "ano": 2023,
+   "ids": {
+    "steam": 1294810
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1294810/"
+  },
+  {
+   "titulo": "Resident Evil (1996)",
+   "ano": 1996,
+   "ids": {
+    "steam": 4249100
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/residentevil1996/mods/112",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Resident Evil 0 biohazard 0 HD REMASTER",
+   "ano": 2016,
+   "ids": {
+    "steam": 339340
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/residentevil0biohazard0hdremaster/mods/51",
+   "observacoes": "Dublagem com parte das vozes feitas com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Resident Evil 2 (1998)",
+   "ano": 1998,
+   "ids": {
+    "steam": 4249110
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/residentevil21998/mods/92",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Resident Evil 2 (2019)",
+   "ano": 2019,
+   "ids": {
+    "steam": 883710
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/residentevil22019/mods/1688",
+   "observacoes": "Dublagem de fãs. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Resident Evil 3 (2020)",
+   "ano": 2020,
+   "ids": {
+    "steam": 952060
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/residentevil32020/mods/1006",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Resident Evil 3: Nemesis",
+   "ano": 1999,
+   "ids": {
+    "steam": 4249120
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/residentevil3nemesis/mods/111",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Resident Evil 4 (Original)",
+   "ano": 2005,
+   "ids": {},
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://silentfandub.blogspot.com/2018/09/patchre4-dublado-pc-uhd-steam.html",
+   "observacoes": "Dublagem de fãs. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Resident Evil 4 Remake",
+   "ano": 2023,
+   "ids": {
+    "steam": 2050650
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2050650/"
+  },
+  {
+   "titulo": "Resident Evil 5",
+   "ano": 2009,
+   "ids": {},
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/residentevil5goldedition/mods/356",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Resident Evil HD Remaster",
+   "ano": 2015,
+   "ids": {},
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://gamebanana.com/mods/621784",
+   "observacoes": "Dublagem de fãs. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Resident Evil Requiem",
+   "ano": 2026,
+   "ids": {
+    "steam": 3764200
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3764200/"
+  },
+  {
+   "titulo": "Resident Evil Revelations",
+   "ano": 2013,
+   "ids": {
+    "steam": 222480
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/residentevilrevelations/mods/167",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Resident Evil Village",
+   "ano": 2021,
+   "ids": {
+    "steam": 1196590
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1196590/"
+  },
+  {
+   "titulo": "Returnal",
+   "ano": 2023,
+   "ids": {
+    "steam": 1649240
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1649240/"
+  },
+  {
+   "titulo": "RIDE",
+   "ano": 2015,
+   "ids": {
+    "steam": 345660
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/345660/"
+  },
+  {
+   "titulo": "Ride 2",
+   "ano": 2016,
+   "ids": {
+    "steam": 477770
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/477770/"
+  },
+  {
+   "titulo": "RIDE 3",
+   "ano": 2018,
+   "ids": {
+    "steam": 759740
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/759740/"
+  },
+  {
+   "titulo": "RIDE 5",
+   "ano": 2023,
+   "ids": {
+    "steam": 1650010
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1650010/"
+  },
+  {
+   "titulo": "Rise of the Ronin",
+   "ano": 2025,
+   "ids": {
+    "steam": 1340990
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1340990/"
+  },
+  {
+   "titulo": "Rise of the Tomb Raider",
+   "ano": 2016,
+   "ids": {
+    "steam": 391220
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/391220/"
+  },
+  {
+   "titulo": "Rivais Em Batalha",
+   "ano": 2017,
+   "ids": {
+    "steam": 493820
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/493820/"
+  },
+  {
+   "titulo": "Rocksmith+",
+   "ano": 2024,
+   "ids": {
+    "steam": 2834910
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2834910/"
+  },
+  {
+   "titulo": "Ruined King: A League of Legends Story",
+   "ano": 2021,
+   "ids": {
+    "steam": 1276790
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1276790/"
+  },
+  {
+   "titulo": "RUSH: A Disney • PIXAR Adventure",
+   "ano": 2018,
+   "ids": {
+    "steam": 579490
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/579490/"
+  },
+  {
+   "titulo": "Sackboy: A Big Adventure",
+   "ano": 2022,
+   "ids": {
+    "steam": 1599660
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1599660/"
+  },
+  {
+   "titulo": "Sacrifice of The Spirit",
+   "ano": 2022,
+   "ids": {
+    "steam": 1548430
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1548430/"
+  },
+  {
+   "titulo": "Satisfactory",
+   "ano": 2024,
+   "ids": {
+    "steam": 526870
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/satisfactory/mods/53",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Sébastien Loeb Rally EVO",
+   "ano": 2016,
+   "ids": {
+    "steam": 355060
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/355060/"
+  },
+  {
+   "titulo": "Shadow of the Tomb Raider: Definitive Edition",
+   "ano": 2018,
+   "ids": {
+    "steam": 750920
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/750920/"
+  },
+  {
+   "titulo": "Silent Hill 2: Director's Cut",
+   "ano": 2001,
+   "ids": {},
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/silenthill2directorscut/mods/33",
+   "observacoes": "Dublagem de fãs. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Silent Hill 3",
+   "ano": 2003,
+   "ids": {},
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/silenthill3/mods/8",
+   "observacoes": "Dublagem de fãs. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Silent Hill 4: The Room",
+   "ano": 2004,
+   "ids": {},
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/silenthill4theroom/mods/34",
+   "observacoes": "Dublagem de fãs. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Silent Hill f",
+   "ano": 2025,
+   "ids": {
+    "steam": 2947440
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/silenthillf/mods/276",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Silent Hill: Townfall",
+   "ano": 2026,
+   "ids": {
+    "steam": 1636440
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/silenthilltownfall/mods/101",
+   "observacoes": "Dublagem de fãs."
+  },
+  {
+   "titulo": "Sniper Elite 4",
+   "ano": 2017,
+   "ids": {
+    "steam": 312660
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/312660/"
+  },
+  {
+   "titulo": "Song of Nunu: A League of Legends Story",
+   "ano": 2023,
+   "ids": {
+    "steam": 1333200
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1333200/"
+  },
+  {
+   "titulo": "Songs for a Hero - Definitive Edition",
+   "ano": 2016,
+   "ids": {
+    "steam": 389170
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/389170/"
+  },
+  {
+   "titulo": "Sophie: Starlight Whispers",
+   "ano": 2026,
+   "ids": {
+    "steam": 1562140
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1562140/"
+  },
+  {
+   "titulo": "SOUTH PARK: SNOW DAY!",
+   "ano": 2024,
+   "ids": {
+    "steam": 1214650
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1214650/"
+  },
+  {
+   "titulo": "South Park: The Fractured But Whole",
+   "ano": 2017,
+   "ids": {
+    "steam": 488790
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/488790/"
+  },
+  {
+   "titulo": "Spacebase Startopia",
+   "ano": 2021,
+   "ids": {
+    "steam": 840390
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/840390/"
+  },
+  {
+   "titulo": "Spider-Man: Web of Shadows",
+   "ano": 2008,
+   "ids": {},
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/spidermanwebofshadows/mods/412",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "SpongeBob SquarePants: The Cosmic Shake",
+   "ano": 2023,
+   "ids": {
+    "steam": 1282150
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1282150/"
+  },
+  {
+   "titulo": "Spray Dynamite X Radioactive Insects",
+   "ano": 2018,
+   "ids": {
+    "steam": 967960
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/967960/"
+  },
+  {
+   "titulo": "Spyro Reignited Trilogy",
+   "ano": 2019,
+   "ids": {
+    "steam": 996580
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/996580/"
+  },
+  {
+   "titulo": "Squad 51 vs. the Flying Saucers",
+   "ano": 2022,
+   "ids": {
+    "steam": 1378800
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1378800/"
+  },
+  {
+   "titulo": "STAR WARS Jedi: Fallen Order",
+   "ano": 2019,
+   "ids": {
+    "steam": 1172380
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1172380/"
+  },
+  {
+   "titulo": "Star Wars Jedi: Survivor",
+   "ano": 2023,
+   "ids": {
+    "steam": 1774580
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1774580/"
+  },
+  {
+   "titulo": "STAR WARS Battlefront",
+   "ano": 2020,
+   "ids": {
+    "steam": 1237980
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1237980/"
+  },
+  {
+   "titulo": "STAR WARS Battlefront II",
+   "ano": 2020,
+   "ids": {
+    "steam": 1237950
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1237950/"
+  },
+  {
+   "titulo": "Stardew Valley",
+   "ano": 2016,
+   "ids": {
+    "steam": 413150
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/stardewvalley/mods/33466",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Starfield",
+   "ano": 2023,
+   "ids": {
+    "steam": 1716740
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/starfield/mods/12687",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "State of Decay 2: Juggernaut Edition",
+   "ano": 2018,
+   "ids": {
+    "steam": 495420
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "beta",
+   "link": "https://www.nexusmods.com/stateofdecay2/mods/1617",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "State of Decay: Year-One Survival Edition",
+   "ano": 2015,
+   "ids": {
+    "steam": 329430
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "beta",
+   "link": "https://store.steampowered.com/app/329430/",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Steep",
+   "ano": 2016,
+   "ids": {
+    "steam": 460920
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/460920/"
+  },
+  {
+   "titulo": "Stellar Blade",
+   "ano": 2025,
+   "ids": {
+    "steam": 3489700
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3489700/"
+  },
+  {
+   "titulo": "Street Fighter 6",
+   "ano": 2023,
+   "ids": {
+    "steam": 1364780
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/streetfighter6/mods/1527",
+   "observacoes": "Dublagem parcial feita pela comunidade."
+  },
+  {
+   "titulo": "Stronghold HD (2012)",
+   "ano": 2013,
+   "ids": {
+    "steam": 40950
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/40950/"
+  },
+  {
+   "titulo": "Stronghold: Definitive Edition",
+   "ano": 2023,
+   "ids": {
+    "steam": 2140020
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2140020/"
+  },
+  {
+   "titulo": "Subnautica 2",
+   "ano": 2026,
+   "ids": {
+    "steam": 1962700
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/subnautica2/mods/287",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Suicide Squad: Kill the Justice League",
+   "ano": 2024,
+   "ids": {
+    "steam": 315210
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/315210/"
+  },
+  {
+   "titulo": "Sunset Overdrive",
+   "ano": 2018,
+   "ids": {
+    "steam": 847370
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/847370/"
+  },
+  {
+   "titulo": "Super Dungeon Bros",
+   "ano": 2016,
+   "ids": {
+    "steam": 306000
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/306000/"
+  },
+  {
+   "titulo": "Sur 2D Horror",
+   "ano": 2021,
+   "ids": {
+    "steam": 1661580
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1661580/"
+  },
+  {
+   "titulo": "Surrealidade - Definitive Edition",
+   "ano": 2022,
+   "ids": {
+    "steam": 2198650
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2198650/"
+  },
+  {
+   "titulo": "Tales of The Nightmares Episode One",
+   "ano": 2025,
+   "ids": {
+    "steam": 3637800
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/3637800/"
+  },
+  {
+   "titulo": "Taxi Life: A City Driving Simulator",
+   "ano": 2024,
+   "ids": {
+    "steam": 1351240
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/taxilife/mods/5",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Tcheco in the Castle of Lucio",
+   "ano": 2015,
+   "ids": {
+    "steam": 377600
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/377600/"
+  },
+  {
+   "titulo": "Tell Me Why",
+   "ano": 2020,
+   "ids": {
+    "steam": 1180660
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1180660/"
+  },
+  {
+   "titulo": "The Blood of Dawnwalker",
+   "ano": 2026,
+   "ids": {
+    "steam": 3751260
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/thebloodofdawnwalker/mods/298",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "The Casting of Frank Stone",
+   "ano": 2024,
+   "ids": {
+    "steam": 2223840
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2223840/"
+  },
+  {
+   "titulo": "The Crew 2",
+   "ano": 2018,
+   "ids": {
+    "steam": 646910
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/646910/"
+  },
+  {
+   "titulo": "The Elder Scrolls III: Morrowind",
+   "ano": 2002,
+   "ids": {
+    "steam": 22320
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/morrowind/mods/60546",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "The Elder Scrolls V: Skyrim Special Edition",
+   "ano": 2016,
+   "ids": {
+    "steam": 489830
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/skyrimspecialedition/mods/105861",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "The Evil Within",
+   "ano": 2014,
+   "ids": {
+    "steam": 268050
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/theevilwithin/mods/32",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "The Evil Within 2",
+   "ano": 2017,
+   "ids": {
+    "steam": 601430
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/601430/"
+  },
+  {
+   "titulo": "The Last NightMary - A Lenda do Cabeça de Cuia",
+   "ano": 2015,
+   "ids": {
+    "steam": 407300
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/407300/"
+  },
+  {
+   "titulo": "The Last of Us Part I",
+   "ano": 2023,
+   "ids": {
+    "steam": 1888930
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1888930/"
+  },
+  {
+   "titulo": "The Last of Us Part II Remastered",
+   "ano": 2025,
+   "ids": {
+    "steam": 2531310
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2531310/"
+  },
+  {
+   "titulo": "The LEGO Movie 2 Videogame",
+   "ano": 2019,
+   "ids": {
+    "steam": 881320
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/881320/"
+  },
+  {
+   "titulo": "The LEGO NINJAGO Movie Video Game",
+   "ano": 2017,
+   "ids": {
+    "steam": 640590
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/640590/"
+  },
+  {
+   "titulo": "The Line",
+   "ano": 2020,
+   "ids": {
+    "steam": 1214980
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1214980/"
+  },
+  {
+   "titulo": "The Mageseeker: A League of Legends Story",
+   "ano": 2023,
+   "ids": {
+    "steam": 1457080
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1457080/"
+  },
+  {
+   "titulo": "The Quarry",
+   "ano": 2022,
+   "ids": {
+    "steam": 1577120
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1577120/"
+  },
+  {
+   "titulo": "The Sinking City Remastered",
+   "ano": null,
+   "ids": {
+    "steam": 750130
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "completa",
+   "link": "https://www.nexusmods.com/thesinkingcity/mods/26",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "The Talos Principle",
+   "ano": 2014,
+   "ids": {
+    "steam": 257510
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/257510/"
+  },
+  {
+   "titulo": "The Witcher 2: Assassins of Kings",
+   "ano": 2011,
+   "ids": {
+    "steam": 20920
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "beta",
+   "link": "https://www.nexusmods.com/witcher2/mods/1194",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "The Witcher 3: Wild Hunt",
+   "ano": 2015,
+   "ids": {
+    "steam": 292030
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/292030/"
+  },
+  {
+   "titulo": "Thronebreaker: The Witcher Tales",
+   "ano": 2018,
+   "ids": {
+    "steam": 973760
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/973760/"
+  },
+  {
+   "titulo": "TOGUM",
+   "ano": 2022,
+   "ids": {
+    "steam": 1105960
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1105960/"
+  },
+  {
+   "titulo": "Tom Clancy's Ghost Recon Breakpoint",
+   "ano": 2023,
+   "ids": {
+    "steam": 2231380
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2231380/"
+  },
+  {
+   "titulo": "Tom Clancy's Ghost Recon Wildlands",
+   "ano": 2017,
+   "ids": {
+    "steam": 460930
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/460930/"
+  },
+  {
+   "titulo": "Tom Clancy’s Rainbow Six Extraction",
+   "ano": 2023,
+   "ids": {
+    "steam": 2379390
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2379390/"
+  },
+  {
+   "titulo": "Tom Clancy's Rainbow Six Siege X",
+   "ano": 2015,
+   "ids": {
+    "steam": 359550
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/359550/"
+  },
+  {
+   "titulo": "Tom Clancy’s Splinter Cell Blacklist",
+   "ano": 2013,
+   "ids": {
+    "steam": 235600
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/235600/"
+  },
+  {
+   "titulo": "Tom Clancy’s The Division 2",
+   "ano": 2023,
+   "ids": {
+    "steam": 2221490
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2221490/"
+  },
+  {
+   "titulo": "Tom Clancy’s The Division",
+   "ano": 2016,
+   "ids": {
+    "steam": 365590
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/365590/"
+  },
+  {
+   "titulo": "Tomb Raider I-III Remastered",
+   "ano": 2024,
+   "ids": {
+    "steam": 2478970
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/tombraidertrilogyremastered/mods/743",
+   "observacoes": "Dublagem com parte das vozes feitas com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Tony Hawk's Pro Skater 3 + 4",
+   "ano": 2025,
+   "ids": {
+    "steam": 2545710
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2545710/"
+  },
+  {
+   "titulo": "Tower of Fantasy",
+   "ano": 2022,
+   "ids": {
+    "steam": 2064650
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2064650/"
+  },
+  {
+   "titulo": "Trine 3: The Artifacts of Power",
+   "ano": 2015,
+   "ids": {
+    "steam": 319910
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/319910/"
+  },
+  {
+   "titulo": "TRON RUN/r",
+   "ano": 2016,
+   "ids": {
+    "steam": 392000
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/392000/"
+  },
+  {
+   "titulo": "Umbral",
+   "ano": 2024,
+   "ids": {
+    "steam": 2639950
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2639950/"
+  },
+  {
+   "titulo": "Uncharted: Legacy of Thieves",
+   "ano": 2022,
+   "ids": {
+    "steam": 1659420
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1659420/"
+  },
+  {
+   "titulo": "Until Dawn",
+   "ano": 2024,
+   "ids": {
+    "steam": 2172010
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2172010/"
+  },
+  {
+   "titulo": "Valentino Rossi The Game",
+   "ano": 2016,
+   "ids": {
+    "steam": 438430
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/438430/"
+  },
+  {
+   "titulo": "Vampire: The Masquerade - Bloodhunt",
+   "ano": 2022,
+   "ids": {
+    "steam": 760160
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/760160/"
+  },
+  {
+   "titulo": "Vampire: The Masquerade - Bloodlines",
+   "ano": 2007,
+   "ids": {
+    "steam": 2600
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/vampirebloodlines/mods/337",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Vampire: The Masquerade - Redemption",
+   "ano": 2017,
+   "ids": {
+    "steam": 559680
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/vampireredemption/mods/16",
+   "observacoes": "Dublagem feita com IA."
+  },
+  {
+   "titulo": "Voidling Bound",
+   "ano": 2026,
+   "ids": {
+    "steam": 2004680
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2004680/"
+  },
+  {
+   "titulo": "Watch Dogs: Legion",
+   "ano": 2023,
+   "ids": {
+    "steam": 2239550
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/2239550/"
+  },
+  {
+   "titulo": "Watch_Dogs 2",
+   "ano": 2016,
+   "ids": {
+    "steam": 447040
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/447040/"
+  },
+  {
+   "titulo": "Watch_Dogs",
+   "ano": 2014,
+   "ids": {
+    "steam": 243470
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/243470/"
+  },
+  {
+   "titulo": "Wayfinder",
+   "ano": 2024,
+   "ids": {
+    "steam": 1171690
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1171690/"
+  },
+  {
+   "titulo": "Werewolves Within",
+   "ano": 2016,
+   "ids": {
+    "steam": 488950
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/488950/"
+  },
+  {
+   "titulo": "WILL: Follow The Light",
+   "ano": 2026,
+   "ids": {
+    "steam": 3144860
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "fa",
+   "estagio": "parcial",
+   "link": "https://www.nexusmods.com/willfollowthelight/mods/3",
+   "observacoes": "Dublagem feita com IA. Cobertura não informada pela fonte."
+  },
+  {
+   "titulo": "Wolfenstein II: The New Colossus",
+   "ano": 2017,
+   "ids": {
+    "steam": 612880
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/612880/"
+  },
+  {
+   "titulo": "Wolfenstein: Cyberpilot",
+   "ano": 2019,
+   "ids": {
+    "steam": 1056970
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1056970/"
+  },
+  {
+   "titulo": "Wolfenstein: Youngblood",
+   "ano": 2019,
+   "ids": {
+    "steam": 1056960
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1056960/"
+  },
+  {
+   "titulo": "World of Tanks",
+   "ano": 2021,
+   "ids": {
+    "steam": 1407200
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/1407200/"
+  },
+  {
+   "titulo": "World of Tanks Blitz",
+   "ano": 2016,
+   "ids": {
+    "steam": 444200
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/444200/"
+  },
+  {
+   "titulo": "World of Warships",
+   "ano": 2017,
+   "ids": {
+    "steam": 552990
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/552990/"
+  },
+  {
+   "titulo": "Worms W.M.D",
+   "ano": 2016,
+   "ids": {
+    "steam": 327030
+   },
+   "plataformas": [
+    "pc"
+   ],
+   "componentes": [
+    "dublagem"
+   ],
+   "tipo": "oficial",
+   "estagio": "completa",
+   "link": "https://store.steampowered.com/app/327030/"
+  }
+ ]
+}
