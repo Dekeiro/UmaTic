@@ -6,6 +6,7 @@ Padrão de saída: _site/
 
 import json
 import shutil
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -38,6 +39,9 @@ def limpar_traducao(t):
     }
 
 
+RE_IA = re.compile(r"(?i)intelig[êe]ncia artificial")
+
+
 def resumo(jogo):
     """Resumo rápido: o que existe em PT-BR para o jogo."""
     traducoes = jogo["traducoes"]
@@ -49,6 +53,8 @@ def resumo(jogo):
         "oficial": {c: tem("oficial", c) for c in ("texto", "legendas", "dublagem")},
         "fa": {c: tem("fa", c) for c in ("texto", "legendas", "dublagem")},
         "plataformas": sorted({p for t in traducoes for p in t["plataformas"]}),
+        # Alguma tradução do jogo usa inteligência artificial (segundo a observação dela).
+        "ia": any(RE_IA.search(t.get("observacoes") or "") for t in traducoes),
     }
 
 

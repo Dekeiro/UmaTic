@@ -51,10 +51,13 @@ Se um jogo não estiver no catálogo, o endereço retorna erro 404.
   "resumo": {
     "oficial": { "texto": true, "legendas": true, "dublagem": true },
     "fa": { "texto": false, "legendas": false, "dublagem": false },
-    "plataformas": ["pc"]
+    "plataformas": ["pc"],
+    "ia": false
   }
 }
 ```
+
+`resumo.ia` é `true` quando alguma tradução do jogo informa uso de inteligência artificial.
 
 ### Campos de cada jogo
 

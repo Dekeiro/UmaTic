@@ -163,6 +163,7 @@ function selosResumo(r) {
   const fa = Object.keys(COMPONENTES).filter((c) => r.fa && r.fa[c]);
   if (of.length) selos.push(el("span", { class: "selo oficial", text: "Oficial: " + of.join(", ") }));
   if (fa.length) selos.push(el("span", { class: "selo fa", text: "Fã: " + fa.join(", ") }));
+  if (r.ia) selos.push(el("span", { class: "selo aviso", text: "tem IA" }));
   for (const p of r.plataformas || []) selos.push(el("span", { class: "selo plat", text: nomePlataforma(p) }));
   return el("div", { class: "selos" }, ...selos);
 }
