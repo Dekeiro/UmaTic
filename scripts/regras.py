@@ -15,6 +15,7 @@ import yaml
 
 PASTA_JOGOS = Path(__file__).resolve().parent.parent / "dados" / "jogos"
 ARQUIVO_STEAM = Path(__file__).resolve().parent.parent / "dados" / "steam" / "importados.json"
+ARQUIVO_COELHO = Path(__file__).resolve().parent.parent / "dados" / "oficiais" / "coelhonews.json"
 ARQUIVO_FAS = Path(__file__).resolve().parent.parent / "dados" / "fas" / "coletados.json"
 
 TIPOS = {"oficial", "fa"}
@@ -291,6 +292,74 @@ def juntar_importados(jogos, importados):
             novos += 1
 
     return jogos, ligados, novos
+
+
+# ---------- Traduções oficiais de console vindas de listas (Coelho News) ----------
+
+NOTA_COELHO = ("Português informado pelo Coelho News, que não diz se é do Brasil ou de "
+               "Portugal nem se inclui dublagem; o texto é o mínimo provável.")
+
+
+def carregar_coelho():
+    """Lê dados/oficiais/coelhonews.json (gerado por importar_coelho.py), se existir."""
+    if not ARQUIVO_COELHO.exists():
+        return None
+    with open(ARQUIVO_COELHO, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def juntar_coelho(jogos, lista):
+    """Junta os jogos de Switch e Switch 2 com português listados pelo Coelho News.
+
+    - O jogo é ligado pelo título ou por um nome alternativo; senão vira um jogo novo.
+    - Se o jogo já tem tradução oficial nessa plataforma, nada é adicionado.
+    - A tradução entra como não verificada, com a observação NOTA_COELHO.
+    Devolve (lista nova, traduções adicionadas, jogos novos).
+    """
+    jogos = [copy.deepcopy(j) for j in jogos]
+    if not lista:
+        return jogos, 0, 0
+    por_nome, ids_usados = {}, set()
+
+    def registrar(j):
+        ids_usados.add(j["id"])
+        for n in [j["titulo"], *(j.get("nomes_alternativos") or [])]:
+            por_nome.setdefault(normalizar_nome(n), j)
+
+    for j in jogos:
+        registrar(j)
+
+    adicionadas = novos = 0
+    for item in lista.get("jogos", []):
+        plat = item["plataforma"]
+        traducao = {
+            "tipo": "oficial",
+            "componentes": ["texto"],
+            "plataformas": [plat],
+            "estagio": "completa",
+            "status": "lancada",
+            "lancamento": item.get("lancamento"),
+            "link": item.get("link"),
+            "fonte": "coelhonews.com",
+            "observacoes": NOTA_COELHO,
+        }
+        alvo = por_nome.get(normalizar_nome(item["titulo"]))
+        if alvo is None:
+            jid = criar_id(item["titulo"])
+            ano = int(item["lancamento"][:4]) if item.get("lancamento") else None
+            if jid in ids_usados:
+                jid = f"{jid}-{plat}"
+            alvo = {"id": jid, "titulo": item["titulo"], "ano": ano,
+                    "nomes_alternativos": [], "ids": {}, "traducoes": []}
+            jogos.append(alvo)
+            registrar(alvo)
+            novos += 1
+        ja_tem = any(t.get("tipo") == "oficial" and plat in (t.get("plataformas") or [])
+                     for t in alvo["traducoes"])
+        if not ja_tem:
+            alvo["traducoes"].append(traducao)
+            adicionadas += 1
+    return jogos, adicionadas, novos
 
 
 # ---------- Traduções de fã coletadas de sites ----------

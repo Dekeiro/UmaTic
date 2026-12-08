@@ -90,6 +90,10 @@ Campos sem informação vêm como `null`.
 
 Todo arquivo da API que é um objeto (info.json, jogos/{id}.json e steam/{appid}.json) traz o campo `_umatic` com a assinatura do projeto. Os apps podem ignorar esse campo.
 
+## Jogos de Switch com português (Coelho News)
+
+Toda sexta, a UmaTic lê o catálogo do [Coelho News](https://coelhonews.com/jogos) e importa os jogos de Switch e Switch 2 já lançados marcados com "Idioma Português: Sim". O site não diz se o português é do Brasil ou de Portugal nem se tem dublagem, então essas traduções entram como **não verificadas**, só com texto e com uma observação. A eShop da Nintendo não é lida automaticamente: o robots.txt dela exige autorização por escrito para coleta de dados.
+
 ## Traduções de fã coletadas automaticamente
 
 Toda quinta-feira, o GitHub Actions lê os sites brasileiros de tradução abaixo e junta as traduções e dublagens de fã ao catálogo (`dados/fas/coletados.json`):

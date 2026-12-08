@@ -1,0 +1,74 @@
+name: Importar do Coelho News
+
+# Atualiza os jogos de Switch e Switch 2 com português listados pelo Coelho News
+# (dados/oficiais/coelhonews.json) e publica a API de novo.
+on:
+  schedule:
+    - cron: "41 9 * * 5"   # toda sexta-feira, 06:41 (Brasília)
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: "Teste: ler só N páginas (vazio = todas)"
+        default: ""
+      salvar:
+        description: "Salvar no repositório e publicar?"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: importar-coelho
+  cancel-in-progress: false
+
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      mudou: ${{ steps.commit.outputs.mudou }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Ler o Coelho News
+        env:
+          LIMITE: ${{ github.event.inputs.limite || '' }}
+        run: |
+          if [ -n "$LIMITE" ]; then
+            python scripts/importar_coelho.py --limite "$LIMITE"
+          else
+            python scripts/importar_coelho.py
+          fi
+      - name: Conferir os dados
+        run: python scripts/validar.py
+      - name: Salvar no repositório
+        id: commit
+        if: github.event_name == 'schedule' || github.event.inputs.salvar == 'true'
+        run: |
+          if [ -z "$(git status --porcelain -- dados/oficiais)" ]; then
+            echo "Nada mudou."
+            echo "mudou=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/oficiais/coelhonews.json
+          git commit -m "Atualiza jogos de Switch com português (Coelho News)"
+          git pull --rebase
+          git push
+          echo "mudou=true" >> "$GITHUB_OUTPUT"
+
+  publicar:
+    needs: importar
+    if: needs.importar.outputs.mudou == 'true'
+    uses: ./.github/workflows/publicar.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
