@@ -75,9 +75,17 @@ def limpar(wiki):
     return re.sub(r"\s+", " ", t).strip(" ,")
 
 
+# Fim do valor de um campo: próximo "|campo=", quebra de linha com "|", ou "}}" final.
+_FIM_CAMPO = r"(?=\|\s*[^\W\d][\w ]*\s*=|\n\s*\||\n\s*\}\}|\}\}|$)"
+
+
 def campo(texto, nome):
-    m = re.search(r"\|\s*" + nome + r"\s*=([^\n]*)", texto)
-    return limpar(m.group(1)) if m else None
+    """Primeiro valor não vazio do campo no quadro de informações (que às vezes vem numa linha só)."""
+    for m in re.finditer(r"\|\s*" + nome + r"\s*=(.*?)" + _FIM_CAMPO, texto, re.S):
+        valor = limpar(m.group(1))
+        if valor:
+            return valor
+    return None
 
 
 def main():
