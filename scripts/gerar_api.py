@@ -88,7 +88,7 @@ def main():
     listas = carregar_listas()
     todos, contagem = juntar_listas(todos, listas, tipos=("oficial",))
     for fonte, (add, nov) in contagem.items():
-        print(f"{fonte}: {add} dublagem(ns) oficial(is), {nov} jogo(s) novo(s).")
+        print(f"{fonte}: {add} tradução(ões) oficial(is), {nov} jogo(s) novo(s).")
     todos, fas_add, fas_novos = juntar_fas(todos, carregar_fas())
     if fas_add:
         print(f"Fãs: {fas_add} tradução(ões) adicionadas, {fas_novos} jogo(s) novo(s).")

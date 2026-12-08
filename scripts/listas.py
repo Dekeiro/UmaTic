@@ -6,6 +6,8 @@ Cada arquivo em dados/listas/ é uma fonte:
   - dubdb_fandom.json  dublagens brasileiras da The Dubbing Database (dubdb.fandom.com)
   - outerspace.json    listas de jogos dublados do fórum OuterSpace
                        (Xbox 360, PS3, PS4, Wii e Wii U)
+  - mypst.json         listas de jogos em PT-BR (áudio e legendas) do fórum myPSt
+                       (PS3, PS Vita e PS4)
 
 Formato de cada jogo da lista: titulo, nomes_alternativos, ano, ids, e os campos
 de uma tradução (tipo, componentes, plataformas, estagio, link, observacoes).
@@ -21,11 +23,12 @@ from pathlib import Path
 from regras import PLATAFORMAS, criar_id, normalizar_nome
 
 PASTA_LISTAS = Path(__file__).resolve().parent.parent / "dados" / "listas"
-ORDEM = ["outerspace.json", "dubdb.json", "dubdb_fandom.json"]
+ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json"]
 NOTAS = {
     "dubdb.com.br": "Registrada no catálogo do DubDB.",
     "dubdb.fandom.com": "Dublagem brasileira registrada na The Dubbing Database.",
     "forum.outerspace.com.br": "Listada como dublada no fórum OuterSpace.",
+    "forum.mypst.com.br": "",  # a observação de cada jogo já cita o fórum
 }
 
 
@@ -53,6 +56,8 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
     - O jogo é ligado pelo id da Steam, pelo título ou por um nome alternativo.
       Se não achar, vira um jogo novo, mas só quando a lista diz a plataforma.
     - Dublagem oficial: plataformas que já têm dublagem oficial ficam de fora.
+      Tradução oficial só com legendas/texto: plataformas que já têm qualquer
+      tradução oficial ficam de fora.
     - No PC, a Steam manda: se o jogo já tem a tradução oficial da Steam, nenhuma
       lista acrescenta dublagem oficial no PC.
     - Dublagem da comunidade: entra se o mesmo link ainda não está cadastrado e se o
@@ -124,9 +129,13 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
                 if sem_plataforma:
                     plats = sorted({p for t in oficiais for p in t.get("plataformas") or []})
                 steam_no_pc = any(t.get("fonte") == "steam" for t in oficiais)
+                dublada = "dublagem" in item["componentes"]
+                # Com dublagem: pula onde já há dublagem oficial. Só legendas/texto:
+                # pula onde já há qualquer tradução oficial.
                 faltam = [p for p in plats
                           if not (p == "pc" and steam_no_pc)
-                          and not any(p in (t.get("plataformas") or []) and "dublagem" in (t.get("componentes") or [])
+                          and not any(p in (t.get("plataformas") or [])
+                                      and (not dublada or "dublagem" in (t.get("componentes") or []))
                                       for t in oficiais)]
             if not faltam:
                 continue
