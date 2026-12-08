@@ -1,14 +1,15 @@
-name: Importar do Coelho News
+name: Importar listas oficiais (Coelho News e Dublagem Wiki)
 
 # Atualiza os jogos de Switch e Switch 2 com português listados pelo Coelho News
-# (dados/oficiais/coelhonews.json) e publica a API de novo.
+# e as dublagens brasileiras da Dublagem Wiki (dados/oficiais/) e publica a API de novo.
+# Se uma das fontes falhar, o arquivo anterior dela é mantido e a outra segue.
 on:
   schedule:
     - cron: "41 9 * * 5"   # toda sexta-feira, 06:41 (Brasília)
   workflow_dispatch:
     inputs:
       limite:
-        description: "Teste: ler só N páginas (vazio = todas)"
+        description: "Teste: ler só N jogos de cada fonte (vazio = todos)"
         default: ""
       salvar:
         description: "Salvar no repositório e publicar?"
@@ -37,6 +38,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - name: Ler o Coelho News
+        continue-on-error: true
         env:
           LIMITE: ${{ github.event.inputs.limite || '' }}
         run: |
@@ -44,6 +46,16 @@ jobs:
             python scripts/importar_coelho.py --limite "$LIMITE"
           else
             python scripts/importar_coelho.py
+          fi
+      - name: Ler a Dublagem Wiki
+        continue-on-error: true
+        env:
+          LIMITE: ${{ github.event.inputs.limite || '' }}
+        run: |
+          if [ -n "$LIMITE" ]; then
+            python scripts/importar_dublagem_wiki.py --limite "$LIMITE"
+          else
+            python scripts/importar_dublagem_wiki.py
           fi
       - name: Conferir os dados
         run: python scripts/validar.py
@@ -58,8 +70,8 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dados/oficiais/coelhonews.json
-          git commit -m "Atualiza jogos de Switch com português (Coelho News)"
+          git add dados/oficiais
+          git commit -m "Atualiza listas oficiais (Coelho News e Dublagem Wiki)"
           git pull --rebase
           git push
           echo "mudou=true" >> "$GITHUB_OUTPUT"

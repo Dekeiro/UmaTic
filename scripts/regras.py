@@ -362,6 +362,87 @@ def juntar_coelho(jogos, lista):
     return jogos, adicionadas, novos
 
 
+# ---------- Dublagens brasileiras da Dublagem Wiki ----------
+
+ARQUIVO_DUBLAGEM_WIKI = ARQUIVO_COELHO.parent / "dublagem_wiki.json"
+
+
+def carregar_dublagem_wiki():
+    """Lê dados/oficiais/dublagem_wiki.json (gerado por importar_dublagem_wiki.py), se existir."""
+    if not ARQUIVO_DUBLAGEM_WIKI.exists():
+        return None
+    with open(ARQUIVO_DUBLAGEM_WIKI, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def juntar_dublagem_wiki(jogos, lista):
+    """Junta as dublagens oficiais brasileiras registradas na Dublagem Wiki.
+
+    - O jogo é ligado pelo título ou por um nome alternativo; senão vira um jogo novo.
+    - Plataformas que já têm dublagem oficial cadastrada ficam de fora. No PC, a
+      Steam manda: se o jogo já tem a tradução oficial da Steam, a wiki não muda nada.
+    - Entra como não verificada (só dublagem), com observação.
+    Devolve (lista nova, dublagens adicionadas, jogos novos).
+    """
+    jogos = [copy.deepcopy(j) for j in jogos]
+    if not lista:
+        return jogos, 0, 0
+    por_nome, ids_usados = {}, set()
+
+    def registrar(j):
+        ids_usados.add(j["id"])
+        for n in [j["titulo"], *(j.get("nomes_alternativos") or [])]:
+            por_nome.setdefault(normalizar_nome(n), j)
+
+    for j in jogos:
+        registrar(j)
+
+    adicionadas = novos = 0
+    for item in lista.get("jogos", []):
+        plats = [p for p in item.get("plataformas") or [] if p in PLATAFORMAS]
+        if not plats:
+            continue
+        alvo = None
+        for n in [item["titulo"], *(item.get("nomes_alternativos") or [])]:
+            alvo = por_nome.get(normalizar_nome(n))
+            if alvo:
+                break
+        if alvo is None:
+            jid = criar_id(item["titulo"])
+            if jid in ids_usados:
+                jid = f"{jid}-{item['ano']}" if item.get("ano") else f"{jid}-dublado"
+            alvo = {"id": jid, "titulo": item["titulo"], "ano": item.get("ano"),
+                    "nomes_alternativos": list(item.get("nomes_alternativos") or []),
+                    "ids": {}, "traducoes": []}
+            jogos.append(alvo)
+            registrar(alvo)
+            novos += 1
+        oficiais = [t for t in alvo["traducoes"] if t.get("tipo") == "oficial"]
+        faltam = []
+        for p in plats:
+            if any(p in (t.get("plataformas") or []) and "dublagem" in (t.get("componentes") or []) for t in oficiais):
+                continue
+            if p == "pc" and any(t.get("fonte") == "steam" for t in oficiais):
+                continue
+            faltam.append(p)
+        if not faltam:
+            continue
+        estudio = f", estúdio {item['estudio']}" if item.get("estudio") else ""
+        alvo["traducoes"].append({
+            "tipo": "oficial",
+            "componentes": ["dublagem"],
+            "plataformas": faltam,
+            "estagio": "completa",
+            "status": "lancada",
+            "link": item.get("link"),
+            "fonte": "dublagem.fandom.com",
+            "observacoes": (f"Dublagem brasileira registrada na Dublagem Wiki{estudio}. A wiki lista as "
+                            "plataformas do jogo, não de cada versão dublada; confira antes."),
+        })
+        adicionadas += 1
+    return jogos, adicionadas, novos
+
+
 # ---------- Traduções de fã coletadas de sites ----------
 
 # Ordem de preferência quando a mesma tradução aparece em mais de um site:

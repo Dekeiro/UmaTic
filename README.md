@@ -94,6 +94,10 @@ Todo arquivo da API que é um objeto (info.json, jogos/{id}.json e steam/{appid}
 
 Toda sexta, a UmaTic lê o catálogo do [Coelho News](https://coelhonews.com/jogos) e importa os jogos de Switch e Switch 2 já lançados marcados com "Idioma Português: Sim". O site não diz se o português é do Brasil ou de Portugal nem se tem dublagem, então essas traduções entram como **não verificadas**, só com texto e com uma observação. A eShop da Nintendo não é lida automaticamente: o robots.txt dela exige autorização por escrito para coleta de dados.
 
+## Dublagens brasileiras (Dublagem Wiki)
+
+Também toda sexta, a UmaTic lê pela API pública as categorias "Jogos para <plataforma>" da [Dublagem Wiki](https://dublagem.fandom.com/) e registra a dublagem oficial brasileira de cada jogo, com o estúdio. A wiki lista as plataformas do jogo, e não de cada versão dublada, então essas dublagens entram como **não verificadas**. No PC, quando o jogo já está na Steam, vale o que a Steam diz. Jogos para celular ficam de fora, porque a wiki não diz se é Android ou iOS. O conteúdo da wiki é CC BY-SA, e cada dublagem aponta para a página dela.
+
 ## Traduções de fã coletadas automaticamente
 
 Toda quinta-feira, o GitHub Actions lê os sites brasileiros de tradução abaixo e junta as traduções e dublagens de fã ao catálogo (`dados/fas/coletados.json`):
