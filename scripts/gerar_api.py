@@ -120,7 +120,10 @@ def main():
         "gerado_em": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     })
 
-    shutil.copy(RAIZ / "docs" / "index.html", saida / "index.html")
+    # A página de busca (app no navegador) e os arquivos dela.
+    for arquivo in (RAIZ / "docs").iterdir():
+        if arquivo.is_file():
+            shutil.copy(arquivo, saida / arquivo.name)
     (saida / ".nojekyll").touch()
 
     print(f"API gerada em {saida}: {len(jogos)} jogo(s).")

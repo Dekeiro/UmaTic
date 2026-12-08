@@ -14,6 +14,10 @@ Você não precisa instalar nada: o UmaTic funciona como um catálogo que outros
 
 O UmaTic **não hospeda arquivos**. Ele guarda só as informações de cada tradução e o link para a página oficial dela, para que o download sempre aconteça na página da equipe que fez o trabalho.
 
+## Busca no navegador
+
+Quem não é desenvolvedor pode buscar direto em https://dekeiro.github.io/UmaTic/ . A página só lê a API: não tem servidor, login nem formulário. No celular, dá para instalar como app pelo menu do navegador ("Adicionar à tela inicial").
+
 ## Como usar a API
 
 Endereço base: `https://dekeiro.github.io/UmaTic/v1/`

@@ -3,23 +3,361 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UmaTic — API de traduções PT-BR de jogos</title>
+<title>UmaTic — traduções PT-BR de jogos</title>
+<meta name="description" content="Busque traduções e dublagens PT-BR de jogos, oficiais e de fãs.">
+<meta name="theme-color" content="#14532d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-192.png">
 <style>
-  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
-  code { background: #f2f2f2; padding: 0.1rem 0.3rem; border-radius: 4px; }
-  @media (prefers-color-scheme: dark) { body { background: #111; color: #ddd; } code { background: #222; } a { color: #8ab4f8; } }
+  :root {
+    --fundo: #f6f7f5; --cartao: #ffffff; --texto: #1c1f1d; --suave: #5d665f; --borda: #dfe3df;
+    --verde: #14532d; --verde-claro: #e3efe6; --ambar: #8a5a00; --ambar-claro: #fbf1d9;
+    --azul: #1d4e89; --azul-claro: #e2ebf6; --link: #1d4e89;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fundo: #121513; --cartao: #1b1f1c; --texto: #e6e9e6; --suave: #9aa39c; --borda: #2c322e;
+      --verde: #7fc89a; --verde-claro: #1f3326; --ambar: #f0c46a; --ambar-claro: #342a14;
+      --azul: #8fb6e8; --azul-claro: #1d2a3a; --link: #8fb6e8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--fundo); color: var(--texto); line-height: 1.5; }
+  a { color: var(--link); }
+  main { max-width: 720px; margin: 0 auto; padding: 1rem 1rem 4rem; }
+  header { padding: 1.5rem 0 1rem; }
+  header h1 { margin: 0; font-size: 1.5rem; letter-spacing: -0.01em; }
+  header h1 a { color: inherit; text-decoration: none; }
+  header p { margin: 0.25rem 0 0; color: var(--suave); }
+  .busca { position: sticky; top: 0; background: var(--fundo); padding: 0.5rem 0 0.75rem; z-index: 2; }
+  input[type=search], select { width: 100%; font: inherit; font-size: 1.05rem; padding: 0.7rem 0.9rem; border: 1px solid var(--borda); border-radius: 10px; background: var(--cartao); color: var(--texto); }
+  input[type=search]:focus, select:focus { outline: 2px solid var(--verde); outline-offset: 1px; }
+  .filtros { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; align-items: center; }
+  .filtros select { width: auto; font-size: 0.9rem; padding: 0.35rem 0.6rem; border-radius: 999px; }
+  .chip { font: inherit; font-size: 0.9rem; padding: 0.35rem 0.8rem; border-radius: 999px; border: 1px solid var(--borda); background: var(--cartao); color: var(--texto); cursor: pointer; }
+  .chip[aria-pressed=true] { background: var(--verde); border-color: var(--verde); color: var(--fundo); }
+  .contagem { color: var(--suave); font-size: 0.9rem; margin: 0.25rem 0 0.75rem; }
+  ul.lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+  .item a { display: block; padding: 0.75rem 0.9rem; background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; color: inherit; text-decoration: none; }
+  .item a:hover, .item a:focus { border-color: var(--verde); }
+  .titulo { font-weight: 600; }
+  .ano { color: var(--suave); font-weight: 400; }
+  .selos { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.35rem; }
+  .selo { font-size: 0.78rem; padding: 0.1rem 0.5rem; border-radius: 999px; white-space: nowrap; }
+  .oficial { background: var(--azul-claro); color: var(--azul); }
+  .fa { background: var(--verde-claro); color: var(--verde); }
+  .aviso { background: var(--ambar-claro); color: var(--ambar); }
+  .plat { background: transparent; color: var(--suave); border: 1px solid var(--borda); }
+  .voltar { display: inline-block; margin: 0.5rem 0 1rem; }
+  .jogo h2 { margin: 0; font-size: 1.4rem; }
+  .jogo .sub { color: var(--suave); margin: 0.2rem 0 1rem; }
+  .trad { background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; padding: 0.9rem; margin-bottom: 0.6rem; }
+  .trad h3 { margin: 0 0 0.3rem; font-size: 1.05rem; }
+  .trad dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.15rem 0.8rem; margin: 0.6rem 0 0; font-size: 0.92rem; }
+  .trad dt { color: var(--suave); }
+  .trad dd { margin: 0; overflow-wrap: anywhere; }
+  .obs { font-size: 0.9rem; color: var(--suave); margin: 0.6rem 0 0; overflow-wrap: anywhere; }
+  .botao { display: inline-block; margin-top: 0.7rem; padding: 0.45rem 0.9rem; border-radius: 8px; background: var(--verde); color: var(--fundo); text-decoration: none; font-weight: 600; }
+  .vazio, .erro { color: var(--suave); padding: 1rem 0; }
+  footer { max-width: 720px; margin: 0 auto; padding: 1.5rem 1rem 3rem; color: var(--suave); font-size: 0.88rem; border-top: 1px solid var(--borda); }
+  footer code { font-size: 0.85rem; }
+  .mais { margin-top: 0.8rem; }
 </style>
 </head>
 <body>
-  <h1>Versão brasileira: UmaTic</h1>
-  <p>API aberta de catálogo de traduções PT-BR de jogos, oficiais e de fãs.</p>
-  <p><strong>Prova de conceito:</strong> projeto de uma pessoa que não é desenvolvedora. Os dados ainda são poucos e o formato pode mudar. Todo o código foi feito pelo Claude, a IA da Anthropic.</p>
-  <ul>
-    <li>Lista de jogos: <a href="v1/jogos.json"><code>v1/jogos.json</code></a></li>
-    <li>Um jogo: <code>v1/jogos/{id}.json</code></li>
-    <li>Pelo ID da Steam: <code>v1/steam/{appid}.json</code></li>
-    <li>Informações: <a href="v1/info.json"><code>v1/info.json</code></a></li>
-  </ul>
-  <p>Documentação e como contribuir: <a href="https://github.com/Dekeiro/UmaTic">github.com/Dekeiro/UmaTic</a></p>
+<main>
+  <header>
+    <h1><a href="#">Versão brasileira: UmaTic</a></h1>
+    <p>Traduções e dublagens PT-BR de jogos, oficiais e de fãs.</p>
+  </header>
+
+  <section id="tela-busca">
+    <div class="busca">
+      <input id="q" type="search" placeholder="Buscar jogo… (ex.: Skyrim, Chrono Trigger)" autocomplete="off" aria-label="Buscar jogo">
+      <div class="filtros">
+        <button class="chip" data-filtro="dublagem" aria-pressed="false">Com dublagem</button>
+        <button class="chip" data-filtro="oficial" aria-pressed="false">Oficial</button>
+        <button class="chip" data-filtro="fa" aria-pressed="false">De fã</button>
+        <select id="plataforma" aria-label="Plataforma"><option value="">Todas as plataformas</option></select>
+      </div>
+    </div>
+    <p class="contagem" id="contagem">Carregando o catálogo…</p>
+    <ul class="lista" id="resultados"></ul>
+    <button class="chip mais" id="mais" hidden>Mostrar mais</button>
+  </section>
+
+  <section id="tela-jogo" class="jogo" hidden></section>
+</main>
+
+<footer>
+  <p><strong>Prova de conceito</strong> feita por uma pessoa que não é desenvolvedora; todo o código foi feito pelo Claude, a IA da Anthropic. Os dados são coletados de lojas e sites de tradução e podem ter erros.</p>
+  <p>É de uma equipe de tradução e quer corrigir, tirar o link ou mudar o crédito? <a href="https://github.com/Dekeiro/UmaTic/issues/new/choose" rel="noopener">Abra um pedido no GitHub</a>.</p>
+  <p>Para desenvolvedores, a API está em <code>v1/</code>: <a href="v1/jogos.json">jogos.json</a>, <code>v1/jogos/{id}.json</code>, <code>v1/steam/{appid}.json</code>, <a href="v1/info.json">info.json</a>. Documentação: <a href="https://github.com/Dekeiro/UmaTic" rel="noopener">github.com/Dekeiro/UmaTic</a>.</p>
+</footer>
+
+<script>
+"use strict";
+// Todos os textos vêm de sites de terceiros: nunca usar innerHTML com dados.
+
+const PLATAFORMAS = {
+  pc: "PC", ps1: "PS1", ps2: "PS2", ps3: "PS3", ps4: "PS4", ps5: "PS5", psp: "PSP", psvita: "PS Vita",
+  xbox: "Xbox", xbox360: "Xbox 360", switch: "Switch", switch2: "Switch 2", wii: "Wii", wiiu: "Wii U",
+  gamecube: "GameCube", n64: "Nintendo 64", nes: "NES", snes: "Super Nintendo", gb: "Game Boy",
+  gbc: "Game Boy Color", gba: "Game Boy Advance", nds: "Nintendo DS", "3ds": "3DS",
+  mastersystem: "Master System", megadrive: "Mega Drive", segacd: "Sega CD", "32x": "32X",
+  saturn: "Saturn", dreamcast: "Dreamcast", sg1000: "SG-1000", gamegear: "Game Gear",
+  pcengine: "PC Engine", neogeo: "Neo Geo", "3do": "3DO", colecovision: "ColecoVision",
+  msx: "MSX", arcade: "Arcade", android: "Android", ios: "iOS",
+};
+const COMPONENTES = { texto: "texto", legendas: "legendas", dublagem: "dublagem", texturas: "texturas" };
+const ESTAGIOS = { completa: "completa", parcial: "parcial", beta: "beta", alpha: "alpha" };
+const STATUS = { lancada: "lançada", descontinuada: "descontinuada", "sem-link-a-pedido": "sem link, a pedido da equipe" };
+const POR_PAGINA = 50;
+
+const $ = (id) => document.getElementById(id);
+let catalogo = null;
+let mostrando = POR_PAGINA;
+const filtros = { dublagem: false, oficial: false, fa: false };
+
+function el(tag, props = {}, ...filhos) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) {
+    if (k === "class") e.className = v; else if (k === "text") e.textContent = v; else e.setAttribute(k, v);
+  }
+  for (const f of filhos) if (f != null) e.append(f);
+  return e;
+}
+
+function normalizar(s) {
+  return (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
+    .replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+function nomePlataforma(p) { return PLATAFORMAS[p] || p; }
+
+function linkSeguro(url) {
+  try { const u = new URL(url); return (u.protocol === "https:" || u.protocol === "http:") ? u.href : null; }
+  catch { return null; }
+}
+
+function linkExterno(url, texto) {
+  const href = linkSeguro(url);
+  if (!href) return document.createTextNode(texto || url);
+  return el("a", { href, target: "_blank", rel: "noopener noreferrer nofollow", text: texto || url });
+}
+
+// Texto com URLs viram links clicáveis (só http/https), sem HTML.
+function textoComLinks(texto) {
+  const frag = document.createDocumentFragment();
+  const partes = (texto || "").split(/(https?:\/\/[^\s]+)/g);
+  for (const p of partes) {
+    if (/^https?:\/\//.test(p)) frag.append(linkExterno(p)); else if (p) frag.append(p);
+  }
+  return frag;
+}
+
+function selosResumo(r) {
+  const selos = [];
+  const of = Object.keys(COMPONENTES).filter((c) => r.oficial && r.oficial[c]);
+  const fa = Object.keys(COMPONENTES).filter((c) => r.fa && r.fa[c]);
+  if (of.length) selos.push(el("span", { class: "selo oficial", text: "Oficial: " + of.join(", ") }));
+  if (fa.length) selos.push(el("span", { class: "selo fa", text: "Fã: " + fa.join(", ") }));
+  for (const p of r.plataformas || []) selos.push(el("span", { class: "selo plat", text: nomePlataforma(p) }));
+  return el("div", { class: "selos" }, ...selos);
+}
+
+// ---------- busca ----------
+
+async function carregar() {
+  try {
+    const resp = await fetch("v1/jogos.json");
+    if (!resp.ok) throw new Error(resp.status);
+    const jogos = await resp.json();
+    catalogo = jogos.map((j) => ({
+      ...j,
+      _busca: normalizar([j.titulo, ...(j.nomes_alternativos || [])].join(" | ")),
+      _titulo: normalizar(j.titulo),
+    }));
+    const plats = new Set();
+    for (const j of catalogo) for (const p of (j.resumo && j.resumo.plataformas) || []) plats.add(p);
+    const sel = $("plataforma");
+    [...plats].sort((a, b) => nomePlataforma(a).localeCompare(nomePlataforma(b), "pt-BR"))
+      .forEach((p) => sel.append(el("option", { value: p, text: nomePlataforma(p) })));
+    rota();
+  } catch (e) {
+    $("contagem").textContent = "Não foi possível carregar o catálogo. Verifique a conexão e recarregue a página.";
+  }
+}
+
+function buscar() {
+  const q = normalizar($("q").value);
+  const plat = $("plataforma").value;
+  const termos = q ? q.split(" ") : [];
+  const achados = [];
+  for (const j of catalogo) {
+    const r = j.resumo || {};
+    if (termos.length && !termos.every((t) => j._busca.includes(t))) continue;
+    if (plat && !(r.plataformas || []).includes(plat)) continue;
+    const temOf = r.oficial && Object.values(r.oficial).some(Boolean);
+    const temFa = r.fa && Object.values(r.fa).some(Boolean);
+    if (filtros.oficial && !temOf) continue;
+    if (filtros.fa && !temFa) continue;
+    if (filtros.dublagem) {
+      const dub = (!filtros.fa && r.oficial && r.oficial.dublagem) || (!filtros.oficial && r.fa && r.fa.dublagem)
+        || (filtros.oficial && filtros.fa && ((r.oficial && r.oficial.dublagem) || (r.fa && r.fa.dublagem)));
+      if (!dub) continue;
+    }
+    let peso = 3;
+    if (q) {
+      if (j._titulo === q) peso = 0;
+      else if (j._titulo.startsWith(q)) peso = 1;
+      else if (j._busca.includes(q)) peso = 2;
+    }
+    achados.push([peso, j]);
+  }
+  achados.sort((a, b) => a[0] - b[0] || a[1].titulo.localeCompare(b[1].titulo, "pt-BR"));
+  return achados.map((a) => a[1]);
+}
+
+function mostrarResultados() {
+  if (!catalogo) return;
+  const lista = $("resultados");
+  const achados = buscar();
+  const temFiltro = $("q").value.trim() || $("plataforma").value || Object.values(filtros).some(Boolean);
+  lista.replaceChildren();
+  if (!temFiltro) {
+    $("contagem").textContent = `${catalogo.length.toLocaleString("pt-BR")} jogos no catálogo. Digite o nome de um jogo ou use os filtros.`;
+    $("mais").hidden = true;
+    return;
+  }
+  $("contagem").textContent = achados.length
+    ? `${achados.length.toLocaleString("pt-BR")} jogo(s) encontrado(s).`
+    : "Nenhum jogo encontrado. Tente outro nome ou o nome em inglês.";
+  for (const j of achados.slice(0, mostrando)) {
+    const titulo = el("div", { class: "titulo" }, j.titulo, j.ano ? el("span", { class: "ano", text: ` (${j.ano})` }) : null);
+    lista.append(el("li", { class: "item" }, el("a", { href: "#/jogo/" + encodeURIComponent(j.id) }, titulo, selosResumo(j.resumo || {}))));
+  }
+  $("mais").hidden = achados.length <= mostrando;
+}
+
+let espera = null;
+$("q").addEventListener("input", () => {
+  clearTimeout(espera);
+  espera = setTimeout(() => { mostrando = POR_PAGINA; guardarBusca(); mostrarResultados(); }, 120);
+});
+$("plataforma").addEventListener("change", () => { mostrando = POR_PAGINA; guardarBusca(); mostrarResultados(); });
+document.querySelectorAll(".chip[data-filtro]").forEach((b) => b.addEventListener("click", () => {
+  const f = b.dataset.filtro;
+  filtros[f] = !filtros[f];
+  b.setAttribute("aria-pressed", String(filtros[f]));
+  mostrando = POR_PAGINA; guardarBusca(); mostrarResultados();
+}));
+$("mais").addEventListener("click", () => { mostrando += POR_PAGINA; mostrarResultados(); });
+
+// A busca fica no endereço (#?q=...), para dar para compartilhar e voltar.
+function guardarBusca() {
+  const p = new URLSearchParams();
+  if ($("q").value.trim()) p.set("q", $("q").value.trim());
+  if ($("plataforma").value) p.set("plataforma", $("plataforma").value);
+  for (const [k, v] of Object.entries(filtros)) if (v) p.set(k, "1");
+  const hash = p.toString() ? "#?" + p : "#";
+  history.replaceState(null, "", hash === "#" ? location.pathname : hash);
+}
+
+function lerBusca(params) {
+  $("q").value = params.get("q") || "";
+  $("plataforma").value = params.get("plataforma") || "";
+  for (const k of Object.keys(filtros)) {
+    filtros[k] = params.get(k) === "1";
+    document.querySelector(`.chip[data-filtro="${k}"]`).setAttribute("aria-pressed", String(filtros[k]));
+  }
+}
+
+// ---------- página do jogo ----------
+
+function cartaoTraducao(t) {
+  const tipo = t.tipo === "oficial" ? "Oficial" : "De fã";
+  const comps = (t.componentes || []).map((c) => COMPONENTES[c] || c).join(", ");
+  const titulo = el("h3", {}, `${tipo}: ${comps || "tradução"}`);
+  const selos = [el("span", { class: "selo " + (t.tipo === "oficial" ? "oficial" : "fa"), text: tipo })];
+  for (const p of t.plataformas || []) selos.push(el("span", { class: "selo plat", text: nomePlataforma(p) }));
+  if (t.estagio && t.estagio !== "completa") selos.push(el("span", { class: "selo aviso", text: ESTAGIOS[t.estagio] || t.estagio }));
+  if (t.status && t.status !== "lancada") selos.push(el("span", { class: "selo aviso", text: STATUS[t.status] || t.status }));
+  if (/intelig[eê]ncia artificial/i.test(t.observacoes || "")) selos.push(el("span", { class: "selo aviso", text: "usa IA" }));
+
+  const dl = el("dl");
+  const linha = (rotulo, valor) => { if (valor) dl.append(el("dt", { text: rotulo }), el("dd", {}, valor)); };
+  linha("Equipe", t.equipe);
+  linha("Versão", t.versao);
+  linha("Versão do jogo", t.versao_jogo);
+  linha("Baseada em", t.baseada_em);
+  linha("Lançamento", t.lancamento ? t.lancamento.split("-").reverse().join("/") : null);
+  linha("Fonte", t.fonte);
+  linha("Conferida", t.verificado ? "sim, no site do grupo" : null);
+
+  const cartao = el("article", { class: "trad" }, titulo, el("div", { class: "selos" }, ...selos), dl);
+  if (t.observacoes) cartao.append(el("p", { class: "obs" }, textoComLinks(t.observacoes)));
+  const href = t.link && linkSeguro(t.link);
+  if (href) {
+    cartao.append(el("a", { class: "botao", href, target: "_blank", rel: "noopener noreferrer nofollow", text: "Abrir página da tradução" }));
+  }
+  return cartao;
+}
+
+async function mostrarJogo(id) {
+  const tela = $("tela-jogo");
+  tela.replaceChildren(el("a", { class: "voltar", href: "#", text: "← Voltar à busca" }), el("p", { class: "vazio", text: "Carregando…" }));
+  try {
+    const resp = await fetch("v1/jogos/" + encodeURIComponent(id) + ".json");
+    if (!resp.ok) throw new Error(resp.status);
+    const j = await resp.json();
+    document.title = `${j.titulo} — UmaTic`;
+    const voltar = el("a", { class: "voltar", href: "#", text: "← Voltar à busca" });
+    voltar.addEventListener("click", (e) => { if (history.length > 1 && sessionStorage.getItem("veioDaBusca")) { e.preventDefault(); history.back(); } });
+    const sub = [];
+    if (j.ano) sub.push(String(j.ano));
+    if (j.nomes_alternativos && j.nomes_alternativos.length) sub.push("também conhecido como " + j.nomes_alternativos.join(", "));
+    const partes = [voltar, el("h2", { text: j.titulo }), el("p", { class: "sub", text: sub.join(" · ") })];
+    if (j.ids && j.ids.steam) {
+      partes.push(el("p", {}, linkExterno(`https://store.steampowered.com/app/${Number(j.ids.steam)}/`, "Ver na Steam")));
+    }
+    const ordem = (t) => (t.tipo === "oficial" ? 0 : 1);
+    const trads = [...(j.traducoes || [])].sort((a, b) => ordem(a) - ordem(b));
+    if (!trads.length) partes.push(el("p", { class: "vazio", text: "Nenhuma tradução cadastrada." }));
+    for (const t of trads) partes.push(cartaoTraducao(t));
+    tela.replaceChildren(...partes);
+    window.scrollTo(0, 0);
+  } catch (e) {
+    tela.replaceChildren(el("a", { class: "voltar", href: "#", text: "← Voltar à busca" }), el("p", { class: "erro", text: "Não foi possível abrir este jogo." }));
+  }
+}
+
+// ---------- navegação ----------
+
+function rota() {
+  const h = location.hash;
+  const m = h.match(/^#\/jogo\/(.+)$/);
+  if (m) {
+    $("tela-busca").hidden = true; $("tela-jogo").hidden = false;
+    mostrarJogo(decodeURIComponent(m[1]));
+  } else {
+    sessionStorage.removeItem("veioDaBusca");
+    document.title = "UmaTic — traduções PT-BR de jogos";
+    $("tela-jogo").hidden = true; $("tela-busca").hidden = false;
+    lerBusca(new URLSearchParams(h.startsWith("#?") ? h.slice(2) : ""));
+    mostrarResultados();
+  }
+}
+document.addEventListener("click", (e) => {
+  const a = e.target.closest(".item a");
+  if (a) sessionStorage.setItem("veioDaBusca", "1");
+});
+window.addEventListener("hashchange", () => { if (catalogo) rota(); });
+
+carregar();
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
 </body>
 </html>
