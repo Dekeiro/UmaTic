@@ -15,6 +15,7 @@ acrescentam o que falta.
 
 import copy
 import json
+import re
 from pathlib import Path
 
 from regras import PLATAFORMAS, criar_id, normalizar_nome
@@ -39,13 +40,26 @@ def carregar_listas():
     return listas
 
 
-def juntar_listas(jogos, listas):
+RE_IA = re.compile(r"(?i)intelig[êe]ncia artificial")
+
+
+def _usa_ia(traducao):
+    return bool(RE_IA.search(traducao.get("observacoes") or ""))
+
+
+def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
     """Junta as listas manuais.
 
     - O jogo é ligado pelo id da Steam, pelo título ou por um nome alternativo.
       Se não achar, vira um jogo novo, mas só quando a lista diz a plataforma.
     - Dublagem oficial: plataformas que já têm dublagem oficial ficam de fora.
-    - Dublagem da comunidade: entra se o mesmo link ainda não está cadastrado.
+    - No PC, a Steam manda: se o jogo já tem a tradução oficial da Steam, nenhuma
+      lista acrescenta dublagem oficial no PC.
+    - Dublagem da comunidade: entra se o mesmo link ainda não está cadastrado e se o
+      jogo não tem outra dublagem de fã do mesmo tipo (com IA ou sem IA) na mesma
+      plataforma, porque a lista não diz a equipe e seria a mesma dublagem repetida.
+      Por isso as de fã entram depois da coleta de fãs (gerar_api chama duas vezes).
+    - tipos: quais tipos de tradução desta vez ("oficial", "fa").
     - Lista sem plataforma (Dubbing Database): só completa jogos que já existem,
       nas plataformas onde o jogo já tem tradução oficial sem dublagem.
     Devolve (lista nova, {fonte: (adicionadas, jogos novos)}).
@@ -69,6 +83,8 @@ def juntar_listas(jogos, listas):
         fonte = lista["fonte"]
         adicionadas = novos = 0
         for item in lista.get("jogos", []):
+            if item["tipo"] not in tipos:
+                continue
             steam = (item.get("ids") or {}).get("steam")
             alvo = por_steam.get(int(steam)) if steam else None
             if alvo is None:
@@ -98,14 +114,20 @@ def juntar_listas(jogos, listas):
             if item["tipo"] == "fa":
                 if any(t.get("link") == item.get("link") for t in existentes):
                     continue
-                faltam = plats
+                ia = _usa_ia(item)
+                faltam = [p for p in plats
+                          if not any(t.get("tipo") == "fa" and "dublagem" in (t.get("componentes") or [])
+                                     and p in (t.get("plataformas") or []) and _usa_ia(t) == ia
+                                     for t in existentes)]
             else:
                 oficiais = [t for t in existentes if t.get("tipo") == "oficial"]
                 if sem_plataforma:
                     plats = sorted({p for t in oficiais for p in t.get("plataformas") or []})
+                steam_no_pc = any(t.get("fonte") == "steam" for t in oficiais)
                 faltam = [p for p in plats
-                          if not any(p in (t.get("plataformas") or []) and "dublagem" in (t.get("componentes") or [])
-                                     for t in oficiais)]
+                          if not (p == "pc" and steam_no_pc)
+                          and not any(p in (t.get("plataformas") or []) and "dublagem" in (t.get("componentes") or [])
+                                      for t in oficiais)]
             if not faltam:
                 continue
 
@@ -127,5 +149,6 @@ def juntar_listas(jogos, listas):
                 "observacoes": obs or None,
             })
             adicionadas += 1
-        contagem[fonte] = (adicionadas, novos)
+        if adicionadas or novos:
+            contagem[fonte] = (adicionadas, novos)
     return jogos, contagem
