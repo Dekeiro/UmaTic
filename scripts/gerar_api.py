@@ -128,6 +128,11 @@ def main():
         "nome": "UmaTic",
         "versao_api": VERSAO_API,
         "status": "beta",
+        "licenca": {
+            "dados": "CC-BY-SA-4.0",
+            "codigo": "GPL-3.0-or-later",
+            "credito": "Dados da UmaTic - https://github.com/Dekeiro/UmaTic",
+        },
         "aviso": ("Beta: os dados vêm de lojas, wikis, fóruns e sites de tradução e podem ter "
                   "jogos repetidos, plataformas erradas ou traduções que faltam. Traduções com "
                   "verificado = false ainda não foram conferidas."),

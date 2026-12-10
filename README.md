@@ -155,3 +155,11 @@ Traduções que chegaram a ser lançadas ao público, mesmo em beta, continuam n
 ## Como contribuir
 
 Veja [CONTRIBUTING.md](CONTRIBUTING.md). O jeito mais fácil é abrir uma [Issue com o formulário "Enviar tradução"](../../issues/new/choose).
+
+## Licença
+
+- **Dados** (`dados/` e a API em `v1/`): [CC BY-SA 4.0](LICENSE-DADOS.md). Pode usar, inclusive em projetos comerciais, dando crédito ("Dados da UmaTic — https://github.com/Dekeiro/UmaTic") e liberando cópias ou versões modificadas dos dados com a mesma licença.
+- **Código** (`scripts/`, a página de busca e os workflows): [GPL-3.0 ou posterior](LICENSE). Quem distribuir uma versão modificada tem que abrir o código dela também.
+
+Copyright (C) 2026 Dekeiro.
+
