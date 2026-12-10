@@ -11,6 +11,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from listas import carregar_listas, juntar_listas
 from regras import carregar_coelho, carregar_dublagem_wiki, juntar_dublagem_wiki, carregar_fas, carregar_importados, juntar_coelho, carregar_jogos, juntar_fas, juntar_importados, texto_data
 
 VERSAO_API = "v1"
@@ -90,9 +91,17 @@ def main():
     todos, dub_add, dub_novos = juntar_dublagem_wiki(todos, carregar_dublagem_wiki())
     if dub_add:
         print(f"Dublagem Wiki: {dub_add} dublagem(ns) oficial(is), {dub_novos} jogo(s) novo(s).")
+    listas = carregar_listas()
+    todos, contagem = juntar_listas(todos, listas, tipos=("oficial",))
+    for fonte, (add, nov) in contagem.items():
+        print(f"{fonte}: {add} tradução(ões) oficial(is), {nov} jogo(s) novo(s).")
     todos, fas_add, fas_novos = juntar_fas(todos, carregar_fas())
     if fas_add:
         print(f"Fãs: {fas_add} tradução(ões) adicionadas, {fas_novos} jogo(s) novo(s).")
+    # As dublagens de fã das listas entram depois da coleta, para não repetir a mesma dublagem.
+    todos, contagem = juntar_listas(todos, listas, tipos=("fa",))
+    for fonte, (add, nov) in contagem.items():
+        print(f"{fonte}: {add} dublagem(ns) de fã, {nov} jogo(s) novo(s).")
 
     jogos = []
     for bruto in sorted(todos, key=lambda j: j["id"]):

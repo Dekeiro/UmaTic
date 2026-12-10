@@ -1,0 +1,167 @@
+"""Listas de dublagem coletadas à mão de sites que não dá para importar sozinho.
+
+Cada arquivo em dados/listas/ é uma fonte:
+  - dubdb.json         catálogo do DubDB (dubdb.com.br), jogos de PC: dublagens
+                       oficiais e da comunidade (fan dubs e mods com IA)
+  - dubdb_fandom.json  dublagens brasileiras da The Dubbing Database (dubdb.fandom.com)
+  - outerspace.json    listas de jogos dublados do fórum OuterSpace
+                       (Xbox 360, PS3, PS4, Wii e Wii U)
+  - mypst.json         listas de jogos em PT-BR (áudio e legendas) do fórum myPSt
+                       (PS3, PS Vita e PS4)
+
+Formato de cada jogo da lista: titulo, nomes_alternativos, ano, ids, e os campos
+de uma tradução (tipo, componentes, plataformas, estagio, link, observacoes).
+Os dados entram como não verificados e nunca mudam o que já existe: só
+acrescentam o que falta.
+"""
+
+import copy
+import json
+import re
+from pathlib import Path
+
+from regras import PLATAFORMAS, criar_id, normalizar_nome
+
+PASTA_LISTAS = Path(__file__).resolve().parent.parent / "dados" / "listas"
+ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json"]
+NOTAS = {
+    "dubdb.com.br": "Registrada no catálogo do DubDB.",
+    "dubdb.fandom.com": "Dublagem brasileira registrada na The Dubbing Database.",
+    "forum.outerspace.com.br": "Listada como dublada no fórum OuterSpace.",
+    "forum.mypst.com.br": "",  # a observação de cada jogo já cita o fórum
+    "nerdmaldito.com": "Noticiada pelo blog Nerd Maldito.",
+}
+
+
+def carregar_listas():
+    """Lê os arquivos de dados/listas/ na ordem de ORDEM (os que existirem)."""
+    listas = []
+    for nome in ORDEM:
+        caminho = PASTA_LISTAS / nome
+        if caminho.exists():
+            with open(caminho, encoding="utf-8") as f:
+                listas.append(json.load(f))
+    return listas
+
+
+RE_IA = re.compile(r"(?i)intelig[êe]ncia artificial")
+
+
+def _usa_ia(traducao):
+    return bool(RE_IA.search(traducao.get("observacoes") or ""))
+
+
+def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
+    """Junta as listas manuais.
+
+    - O jogo é ligado pelo id da Steam, pelo título ou por um nome alternativo.
+      Se não achar, vira um jogo novo, mas só quando a lista diz a plataforma.
+    - Dublagem oficial: plataformas que já têm dublagem oficial ficam de fora.
+      Tradução oficial só com legendas/texto: plataformas que já têm qualquer
+      tradução oficial ficam de fora.
+    - No PC, a Steam manda: se o jogo já tem a tradução oficial da Steam, nenhuma
+      lista acrescenta dublagem oficial no PC.
+    - Dublagem da comunidade: entra se o mesmo link ainda não está cadastrado e se o
+      jogo não tem outra dublagem de fã do mesmo tipo (com IA ou sem IA) na mesma
+      plataforma, porque a lista não diz a equipe e seria a mesma dublagem repetida.
+      Por isso as de fã entram depois da coleta de fãs (gerar_api chama duas vezes).
+    - tipos: quais tipos de tradução desta vez ("oficial", "fa").
+    - Lista sem plataforma (Dubbing Database): só completa jogos que já existem,
+      nas plataformas onde o jogo já tem tradução oficial sem dublagem.
+    Devolve (lista nova, {fonte: (adicionadas, jogos novos)}).
+    """
+    jogos = [copy.deepcopy(j) for j in jogos]
+    por_nome, por_steam, ids_usados = {}, {}, set()
+
+    def registrar(j):
+        ids_usados.add(j["id"])
+        for n in [j["titulo"], *(j.get("nomes_alternativos") or [])]:
+            por_nome.setdefault(normalizar_nome(n), j)
+        steam = (j.get("ids") or {}).get("steam")
+        if steam:
+            por_steam.setdefault(int(steam), j)
+
+    for j in jogos:
+        registrar(j)
+
+    contagem = {}
+    for lista in listas:
+        fonte = lista["fonte"]
+        adicionadas = novos = 0
+        for item in lista.get("jogos", []):
+            if item["tipo"] not in tipos:
+                continue
+            steam = (item.get("ids") or {}).get("steam")
+            alvo = por_steam.get(int(steam)) if steam else None
+            if alvo is None:
+                for n in [item["titulo"], *(item.get("nomes_alternativos") or [])]:
+                    alvo = por_nome.get(normalizar_nome(n))
+                    if alvo:
+                        break
+            plats = [p for p in item.get("plataformas") or [] if p in PLATAFORMAS]
+            sem_plataforma = not plats
+
+            if alvo is None:
+                if sem_plataforma:
+                    continue
+                jid = criar_id(item["titulo"])
+                if jid in ids_usados:
+                    jid = f"{jid}-{plats[0]}"
+                if jid in ids_usados:
+                    continue
+                alvo = {"id": jid, "titulo": item["titulo"], "ano": None,
+                        "nomes_alternativos": list(item.get("nomes_alternativos") or []),
+                        "ids": dict(item.get("ids") or {}), "traducoes": []}
+                jogos.append(alvo)
+                registrar(alvo)
+                novos += 1
+
+            existentes = alvo["traducoes"]
+            if item["tipo"] == "fa":
+                if any(t.get("link") == item.get("link") for t in existentes):
+                    continue
+                ia = _usa_ia(item)
+                faltam = [p for p in plats
+                          if not any(t.get("tipo") == "fa" and "dublagem" in (t.get("componentes") or [])
+                                     and p in (t.get("plataformas") or []) and _usa_ia(t) == ia
+                                     for t in existentes)]
+            else:
+                oficiais = [t for t in existentes if t.get("tipo") == "oficial"]
+                if sem_plataforma:
+                    plats = sorted({p for t in oficiais for p in t.get("plataformas") or []})
+                steam_no_pc = any(t.get("fonte") == "steam" for t in oficiais)
+                dublada = "dublagem" in item["componentes"]
+                # Com dublagem: pula onde já há dublagem oficial. Só legendas/texto:
+                # pula onde já há qualquer tradução oficial.
+                faltam = [p for p in plats
+                          if not (p == "pc" and steam_no_pc)
+                          and not any(p in (t.get("plataformas") or [])
+                                      and (not dublada or "dublagem" in (t.get("componentes") or []))
+                                      for t in oficiais)]
+            if not faltam:
+                continue
+
+            obs = " ".join(x for x in [
+                NOTAS.get(fonte, ""),
+                f"Estúdio: {item['estudio']}." if item.get("estudio") else "",
+                item.get("observacoes") or "",
+                ("A fonte não informa a plataforma; plataformas tiradas das traduções oficiais já "
+                 "cadastradas. Confira antes." if sem_plataforma else ""),
+            ] if x)
+            nova = {
+                "tipo": item["tipo"],
+                "componentes": list(item["componentes"]),
+                "plataformas": faltam,
+                "estagio": item["estagio"],
+                "status": "lancada",
+                "link": item.get("link"),
+                "fonte": fonte,
+                "observacoes": obs or None,
+            }
+            if item.get("equipe"):
+                nova["equipe"] = item["equipe"]
+            existentes.append(nova)
+            adicionadas += 1
+        if adicionadas or novos:
+            contagem[fonte] = (adicionadas, novos)
+    return jogos, contagem
