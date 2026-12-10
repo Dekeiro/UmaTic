@@ -158,6 +158,10 @@ Traduções que chegaram a ser lançadas ao público, mesmo em beta, continuam n
 
 Veja [CONTRIBUTING.md](CONTRIBUTING.md). O jeito mais fácil é abrir uma [Issue com o formulário "Enviar tradução"](../../issues/new/choose).
 
+## Listas lidas à mão (dados/listas/)
+
+Algumas fontes foram lidas uma vez à mão, sem robô. As de sites que barram robôs (fórum OuterSpace, fórum myPSt e blog Nerd Maldito) ficam guardadas no repositório, mas **fora da API até o site autorizar**. Pedimos permissão a cada um; quem não quiser, a lista é apagada.
+
 ## Licença
 
 - **Dados** (`dados/` e a API em `v1/`): [CC BY-SA 4.0](LICENSE-DADOS.md). Pode usar, inclusive em projetos comerciais, dando crédito ("Dados da UmaTic — https://github.com/Dekeiro/UmaTic") e liberando cópias ou versões modificadas dos dados com a mesma licença.
