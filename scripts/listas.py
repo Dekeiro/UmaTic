@@ -23,12 +23,13 @@ from pathlib import Path
 from regras import PLATAFORMAS, criar_id, normalizar_nome
 
 PASTA_LISTAS = Path(__file__).resolve().parent.parent / "dados" / "listas"
-ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json"]
+ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json"]
 NOTAS = {
     "dubdb.com.br": "Registrada no catálogo do DubDB.",
     "dubdb.fandom.com": "Dublagem brasileira registrada na The Dubbing Database.",
     "forum.outerspace.com.br": "Listada como dublada no fórum OuterSpace.",
     "forum.mypst.com.br": "",  # a observação de cada jogo já cita o fórum
+    "nerdmaldito.com": "Noticiada pelo blog Nerd Maldito.",
 }
 
 
@@ -147,7 +148,7 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
                 ("A fonte não informa a plataforma; plataformas tiradas das traduções oficiais já "
                  "cadastradas. Confira antes." if sem_plataforma else ""),
             ] if x)
-            existentes.append({
+            nova = {
                 "tipo": item["tipo"],
                 "componentes": list(item["componentes"]),
                 "plataformas": faltam,
@@ -156,7 +157,10 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
                 "link": item.get("link"),
                 "fonte": fonte,
                 "observacoes": obs or None,
-            })
+            }
+            if item.get("equipe"):
+                nova["equipe"] = item["equipe"]
+            existentes.append(nova)
             adicionadas += 1
         if adicionadas or novos:
             contagem[fonte] = (adicionadas, novos)
