@@ -1,0 +1,47 @@
+name: Correção, remoção de link ou crédito
+description: Para equipes de tradução e para quem achou um erro em algum jogo
+title: "[Correção] "
+labels: ["correção"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar! Pedidos de equipes são atendidos sempre: se a sua equipe não quer o link no catálogo, a tradução fica listada só como registro histórico, **sem link**.
+
+        **Este formulário é público.** Não coloque e-mail, telefone, endereço, senhas ou outros dados pessoais.
+  - type: dropdown
+    id: pedido
+    attributes:
+      label: O que você quer
+      options:
+        - Corrigir um dado errado (plataforma, versão, data, tipo…)
+        - Tirar o link da nossa tradução
+        - Mudar ou acrescentar o crédito da equipe
+        - Juntar jogos repetidos
+        - Outro
+    validations:
+      required: true
+  - type: input
+    id: jogo
+    attributes:
+      label: Jogo
+      description: O nome ou o endereço da página do jogo na busca da UmaTic.
+      placeholder: "Ex.: https://dekeiro.github.io/UmaTic/#/jogo/batman-arkham-origins"
+    validations:
+      required: true
+  - type: input
+    id: equipe
+    attributes:
+      label: Equipe (se o pedido for de uma equipe)
+      placeholder: "Ex.: Tribo Gamer"
+  - type: textarea
+    id: detalhes
+    attributes:
+      label: O que está errado e como deveria ficar
+    validations:
+      required: true
+  - type: input
+    id: comprovacao
+    attributes:
+      label: Onde dá para conferir
+      description: Para pedidos de equipe, um link público da equipe (site, fórum ou rede social) que mostre que o pedido é dela ajuda a atender mais rápido.

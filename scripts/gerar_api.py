@@ -127,6 +127,10 @@ def main():
     escrever(api / "info.json", {
         "nome": "UmaTic",
         "versao_api": VERSAO_API,
+        "status": "beta",
+        "aviso": ("Beta: os dados vêm de lojas, wikis, fóruns e sites de tradução e podem ter "
+                  "jogos repetidos, plataformas erradas ou traduções que faltam. Traduções com "
+                  "verificado = false ainda não foram conferidas."),
         "total_jogos": len(jogos),
         "total_traducoes": sum(len(j["traducoes"]) for j in jogos),
         "gerado_em": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),

@@ -30,6 +30,8 @@
   header h1 { margin: 0; font-size: 1.5rem; letter-spacing: -0.01em; }
   header h1 a { color: inherit; text-decoration: none; }
   header p { margin: 0.25rem 0 0; color: var(--suave); }
+  .beta { font-size: 0.75rem; vertical-align: middle; padding: 0.15rem 0.5rem; border-radius: 999px; background: var(--ambar-claro); color: var(--ambar); font-weight: 600; letter-spacing: 0.02em; }
+  .aviso-beta { font-size: 0.88rem; }
   .busca { position: sticky; top: 0; background: var(--fundo); padding: 0.5rem 0 0.75rem; z-index: 2; }
   input[type=search], select { width: 100%; font: inherit; font-size: 1.05rem; padding: 0.7rem 0.9rem; border: 1px solid var(--borda); border-radius: 10px; background: var(--cartao); color: var(--texto); }
   input[type=search]:focus, select:focus { outline: 2px solid var(--verde); outline-offset: 1px; }
@@ -68,8 +70,9 @@
 <body>
 <main>
   <header>
-    <h1><a href="#">Versão brasileira: UmaTic</a></h1>
+    <h1><a href="#">Versão brasileira: UmaTic</a> <span class="beta">beta</span></h1>
     <p>Traduções e dublagens PT-BR de jogos, oficiais e de fãs.</p>
+    <p class="aviso-beta">Em teste: alguns jogos podem aparecer repetidos ou com dados errados. Achou algo? <a href="https://github.com/Dekeiro/UmaTic/issues/new?template=correcao.yml" rel="noopener">Avise aqui</a>.</p>
   </header>
 
   <section id="tela-busca">
@@ -92,7 +95,7 @@
 
 <footer>
   <p><strong>Prova de conceito</strong> feita por uma pessoa que não é desenvolvedora; todo o código foi feito pelo Claude, a IA da Anthropic. Os dados são coletados de lojas e sites de tradução e podem ter erros.</p>
-  <p>É de uma equipe de tradução e quer corrigir, tirar o link ou mudar o crédito? <a href="https://github.com/Dekeiro/UmaTic/issues/new/choose" rel="noopener">Abra um pedido no GitHub</a>.</p>
+  <p>É de uma equipe de tradução e quer corrigir, tirar o link ou mudar o crédito? <a href="https://github.com/Dekeiro/UmaTic/issues/new?template=correcao.yml" rel="noopener">Abra um pedido de correção</a> (precisa de uma conta gratuita no GitHub).</p>
   <p>Para desenvolvedores, a API está em <code>v1/</code>: <a href="v1/jogos.json">jogos.json</a>, <code>v1/jogos/{id}.json</code>, <code>v1/steam/{appid}.json</code>, <a href="v1/info.json">info.json</a>. Documentação: <a href="https://github.com/Dekeiro/UmaTic" rel="noopener">github.com/Dekeiro/UmaTic</a>.</p>
 </footer>
 

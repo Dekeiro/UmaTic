@@ -1,8 +1,10 @@
 # Versão brasileira: UmaTic
 
+> **Beta.** Os dados vêm de lojas, wikis, fóruns e sites de tradução e podem ter jogos repetidos ou dados errados. Achou um erro, ou é de uma equipe e quer corrigir, tirar o link ou mudar o crédito? [Abra um pedido de correção](https://github.com/Dekeiro/UmaTic/issues/new?template=correcao.yml).
+
 API aberta de catálogo de traduções PT-BR de jogos, oficiais e de fãs.
 
-> **Aviso:** este projeto é uma prova de conceito. Não sou desenvolvedor; o UmaTic nasceu como uma ideia para reunir as traduções brasileiras de jogos em um só lugar. Os dados ainda são poucos, o formato pode mudar e nada aqui deve ser tratado como versão final.
+> **Aviso:** este projeto é uma prova de conceito. Não sou desenvolvedor; o UmaTic nasceu como uma ideia para reunir as traduções brasileiras de jogos em um só lugar. O formato pode mudar e nada aqui deve ser tratado como versão final.
 >
 > Todo o código, a documentação e os dados iniciais foram feitos pelo Claude, a IA da Anthropic. A ideia, o nome e as decisões sobre como o projeto funciona são meus.
 
