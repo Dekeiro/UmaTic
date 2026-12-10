@@ -121,7 +121,6 @@ Toda quinta-feira, o GitHub Actions lê os sites brasileiros de tradução abaix
 | retro-jogos.com | API pública do WordPress (só as categorias de tradução) |
 | gamevicio.com | página única com as traduções antigas de PC do grupo |
 | tribogamer.com | lista de traduções e página de cada uma |
-| nerdmaldito.com | blog de notícias: feed do marcador "Jogo Dublado (PT-BR)"; só entram posts de jogos que a UmaTic já conhece, e o link leva à notícia |
 
 Ficam de fora enquanto recusarem acesso automático: jumpmanclubbrasil.com.br e triforce-heroes.com.br.
 
