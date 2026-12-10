@@ -158,9 +158,9 @@ Traduções que chegaram a ser lançadas ao público, mesmo em beta, continuam n
 
 Veja [CONTRIBUTING.md](CONTRIBUTING.md). O jeito mais fácil é abrir uma [Issue com o formulário "Enviar tradução"](../../issues/new/choose).
 
-## Listas lidas à mão (dados/listas/)
+## Fontes em consulta
 
-Algumas fontes foram lidas uma vez à mão, sem robô. As de sites que barram robôs (fórum OuterSpace, fórum myPSt e blog Nerd Maldito) ficam guardadas no repositório, mas **fora da API até o site autorizar**. Pedimos permissão a cada um; quem não quiser, a lista é apagada.
+Antes de divulgar a UmaTic, estou pedindo autorização a cada site e equipe de onde vêm os dados. **Enquanto isso, a API mostra só os jogos da Steam e os cadastrados à mão.** Os dados das outras fontes ficam guardados no repositório e cada site volta para a API quando autorizar; quem não quiser, os dados dele são apagados. A lista das fontes liberadas fica em `dados/fontes_liberadas.yaml`.
 
 ## Licença
 

@@ -1,0 +1,14 @@
+# Fontes de terceiros que podem aparecer na API.
+#
+# Enquanto as equipes e sites não forem consultados, só a Steam (API pública) fica
+# liberada. Quando um site autorizar, acrescente o domínio dele aqui; o domínio é o
+# mesmo que aparece no campo "fonte" das traduções.
+#
+# Domínios que esperam resposta:
+#   joao13traducoes.com, romhackers.org, centraldetraducoes.net.br, brgames.org,
+#   tribogamer.com, gamevicio.com, pkgtraducoes.com.br, hnnewgamesofficial.blogspot.com,
+#   retro-jogos.com, pstraduz.blogspot.com, romsportugues.com, jogostraduzidos.com,
+#   coelhonews.com, dublagem.fandom.com, romhacking.net.br, dubdb.com.br,
+#   dubdb.fandom.com, forum.outerspace.com.br, forum.mypst.com.br, nerdmaldito.com
+liberadas:
+  - steam

@@ -5,11 +5,13 @@ Padrão de saída: _site/
 """
 
 import json
-import shutil
 import re
+import shutil
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
+
+import yaml
 
 from listas import carregar_listas, juntar_listas
 from regras import carregar_coelho, carregar_dublagem_wiki, juntar_dublagem_wiki, carregar_fas, carregar_importados, juntar_coelho, carregar_jogos, juntar_fas, juntar_importados, texto_data
@@ -62,6 +64,43 @@ def resumo(jogo):
 ASSINATURA = "Dados da UmaTic - https://github.com/Dekeiro/UmaTic"
 
 
+ARQUIVO_LIBERADAS = RAIZ / "dados" / "fontes_liberadas.yaml"
+# Fontes de terceiros citadas em jogos feitos à mão que também esperam autorização.
+FONTES_EM_MANUAIS = ("romhacking.net.br", "romhackers.org")
+
+
+def fontes_liberadas():
+    """Domínios de terceiros que podem aparecer na API (dados/fontes_liberadas.yaml)."""
+    if not ARQUIVO_LIBERADAS.exists():
+        return {"steam"}
+    with open(ARQUIVO_LIBERADAS, encoding="utf-8") as f:
+        return set((yaml.safe_load(f) or {}).get("liberadas") or [])
+
+
+def esconder_manuais_de_fontes_fechadas(manuais, liberadas):
+    """Tira as traduções de jogos feitos à mão que vieram de fontes não liberadas.
+
+    Jogos que ficam sem nenhuma tradução saem da API.
+    """
+    fechadas = [d for d in FONTES_EM_MANUAIS if d not in liberadas]
+    saida = []
+    for j in manuais:
+        trads = [t for t in j.get("traducoes") or []
+                 if not any(d in str(t.get("fonte") or "") for d in fechadas)]
+        if trads:
+            saida.append({**j, "traducoes": trads})
+    return saida
+
+
+def fas_liberadas(coletados, liberadas):
+    """Só os registros de fã cujo site foi liberado."""
+    if not coletados:
+        return coletados
+    por_fonte = {k: [r for r in v if r.get("fonte") in liberadas]
+                 for k, v in (coletados.get("por_fonte") or {}).items()}
+    return {**coletados, "por_fonte": {k: v for k, v in por_fonte.items() if v}}
+
+
 def escrever(caminho, dados, compacto=False):
     # Assinatura da UmaTic em todo arquivo que é um objeto. A lista jogos.json
     # fica como está, para não mudar o formato que os apps já leem.
@@ -82,20 +121,25 @@ def main():
     api = saida / VERSAO_API
 
     manuais = [bruto for _, bruto in carregar_jogos()]
+    liberadas = fontes_liberadas()
+    print(f"Fontes liberadas: {', '.join(sorted(liberadas))}")
+    manuais = esconder_manuais_de_fontes_fechadas(manuais, liberadas)
     todos, ligados, novos = juntar_importados(manuais, carregar_importados())
     if ligados or novos:
         print(f"Steam: {ligados} jogo(s) ligados a jogos existentes, {novos} novo(s).")
-    todos, coelho_add, coelho_novos = juntar_coelho(todos, carregar_coelho())
+    todos, coelho_add, coelho_novos = juntar_coelho(
+        todos, carregar_coelho() if "coelhonews.com" in liberadas else None)
     if coelho_add:
         print(f"Coelho News: {coelho_add} tradução(ões) oficial(is) de Switch, {coelho_novos} jogo(s) novo(s).")
-    todos, dub_add, dub_novos = juntar_dublagem_wiki(todos, carregar_dublagem_wiki())
+    todos, dub_add, dub_novos = juntar_dublagem_wiki(
+        todos, carregar_dublagem_wiki() if "dublagem.fandom.com" in liberadas else None)
     if dub_add:
         print(f"Dublagem Wiki: {dub_add} dublagem(ns) oficial(is), {dub_novos} jogo(s) novo(s).")
-    listas = carregar_listas()
+    listas = [l for l in carregar_listas() if l.get("fonte") in liberadas]
     todos, contagem = juntar_listas(todos, listas, tipos=("oficial",))
     for fonte, (add, nov) in contagem.items():
         print(f"{fonte}: {add} tradução(ões) oficial(is), {nov} jogo(s) novo(s).")
-    todos, fas_add, fas_novos = juntar_fas(todos, carregar_fas())
+    todos, fas_add, fas_novos = juntar_fas(todos, fas_liberadas(carregar_fas(), liberadas))
     if fas_add:
         print(f"Fãs: {fas_add} tradução(ões) adicionadas, {fas_novos} jogo(s) novo(s).")
     # As dublagens de fã das listas entram depois da coleta, para não repetir a mesma dublagem.
