@@ -985,6 +985,150 @@ def coletar_tribogamer(limite=None):
     return regs
 
 
+def _titulos_conhecidos():
+    """Nomes de jogos que a UmaTic já tem (manuais, Steam, listas oficiais e fãs), normalizados."""
+    import regras
+    nomes = {}
+
+    def add(t):
+        n = regras.normalizar_nome(t)
+        if len(n) >= 4:
+            nomes.setdefault(n, t)
+
+    for _, j in regras.carregar_jogos():
+        for t in [j.get("titulo"), *(j.get("nomes_alternativos") or [])]:
+            add(t)
+    for carregar in (regras.carregar_importados, regras.carregar_coelho, regras.carregar_dublagem_wiki):
+        for j in (carregar() or {}).get("jogos", []):
+            for t in [j.get("titulo"), *(j.get("nomes_alternativos") or [])]:
+                add(t)
+    for regs in ((regras.carregar_fas() or {}).get("por_fonte") or {}).values():
+        for r in regs:
+            add(r.get("titulo"))
+    return nomes
+
+
+# Plataformas citadas no texto corrido (sem as abreviações curtas que confundem em prosa).
+_PLAT_PROSA = [
+    (r"\bPC\b|computador|Steam", "pc"),
+    (r"\bPS ?5\b|PlayStation 5", "ps5"), (r"\bPS ?4\b|PlayStation 4", "ps4"),
+    (r"\bPS ?3\b|PlayStation 3", "ps3"), (r"\bPS ?2\b|PlayStation 2", "ps2"),
+    (r"\bPS ?1\b|\bPSX\b|PlayStation 1|PlayStation One", "ps1"),
+    (r"\bPSP\b", "psp"), (r"\bPS ?Vita\b", "psvita"),
+    (r"Xbox ?Series", "xboxseries"), (r"Xbox ?One", "xboxone"), (r"Xbox ?360", "xbox360"),
+    (r"\bXbox\b(?! ?(?:360|One|Series))", "xbox"),
+    (r"Switch 2", "switch2"), (r"Nintendo Switch", "switch"), (r"\bWii U\b", "wiiu"),
+    (r"GameCube", "gamecube"), (r"Nintendo 64|\bN64\b", "n64"),
+    (r"\bGBA\b|Game ?Boy Advance", "gba"), (r"Super Nintendo|\bSNES\b", "snes"),
+    (r"Mega ?Drive|Genesis", "megadrive"), (r"Dreamcast", "dreamcast"),
+]
+RE_AUTOR = re.compile(r"(?:criad[oa]s?|feit[oa]s?|desenvolvid[oa]s?|produzid[oa]s?|realizad[oa]s?)"
+                      r"\s+(?:pel[oa]s?|por)\s+(?:canal\s+|grupo\s+|equipe\s+|usuário\s+|modder\s+)?"
+                      r"([\w@][\w.\-@]*(?:\s+(?:(?:do|da|de|dos|das)\s+)?[A-Z0-9][\w.\-]*){0,3})")
+_NAO_AUTOR = {"fãs", "fas", "gamers", "um", "uma", "dubladores", "brasileiros", "jogadores", "meio",
+              "inteligência", "inteligencia", "ia", "pessoas", "vozes", "profissionais", "membros", "uso"}
+
+
+def _autor(txt):
+    for m in RE_AUTOR.finditer(txt):
+        nome = m.group(1).strip(" .")
+        if nome.split()[0].lower() not in _NAO_AUTOR:
+            return nome
+    return None
+
+
+RE_CABECA = re.compile(r"(?i)^(?:mod dublado!?\s*|mod de dublagem (?:de|do|da)\s+|dublagem (?:de|do|da|pra|para)\s+)?"
+                       r"(.+?)(?:\s*\||\s+dublad[oa]s?\b|\s+(?:em|pra|para) (?:pt-br|português)|!|$)")
+
+
+def _jogo_do_titulo(titulo_post, conhecidos, por_tamanho):
+    """Acha o jogo do post entre os jogos conhecidos.
+
+    1. O começo do título ("The Witcher 2 Dublado | ..." -> "the witcher 2"): igual a um
+       jogo conhecido, ou o começo do nome de um (o mais curto: "The Witcher 2: Assassins...").
+    2. Senão, o maior jogo conhecido que começa o título, desde que não venha seguido de
+       número ou de "Remastered"/"Remake" ("The Witcher" em "The Witcher 2" não serve).
+    """
+    m = RE_CABECA.match(titulo_post.strip())
+    cabeca = regras_normalizar(m.group(1)) if m else ""
+    if len(cabeca) >= 4:
+        if cabeca in conhecidos:
+            return conhecidos[cabeca]
+        comecam = [n for n in conhecidos if n.startswith(cabeca + " ")]
+        if comecam:
+            return conhecidos[min(comecam, key=len)]
+    # O maior jogo conhecido que começa o título ("mario vs donkey kong coloca o jogo...").
+    for n in por_tamanho:
+        if cabeca.startswith(n + " "):
+            depois = cabeca[len(n) + 1:].split(" ", 1)[0]
+            if re.fullmatch(r"\d+|[ivx]+|remastered|remake|hd|definitive|collection|trilogy|trilogia", depois):
+                continue
+            return conhecidos[n]
+    return None
+
+
+def coletar_nerdmaldito(limite=None):
+    """Nerd Maldito (blog): notícias de dublagens de fã, marcador "Jogo Dublado (PT-BR)".
+
+    É um blog de notícias, não o site de quem fez a dublagem. Por isso só entram posts
+    cujo título cita um jogo que a UmaTic já conhece; o resto vai para o log.
+    """
+    conhecidos = _titulos_conhecidos()
+    por_tamanho = sorted(conhecidos, key=len, reverse=True)
+    regs, inicio, posts = [], 1, []
+    rotulo = urllib.parse.quote("Jogo Dublado (PT-BR)")
+    while True:
+        dados = json.loads(pedir(f"https://www.nerdmaldito.com/feeds/posts/default/-/{rotulo}"
+                                 f"?alt=json&max-results=150&start-index={inicio}"))
+        e = dados["feed"].get("entry", [])
+        if not e:
+            break
+        posts += e
+        inicio += len(e)
+        if limite and len(posts) >= limite:
+            break
+    log(f"nerdmaldito: {len(posts)} posts de dublagem")
+    for e in posts[: limite or None]:
+        titulo_post = e["title"]["$t"]
+        rotulos = {c["term"] for c in e.get("category") or []}
+        h = e["content"]["$t"]
+        # Tira as linhas de propaganda (links de loja), que citam consoles e produtos.
+        blocos = re.split(r"(?i)<br\s*/?>|</p>|</li>|</div>", h)
+        h = "\n".join(b for b in blocos if "amzn.to" not in b and "amazon." not in b)
+        txt = texto(h)
+        if "Mods (Área Modder)" not in rotulos and not re.search(r"(?i)\bf[ãa]s\b|\bmod\b|comunidade|projeto", txt):
+            continue  # notícia de dublagem oficial, não de fã
+        if re.search(r"(?i)dublagem oficial (?:em )?(?:português|pt-br) (?:chegou|foi lançada|estreia)", txt):
+            continue
+        nome = _jogo_do_titulo(titulo_post, conhecidos, por_tamanho)
+        link = next(l["href"] for l in e["link"] if l["rel"] == "alternate")
+        if not nome:
+            log(f"  sem jogo conhecido no título: {titulo_post}")
+            continue
+        plats = []
+        for padrao, cod in _PLAT_PROSA:
+            if re.search(padrao, txt) and cod not in plats:
+                plats.append(cod)
+        if not plats:
+            plats = ["pc"] if re.search(r"(?i)\bmod\b", titulo_post + " " + txt) else []
+        if not plats:
+            log(f"  sem plataforma: {titulo_post}")
+            continue
+        equipe = _autor(txt)
+        regs.append(registro(
+            fonte="nerdmaldito.com", link=link, titulo=nome, plataformas=plats,
+            equipe=equipe, lancamento=e["published"]["$t"][:10], componentes=["dublagem"],
+            ia=feita_com_ia(txt, link), site_do_grupo=False,
+            notas=["Dublagem de fã noticiada pelo blog Nerd Maldito; o link leva à notícia, que indica onde baixar."],
+        ))
+    return regs
+
+
+def regras_normalizar(t):
+    import regras
+    return regras.normalizar_nome(t)
+
+
 def arrumar_titulo(t):
     return re.sub(r"\s+", " ", t or "").strip()
 
@@ -1004,6 +1148,7 @@ FONTES = {
     "jogostraduzidos": coletar_jogostraduzidos,
     "gamevicio": coletar_gamevicio,
     "tribogamer": coletar_tribogamer,
+    "nerdmaldito": coletar_nerdmaldito,
 }
 
 
