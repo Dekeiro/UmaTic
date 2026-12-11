@@ -1007,9 +1007,30 @@ FONTES = {
 }
 
 
+# Domínio de cada coletor, o mesmo do campo "fonte" e de dados/fontes_liberadas.yaml.
+DOMINIOS = {
+    "joao13": "joao13traducoes.com", "brgames": "brgames.org",
+    "hnnewgames": "hnnewgamesofficial.blogspot.com", "jumpman": "jumpmantraducoes.com",
+    "central": "centraldetraducoes.net.br", "pkg": "pkgtraducoes.com.br",
+    "romhackers": "romhackers.org", "pstraduz": "pstraduz.blogspot.com",
+    "triforce": "triforcetraducoes.com", "retrojogos": "retro-jogos.com",
+    "romsportugues": "romsportugues.com", "jogostraduzidos": "jogostraduzidos.com",
+    "gamevicio": "gamevicio.com", "tribogamer": "tribogamer.com",
+}
+
+
+def fontes_autorizadas():
+    """Coletores cujos sites autorizaram (dados/fontes_liberadas.yaml)."""
+    import yaml
+    arq = Path(__file__).resolve().parent.parent / "dados" / "fontes_liberadas.yaml"
+    liberadas = set((yaml.safe_load(arq.read_text(encoding="utf-8")) or {}).get("liberadas") or [])
+    return [nome for nome in FONTES if DOMINIOS.get(nome) in liberadas]
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--fontes", default=",".join(FONTES))
+    ap.add_argument("--fontes", default="autorizadas",
+                    help='lista separada por vírgulas, ou "autorizadas" (padrão): só os sites que autorizaram')
     ap.add_argument("--limite", type=int, default=None, help="para testes: no máximo N por fonte")
     args = ap.parse_args()
 
@@ -1019,7 +1040,10 @@ def main():
     por_fonte = anterior.get("por_fonte", {})
 
     falhas = []
-    for nome in [f.strip() for f in args.fontes.split(",") if f.strip()]:
+    nomes = fontes_autorizadas() if args.fontes == "autorizadas" else \
+        [f.strip() for f in args.fontes.split(",") if f.strip()]
+    log(f"Fontes desta coleta: {', '.join(nomes) or 'nenhuma'}")
+    for nome in nomes:
         log(f"== {nome} ==")
         try:
             regs = FONTES[nome](args.limite)

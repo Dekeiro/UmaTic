@@ -5,10 +5,11 @@
 # mesmo que aparece no campo "fonte" das traduções.
 #
 # Domínios que esperam resposta:
-#   joao13traducoes.com, romhackers.org, centraldetraducoes.net.br, brgames.org,
+#   joao13traducoes.com, romhackers.org, centraldetraducoes.net.br,
 #   tribogamer.com, gamevicio.com, pkgtraducoes.com.br, hnnewgamesofficial.blogspot.com,
 #   retro-jogos.com, pstraduz.blogspot.com, romsportugues.com, jogostraduzidos.com,
 #   coelhonews.com, dublagem.fandom.com, romhacking.net.br, dubdb.com.br,
 #   dubdb.fandom.com, forum.outerspace.com.br, forum.mypst.com.br, nerdmaldito.com
 liberadas:
   - steam
+  - brgames.org            # autorizou em 11/12/2026

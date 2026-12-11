@@ -162,6 +162,12 @@ Veja [CONTRIBUTING.md](CONTRIBUTING.md). O jeito mais fácil é abrir uma [Issue
 
 Antes de divulgar a UmaTic, estou pedindo autorização a cada site e equipe de onde vêm os dados. **Enquanto isso, a API mostra só os jogos da Steam e os cadastrados à mão.** Os dados das outras fontes ficam guardados no repositório e cada site volta para a API quando autorizar; quem não quiser, os dados dele são apagados. A lista das fontes liberadas fica em `dados/fontes_liberadas.yaml`.
 
+Sites que já autorizaram:
+
+| Site | Desde |
+|---|---|
+| BR Games (brgames.org) | 11/12/2026 |
+
 ## Licença
 
 - **Dados** (`dados/` e a API em `v1/`): [CC BY-SA 4.0](LICENSE-DADOS.md). Pode usar, inclusive em projetos comerciais, dando crédito ("Dados da UmaTic — https://github.com/Dekeiro/UmaTic") e liberando cópias ou versões modificadas dos dados com a mesma licença.
