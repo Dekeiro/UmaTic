@@ -167,6 +167,7 @@ Sites que já autorizaram:
 | Site | Desde |
 |---|---|
 | BR Games (brgames.org) | 11/12/2026 |
+| The Lost Paradise (equipe, pelo Discord; pediu link só para as páginas originais) | 12/12/2026 |
 
 ## Licença
 
