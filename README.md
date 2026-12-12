@@ -8,7 +8,7 @@ API aberta de catálogo de traduções PT-BR de jogos, oficiais e de fãs.
 >
 > Todo o código, a documentação e os dados iniciais foram feitos pelo Claude, a IA da Anthropic. A ideia, o nome e as decisões sobre como o projeto funciona são meus.
 >
-> **Não estou pedindo doações.** O UmaTic não tem fins lucrativos, não vende nada e não aceita dinheiro no momento. Se alguém pedir dinheiro em nome do UmaTic, não sou eu.
+> **O UmaTic não tem e nunca terá fins lucrativos.** Não vende nada e, no momento, não aceita doações. Se um dia houver algum custo, como um domínio próprio, qualquer ajuda será usada só para isso, com prestação de contas pública. Se alguém pedir dinheiro em nome do UmaTic hoje, não sou eu.
 
 ## O que é o UmaTic?
 
