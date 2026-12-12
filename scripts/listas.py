@@ -23,13 +23,14 @@ from pathlib import Path
 from regras import PLATAFORMAS, criar_id, normalizar_nome
 
 PASTA_LISTAS = Path(__file__).resolve().parent.parent / "dados" / "listas"
-ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json"]
+ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json"]
 # Listas de sites que barram robôs: ficam guardadas, mas fora da API até o site autorizar.
 # Quando um site autorizar, é só tirar o arquivo daqui.
 AGUARDANDO_PERMISSAO = {"outerspace.json", "mypst.json", "nerdmaldito.json"}
 NOTAS = {
     "dubdb.com.br": "Registrada no catálogo do DubDB.",
     "triforce-heroes.com.br": "",
+    "silentfandub.blogspot.com": "",
     "dubdb.fandom.com": "Dublagem brasileira registrada na The Dubbing Database.",
     "forum.outerspace.com.br": "Listada como dublada no fórum OuterSpace.",
     "forum.mypst.com.br": "",  # a observação de cada jogo já cita o fórum
@@ -78,11 +79,14 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
     """
     jogos = [copy.deepcopy(j) for j in jogos]
     por_nome, por_steam, ids_usados = {}, {}, set()
+    por_nome_ano = {}  # (nome, ano) -> jogo, para separar original e remake
 
     def registrar(j):
         ids_usados.add(j["id"])
         for n in [j["titulo"], *(j.get("nomes_alternativos") or [])]:
             por_nome.setdefault(normalizar_nome(n), j)
+            if j.get("ano"):
+                por_nome_ano.setdefault((normalizar_nome(n), j["ano"]), j)
         steam = (j.get("ids") or {}).get("steam")
         if steam:
             por_steam.setdefault(int(steam), j)
@@ -100,8 +104,14 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
             steam = (item.get("ids") or {}).get("steam")
             alvo = por_steam.get(int(steam)) if steam else None
             if alvo is None:
+                ano = item.get("ano")
                 for n in [item["titulo"], *(item.get("nomes_alternativos") or [])]:
-                    alvo = por_nome.get(normalizar_nome(n))
+                    nn = normalizar_nome(n)
+                    alvo = por_nome_ano.get((nn, ano)) if ano else None
+                    alvo = alvo or por_nome.get(nn)
+                    # Mesmo nome, mas anos distantes: é outro jogo (original x remake).
+                    if alvo and ano and alvo.get("ano") and abs(alvo["ano"] - ano) > 1:
+                        alvo = None
                     if alvo:
                         break
             plats = [p for p in item.get("plataformas") or [] if p in PLATAFORMAS]
@@ -111,11 +121,13 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
                 if sem_plataforma:
                     continue
                 jid = criar_id(item["titulo"])
+                if jid in ids_usados and item.get("ano"):
+                    jid = f"{jid}-{item['ano']}"
                 if jid in ids_usados:
                     jid = f"{jid}-{plats[0]}"
                 if jid in ids_usados:
                     continue
-                alvo = {"id": jid, "titulo": item["titulo"], "ano": None,
+                alvo = {"id": jid, "titulo": item["titulo"], "ano": item.get("ano"),
                         "nomes_alternativos": list(item.get("nomes_alternativos") or []),
                         "ids": dict(item.get("ids") or {}), "traducoes": []}
                 jogos.append(alvo)

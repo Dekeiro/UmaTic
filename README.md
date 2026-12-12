@@ -169,6 +169,7 @@ Sites que já autorizaram:
 | BR Games (brgames.org) | 11/12/2026 |
 | The Lost Paradise (equipe, pelo Discord; pediu link só para as páginas originais) | 12/12/2026 |
 | Triforce Heroes (triforce-heroes.com.br) | 12/12/2026 |
+| Silent Fandub (silentfandub.blogspot.com) | 12/12/2026 |
 
 ## Licença
 

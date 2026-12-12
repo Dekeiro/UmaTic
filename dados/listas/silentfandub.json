@@ -1,0 +1,236 @@
+{
+ "fonte": "silentfandub.blogspot.com",
+ "url": "https://silentfandub.blogspot.com",
+ "coletado_em": "2026-12-12",
+ "verificado_em": "2026-12-12",
+ "nota": "Lançamentos do blog da Silent Fandub, lidos uma vez à mão depois da autorização da equipe (12/12/2026). Ficaram de fora tutoriais, notícias de andamento e a demo do Silent Hill 2, que foi substituída pela versão completa.",
+ "jogos": [
+  {
+   "titulo": "Silent Hill 4: The Room",
+   "ano": 2004,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2026/09/pc-silent-hill-4-o-apartamento-dublado.html",
+   "equipe": "Silent Fandub"
+  },
+  {
+   "titulo": "Silent Hill 4: The Room",
+   "ano": 2004,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2026/09/ps2-silent-hill-4-o-apartamento-dublado.html",
+   "equipe": "Silent Fandub",
+   "observacoes": "Antes havia só a versão legendada, de 2016."
+  },
+  {
+   "titulo": "Silent Hill 2",
+   "ano": 2001,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "dublagem"
+   ],
+   "plataformas": [
+    "xbox"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2026/03/xbox-silent-hill-2-dublado.html",
+   "equipe": "Silent Fandub"
+  },
+  {
+   "titulo": "Silent Hill 2",
+   "ano": 2001,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "legendas",
+    "dublagem"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2022/04/ps2-silent-hill-2-dublado-e-legendado.html",
+   "equipe": "Silent Fandub",
+   "observacoes": "Antes havia só a versão legendada (Greatest Hits), de 2016."
+  },
+  {
+   "titulo": "Silent Hill 2",
+   "ano": 2001,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "legendas",
+    "dublagem"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2022/04/pc-silent-hill-2-dublado-e-legendado.html",
+   "equipe": "Silent Fandub",
+   "observacoes": "Também há versão para a Enhanced Edition: https://silentfandub.blogspot.com/2022/04/pc-silent-hill-2-enhanced-edition.html"
+  },
+  {
+   "titulo": "Silent Hill 3",
+   "ano": 2003,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "legendas",
+    "dublagem"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2016/12/ps2-silent-hill-3-dublado-e-legendado.html",
+   "equipe": "Silent Fandub"
+  },
+  {
+   "titulo": "Crash Bandicoot N. Sane Trilogy",
+   "ano": 2017,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2024/10/pc-crash-bandicoot-n-sane-trilogy.html",
+   "equipe": "Silent Fandub"
+  },
+  {
+   "titulo": "Crash Bandicoot",
+   "ano": 1996,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "dublagem"
+   ],
+   "plataformas": [
+    "ps1"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2024/05/psx-crash-bandicoot-dublado.html",
+   "equipe": "Silent Fandub"
+  },
+  {
+   "titulo": "Crash Bandicoot 2: Cortex Strikes Back",
+   "ano": 1997,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "legendas",
+    "dublagem"
+   ],
+   "plataformas": [
+    "ps1"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2018/10/patch-crash-2-dubladoelegendado-NTSC.html",
+   "equipe": "Silent Fandub",
+   "observacoes": "Para a versão NTSC."
+  },
+  {
+   "titulo": "Crash Bandicoot: Warped",
+   "ano": 1998,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "legendas",
+    "dublagem"
+   ],
+   "plataformas": [
+    "ps1"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2020/09/patch-crash-bandicoot-3-warped-dublado.html",
+   "equipe": "Silent Fandub",
+   "observacoes": "Para a versão NTSC."
+  },
+  {
+   "titulo": "Goof Troop",
+   "ano": 1993,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "dublagem"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2024/02/snes-goof-troop-dublado.html",
+   "equipe": "Silent Fandub"
+  },
+  {
+   "titulo": "Jersey Devil",
+   "ano": 1997,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "plataformas": [
+    "ps1"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2021/02/psx-jersey-devil-dublado-e-traduzido-pt.html",
+   "equipe": "Silent Fandub"
+  },
+  {
+   "titulo": "Resident Evil 4",
+   "ano": 2005,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "legendas",
+    "dublagem"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2018/09/patchre4-dublado-pc-uhd-steam.html",
+   "equipe": "Silent Fandub",
+   "observacoes": "Para a Ultimate HD Edition da Steam (versão 1.1). Também há versão para o PC da Ubisoft: https://silentfandub.blogspot.com/2018/07/patchre4-dublado-pc-ubisoft.html"
+  },
+  {
+   "titulo": "Resident Evil 4",
+   "ano": 2005,
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "legendas",
+    "dublagem"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://silentfandub.blogspot.com/2018/07/patchre4-dublado-ps2_21.html",
+   "equipe": "Silent Fandub"
+  }
+ ]
+}
