@@ -170,6 +170,7 @@ Sites que já autorizaram:
 | The Lost Paradise (equipe, pelo Discord; pediu link só para as páginas originais) | 12/12/2026 |
 | Triforce Heroes (triforce-heroes.com.br) | 12/12/2026 |
 | Silent Fandub (silentfandub.blogspot.com) | 12/12/2026 |
+| Phantasie Translate (phantasietranslate.com.br) | 12/12/2026 |
 
 ## Licença
 

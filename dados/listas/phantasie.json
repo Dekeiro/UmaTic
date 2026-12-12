@@ -1,0 +1,506 @@
+{
+ "fonte": "phantasietranslate.com.br",
+ "url": "https://www.phantasietranslate.com.br/catalogo",
+ "coletado_em": "2026-12-12",
+ "verificado_em": "2026-12-12",
+ "nota": "Jogos com status \"Traduzido\" no catálogo da Phantasie Translate, lido uma vez à mão depois da autorização da equipe (12/12/2026). Ficam de fora os que estão em tradução ou em breve, e os livros, mangás e HQs.",
+ "jogos": [
+  {
+   "titulo": "A Aventura de Nayu",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/a-aventura-de-nayu",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "The Legend of Zelda: Ocarina of Time 3D",
+   "nomes_alternativos": [
+    "A Lenda de Zelda: Ocarina do Tempo 3D"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "3ds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/a-lenda-de-zelda-ocarina-do-tempo-3d",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Atelier Ryza: Ever Darkness & the Secret Hideout DX",
+   "nomes_alternativos": [
+    "Atelier Ryza: A Escuridão & O Esconderijo Secreto DX"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc",
+    "switch"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/atelier-ryza-ever-darkness-the-secret-hideout-dx",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Crymelight",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/crymelight",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Danganronpa: Trigger Happy Havoc",
+   "nomes_alternativos": [
+    "Danganronpa: O Colégio da Esperança e os Estudantes do Desespero"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc",
+    "psp"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/danganronpa-o-colegio-da-esperanca-e-os-estudantes-do-desesp",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Etrian Odyssey HD",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/etrian-odyssey-hd",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Kingdom Hearts 3D: Dream Drop Distance",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "3ds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/kingdom-hearts-3d-dream-drop-distance",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Kingdom Hearts 358/2 Days",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "nds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/kingdom-hearts-358-2-days",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Kingdom Hearts Birth by Sleep Final Mix",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "psp"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/kh-bbsfm",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Kingdom Hearts: Chain of Memories",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gba"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/kh-com-gba",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Kingdom Hearts Final Mix",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/kh-fm",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Kingdom Hearts HD 2.8 Final Chapter Prologue",
+   "nomes_alternativos": [
+    "Kingdom Hearts HD II.8: Final Chapter Prologue"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/kh-hd28",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Kingdom Hearts II Final Mix",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/kh2fm",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Kingdom Hearts III",
+   "nomes_alternativos": [
+    "Kingdom Hearts III Re Mind"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/kh3-remind-pc",
+   "equipe": "Phantasie Translate",
+   "observacoes": "No catálogo da equipe aparece como Kingdom Hearts III: ReMind."
+  },
+  {
+   "titulo": "Kingdom Hearts Re:Chain of Memories",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/kh-recom",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Kingdom Hearts: Melody of Memory",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc",
+    "switch"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/kh-melody",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Mega Man Legends",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "ps1"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/mega-man-legends",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Mega Man Legends 2",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "ps1"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/mml2",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Persona 3 FES",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/persona3-fes",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Persona 3 Portable",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc",
+    "psp",
+    "switch"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/persona3-portable-game",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Persona 3: Dancing in Moonlight",
+   "nomes_alternativos": [
+    "Persona 3: Dança ao Luar"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "ps4",
+    "psvita"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/persona3-danca",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Persona 4",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/persona4-ps2",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Persona 4 Golden",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc",
+    "switch",
+    "ps4",
+    "psvita"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/persona4-golden",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Persona Q: Shadow of the Labyrinth",
+   "nomes_alternativos": [
+    "Persona Q - A Sombra do Labirinto"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "3ds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/personaq-3ds",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Pokémon Omega Ruby and Alpha Sapphire",
+   "nomes_alternativos": [
+    "Pokémon Ômega Rubi & Alfa Safira"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "3ds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/pokemon-omega-rubi-alfa-safira",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Pokémon X and Y",
+   "nomes_alternativos": [
+    "Pokémon X & Y"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "3ds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/pokemon-x-y",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "RAIDOU Remastered: The Mystery of the Soulless Army",
+   "nomes_alternativos": [
+    "Raidou Remastered: O Mistério do Exército Sem Alma"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc",
+    "switch"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/raidou-remastered-o-misterio-do-exercito-sem-alma",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Shin Megami Tensei IV",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "3ds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/shin-megami-tensei-iv",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Shin Megami Tensei: Digital Devil Saga",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/shin-megami-tensei-digital-devil-saga",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Soul Hackers 2",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc",
+    "ps4"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/soul-hackers-2",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Tales of Graces f Remastered",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc",
+    "ps3",
+    "wii",
+    "switch"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/tales-of-graces-f-remastered",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "Trails in the Sky 1st Chapter",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/trails-in-the-sky-1st-chapter",
+   "equipe": "Phantasie Translate"
+  },
+  {
+   "titulo": "WitchSpring R",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.phantasietranslate.com.br/titulo/witchspring-r",
+   "equipe": "Phantasie Translate"
+  }
+ ]
+}
