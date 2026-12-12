@@ -145,7 +145,7 @@ def main():
     # As dublagens de fã das listas entram depois da coleta, para não repetir a mesma dublagem.
     todos, contagem = juntar_listas(todos, listas, tipos=("fa",))
     for fonte, (add, nov) in contagem.items():
-        print(f"{fonte}: {add} dublagem(ns) de fã, {nov} jogo(s) novo(s).")
+        print(f"{fonte}: {add} tradução(ões) de fã, {nov} jogo(s) novo(s).")
 
     jogos = []
     for bruto in sorted(todos, key=lambda j: j["id"]):

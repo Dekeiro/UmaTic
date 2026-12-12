@@ -122,7 +122,7 @@ Toda quinta-feira, o GitHub Actions lê os sites brasileiros de tradução abaix
 | gamevicio.com | página única com as traduções antigas de PC do grupo |
 | tribogamer.com | lista de traduções e página de cada uma |
 
-Ficam de fora enquanto recusarem acesso automático: jumpmanclubbrasil.com.br e triforce-heroes.com.br.
+Fica de fora enquanto recusar acesso automático: jumpmanclubbrasil.com.br. A Triforce Heroes autorizou, mas o site bloqueia robôs, então a lista dela foi lida à mão (dados/listas/triforce.json).
 
 **Acervo secundário.** Dois sites que distribuem os jogos já traduzidos (romsportugues.com e jogostraduzidos.com) são lidos só para completar dados (equipe, ano) e achar traduções que não aparecem em outro lugar. Eles **nunca** viram link nem são citados nas observações. Uma tradução encontrada só neles aparece com `link: null`, `fonte: "acervo secundário (sem link)"` e uma observação explicando. Traduções oficiais listadas nesses sites são ignoradas.
 
@@ -168,6 +168,7 @@ Sites que já autorizaram:
 |---|---|
 | BR Games (brgames.org) | 11/12/2026 |
 | The Lost Paradise (equipe, pelo Discord; pediu link só para as páginas originais) | 12/12/2026 |
+| Triforce Heroes (triforce-heroes.com.br) | 12/12/2026 |
 
 ## Licença
 
