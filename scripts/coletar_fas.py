@@ -1010,10 +1010,10 @@ FONTES = {
 # Domínio de cada coletor, o mesmo do campo "fonte" e de dados/fontes_liberadas.yaml.
 DOMINIOS = {
     "joao13": "joao13traducoes.com", "brgames": "brgames.org",
-    "hnnewgames": "hnnewgamesofficial.blogspot.com", "jumpman": "jumpmantraducoes.com",
+    "hnnewgames": "hnnewgamesofficial.blogspot.com", "jumpman": "jumpmanclubbrasil.com.br",
     "central": "centraldetraducoes.net.br", "pkg": "pkgtraducoes.com.br",
     "romhackers": "romhackers.org", "pstraduz": "pstraduz.blogspot.com",
-    "triforce": "triforcetraducoes.com", "retrojogos": "retro-jogos.com",
+    "triforce": "triforce-heroes.com.br", "retrojogos": "retro-jogos.com",
     "romsportugues": "romsportugues.com", "jogostraduzidos": "jogostraduzidos.com",
     "gamevicio": "gamevicio.com", "tribogamer": "tribogamer.com",
 }
