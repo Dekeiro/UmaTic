@@ -3,7 +3,7 @@
  "url": "https://silentfandub.blogspot.com",
  "coletado_em": "2026-12-12",
  "verificado_em": "2026-12-12",
- "nota": "Lançamentos do blog da Silent Fandub, lidos uma vez à mão depois da autorização da equipe (12/12/2026). Ficaram de fora tutoriais, notícias de andamento e a demo do Silent Hill 2, que foi substituída pela versão completa.",
+ "nota": "Lançamentos do blog da Silent Fandub, lidos uma vez à mão depois da autorização da equipe (12/12/2026). Ficaram de fora tutoriais, notícias de andamento e a demo do Silent Hill 2, que foi substituída pela versão completa. A pedido da equipe, as versões antigas só legendadas de Silent Hill 2 e Silent Hill 4 não são listadas.",
  "jogos": [
   {
    "titulo": "Silent Hill 4: The Room",
@@ -35,8 +35,7 @@
    ],
    "estagio": "completa",
    "link": "https://silentfandub.blogspot.com/2026/09/ps2-silent-hill-4-o-apartamento-dublado.html",
-   "equipe": "Silent Fandub",
-   "observacoes": "Antes havia só a versão legendada, de 2016."
+   "equipe": "Silent Fandub"
   },
   {
    "titulo": "Silent Hill 2",
@@ -67,8 +66,7 @@
    ],
    "estagio": "completa",
    "link": "https://silentfandub.blogspot.com/2022/04/ps2-silent-hill-2-dublado-e-legendado.html",
-   "equipe": "Silent Fandub",
-   "observacoes": "Antes havia só a versão legendada (Greatest Hits), de 2016."
+   "equipe": "Silent Fandub"
   },
   {
    "titulo": "Silent Hill 2",
