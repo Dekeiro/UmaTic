@@ -173,6 +173,7 @@ Sites que já autorizaram:
 | Silent Fandub (silentfandub.blogspot.com) | 12/12/2026 |
 | Phantasie Translate (phantasietranslate.com.br) | 12/12/2026 |
 | Bit.Raiden (bitraiden.blogspot.com) | 13/12/2026 |
+| Turma STR Brasil (strbrgames.blogspot.com) | 13/12/2026 |
 
 ## Licença
 

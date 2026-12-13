@@ -23,7 +23,7 @@ from pathlib import Path
 from regras import PLATAFORMAS, criar_id, normalizar_nome
 
 PASTA_LISTAS = Path(__file__).resolve().parent.parent / "dados" / "listas"
-ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json", "phantasie.json", "bitraiden.json"]
+ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json", "phantasie.json", "bitraiden.json", "strbrasil.json"]
 # Listas de sites que barram robôs: ficam guardadas, mas fora da API até o site autorizar.
 # Quando um site autorizar, é só tirar o arquivo daqui.
 AGUARDANDO_PERMISSAO = {"outerspace.json", "mypst.json", "nerdmaldito.json"}
@@ -33,6 +33,7 @@ NOTAS = {
     "silentfandub.blogspot.com": "",
     "phantasietranslate.com.br": "",
     "bitraiden.blogspot.com": "",
+    "strbrgames.blogspot.com": "",
     "dubdb.fandom.com": "Dublagem brasileira registrada na The Dubbing Database.",
     "forum.outerspace.com.br": "Listada como dublada no fórum OuterSpace.",
     "forum.mypst.com.br": "",  # a observação de cada jogo já cita o fórum
