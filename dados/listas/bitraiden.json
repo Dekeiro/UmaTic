@@ -1,0 +1,73 @@
+{
+ "fonte": "bitraiden.blogspot.com",
+ "url": "https://bitraiden.blogspot.com",
+ "coletado_em": "2026-12-13",
+ "verificado_em": "2026-12-13",
+ "nota": "Lançamentos do blog Bit.Raiden, lidos uma vez à mão depois da autorização do autor (13/12/2026). Tutoriais ficaram de fora.",
+ "jogos": [
+  {
+   "titulo": "SpongeBob SquarePants: Battle for Bikini Bottom",
+   "nomes_alternativos": [
+    "Bob Esponja: Batalha pela Fenda do Biquíni"
+   ],
+   "ano": 2003,
+   "tipo": "fa",
+   "componentes": [
+    "texto",
+    "legendas",
+    "texturas"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://bitraiden.blogspot.com/2021/10/bob-esponja-batalha-pela-fenda-do.html",
+   "equipe": "Bit.Raiden",
+   "versao": "1.0",
+   "lancamento": "2021-10-18",
+   "observacoes": "Para a versão NTSC (SLUS_208.60). Também adiciona legendas nas cenas, que o jogo original não tinha. Revisão no jogo: OAlex."
+  },
+  {
+   "titulo": "Genji: Dawn of the Samurai",
+   "nomes_alternativos": [
+    "Genji BR"
+   ],
+   "ano": 2005,
+   "tipo": "fa",
+   "componentes": [
+    "texto",
+    "texturas"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://bitraiden.blogspot.com/2019/12/lancamento-genji-br-versao-reduzida-dvd5.html",
+   "equipe": "Bit.Raiden, Jeimisson",
+   "versao": "2.0",
+   "lancamento": "2021-03-23",
+   "observacoes": "Para a versão NTSC (SCUS_974.71). Lógica dos ponteiros com o HNNEWGAMES. A equipe avisa que os acentos da fonte pequena ainda serão corrigidos."
+  },
+  {
+   "titulo": "Naruto Shippuden: Ultimate Ninja 5",
+   "nomes_alternativos": [
+    "Naruto Shippuden Ultimate Ninja 5 BR"
+   ],
+   "ano": 2009,
+   "tipo": "fa",
+   "componentes": [
+    "texto",
+    "texturas"
+   ],
+   "plataformas": [
+    "ps2"
+   ],
+   "estagio": "completa",
+   "link": "https://bitraiden.blogspot.com/2019/12/lancamento-naruto-shippuden-ultimate.html",
+   "equipe": "Meloolavio, Bit.Raiden, Edinho",
+   "versao": "7.0",
+   "lancamento": "2019-12-09",
+   "observacoes": "Versão final. Há patch para NTSC, NTSC com correção de imagem (Y-Fix) e PAL."
+  }
+ ]
+}

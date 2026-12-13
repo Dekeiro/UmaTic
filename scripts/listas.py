@@ -23,7 +23,7 @@ from pathlib import Path
 from regras import PLATAFORMAS, criar_id, normalizar_nome
 
 PASTA_LISTAS = Path(__file__).resolve().parent.parent / "dados" / "listas"
-ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json", "phantasie.json"]
+ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json", "phantasie.json", "bitraiden.json"]
 # Listas de sites que barram robôs: ficam guardadas, mas fora da API até o site autorizar.
 # Quando um site autorizar, é só tirar o arquivo daqui.
 AGUARDANDO_PERMISSAO = {"outerspace.json", "mypst.json", "nerdmaldito.json"}
@@ -32,6 +32,7 @@ NOTAS = {
     "triforce-heroes.com.br": "",
     "silentfandub.blogspot.com": "",
     "phantasietranslate.com.br": "",
+    "bitraiden.blogspot.com": "",
     "dubdb.fandom.com": "Dublagem brasileira registrada na The Dubbing Database.",
     "forum.outerspace.com.br": "Listada como dublada no fórum OuterSpace.",
     "forum.mypst.com.br": "",  # a observação de cada jogo já cita o fórum
@@ -177,8 +178,9 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
                 "fonte": fonte,
                 "observacoes": obs or None,
             }
-            if item.get("equipe"):
-                nova["equipe"] = item["equipe"]
+            for campo in ("equipe", "versao", "lancamento"):
+                if item.get(campo):
+                    nova[campo] = item[campo]
             if lista.get("verificado_em"):  # lista do site da própria equipe, com autorização
                 nova["verificado_em"] = lista["verificado_em"]
             existentes.append(nova)

@@ -46,6 +46,8 @@
   .titulo { font-weight: 600; }
   .ano { color: var(--suave); font-weight: 400; }
   .selos { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.35rem; }
+  .rodape-item { display: flex; align-items: flex-end; justify-content: space-between; gap: 0.6rem; }
+  .equipes { font-size: 0.8rem; color: var(--suave); text-align: right; margin-left: auto; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 45%; }
   .selo { font-size: 0.78rem; padding: 0.1rem 0.5rem; border-radius: 999px; white-space: nowrap; }
   .oficial { background: var(--azul-claro); color: var(--azul); }
   .fa { background: var(--verde-claro); color: var(--verde); }
@@ -242,7 +244,13 @@ function mostrarResultados() {
     : "Nenhum jogo encontrado. Tente outro nome ou o nome em inglês.";
   for (const j of achados.slice(0, mostrando)) {
     const titulo = el("div", { class: "titulo" }, j.titulo, j.ano ? el("span", { class: "ano", text: ` (${j.ano})` }) : null);
-    lista.append(el("li", { class: "item" }, el("a", { href: "#/jogo/" + encodeURIComponent(j.id) }, titulo, selosResumo(j.resumo || {}))));
+    const r = j.resumo || {};
+    const eqs = r.equipes || [];
+    const equipes = eqs.length
+      ? el("span", { class: "equipes", title: eqs.join(", "), text: eqs.slice(0, 2).join(", ") + (eqs.length > 2 ? ` +${eqs.length - 2}` : "") })
+      : null;
+    const rodape = el("div", { class: "rodape-item" }, selosResumo(r), equipes);
+    lista.append(el("li", { class: "item" }, el("a", { href: "#/jogo/" + encodeURIComponent(j.id) }, titulo, rodape)));
   }
   $("mais").hidden = achados.length <= mostrando;
 }

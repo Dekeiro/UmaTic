@@ -58,7 +58,21 @@ def resumo(jogo):
         "plataformas": sorted({p for t in traducoes for p in t["plataformas"]}),
         # Alguma tradução do jogo usa inteligência artificial (segundo a observação dela).
         "ia": any(RE_IA.search(t.get("observacoes") or "") for t in traducoes),
+        # Equipes das traduções de fã, na ordem em que aparecem, sem repetir.
+        "equipes": equipes_de(traducoes),
     }
+
+
+def equipes_de(traducoes):
+    vistas = []
+    for t in traducoes:
+        if t["tipo"] != "fa" or not t.get("equipe"):
+            continue
+        for nome in re.split(r",\s*|\s+e\s+|\s*&\s*", t["equipe"]):
+            nome = re.sub(r"\s*\(.*?\)", "", nome).strip()
+            if nome and nome.lower() not in (v.lower() for v in vistas):
+                vistas.append(nome)
+    return vistas
 
 
 ASSINATURA = "Dados da UmaTic - https://github.com/Dekeiro/UmaTic"

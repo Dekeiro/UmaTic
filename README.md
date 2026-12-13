@@ -56,12 +56,13 @@ Se um jogo não estiver no catálogo, o endereço retorna erro 404.
     "oficial": { "texto": true, "legendas": true, "dublagem": true },
     "fa": { "texto": false, "legendas": false, "dublagem": false },
     "plataformas": ["pc"],
-    "ia": false
+    "ia": false,
+    "equipes": []
   }
 }
 ```
 
-`resumo.ia` é `true` quando alguma tradução do jogo informa uso de inteligência artificial.
+`resumo.ia` é `true` quando alguma tradução do jogo informa uso de inteligência artificial. `resumo.equipes` lista as equipes das traduções de fã, sem repetir.
 
 ### Campos de cada jogo
 
@@ -171,6 +172,7 @@ Sites que já autorizaram:
 | Triforce Heroes (triforce-heroes.com.br) | 12/12/2026 |
 | Silent Fandub (silentfandub.blogspot.com) | 12/12/2026 |
 | Phantasie Translate (phantasietranslate.com.br) | 12/12/2026 |
+| Bit.Raiden (bitraiden.blogspot.com) | 13/12/2026 |
 
 ## Licença
 
