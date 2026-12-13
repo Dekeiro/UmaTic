@@ -54,6 +54,7 @@ RE_APPID = re.compile(r'data-ds-appid="(\d+)"')
 # poucas avaliações, mas só se a própria Steam confirmar o PT-BR.
 CURADORES = {
     31463022: "Jogos Dublados em Português",
+    7895438: "Dublados em PTBR",
 }
 URL_CURADOR = "https://store.steampowered.com/curator/{}/ajaxgetfilteredrecommendations/render/"
 
