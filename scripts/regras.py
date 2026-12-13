@@ -38,7 +38,7 @@ CAMPOS_TRADUCAO = {
     "tipo", "componentes", "plataformas", "estagio", "status",
     "equipe", "versao", "versao_jogo", "baseada_em",
     "lancamento", "descontinuada_em", "link",
-    "fonte", "verificado_em", "observacoes",
+    "fonte", "verificado_em", "observacoes", "link_pagina_geral",
 }
 
 RE_ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
