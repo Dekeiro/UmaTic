@@ -22,6 +22,9 @@ from pathlib import Path
 
 from regras import PLATAFORMAS, criar_id, normalizar_nome
 
+AVISO_PAGINA_GERAL = ("O link leva à página com todas as traduções do site, não a uma página só deste "
+                      "jogo. Procure o jogo nela.")
+
 PASTA_LISTAS = Path(__file__).resolve().parent.parent / "dados" / "listas"
 ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json", "phantasie.json", "bitraiden.json", "strbrasil.json"]
 # Listas de sites que barram robôs: ficam guardadas, mas fora da API até o site autorizar.
@@ -101,6 +104,11 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
     for lista in listas:
         fonte = lista["fonte"]
         adicionadas = novos = 0
+        # Link que vários jogos da lista dividem é a página geral do site, não a da tradução.
+        usos = {}
+        for it in lista.get("jogos", []):
+            if it.get("link"):
+                usos[it["link"]] = usos.get(it["link"], 0) + 1
         for item in lista.get("jogos", []):
             if item["tipo"] not in tipos:
                 continue
@@ -166,6 +174,7 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
                 NOTAS.get(fonte, ""),
                 f"Estúdio: {item['estudio']}." if item.get("estudio") else "",
                 item.get("observacoes") or "",
+                (AVISO_PAGINA_GERAL if usos.get(item.get("link"), 0) > 1 else ""),
                 ("A fonte não informa a plataforma; plataformas tiradas das traduções oficiais já "
                  "cadastradas. Confira antes." if sem_plataforma else ""),
             ] if x)
