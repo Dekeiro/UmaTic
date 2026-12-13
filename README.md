@@ -90,6 +90,7 @@ O UmaTic não depende de nenhuma loja: jogos de qualquer plataforma entram no ca
 | `baseada_em` | Origem, quando for um port (ex.: "dublagem oficial do PS3") |
 | `lancamento` / `descontinuada_em` | Datas no formato `AAAA`, `AAAA-MM` ou `AAAA-MM-DD` |
 | `link` | Página da tradução. Fica `null` quando a equipe pediu para não ter link |
+| `link_pagina_geral` | `true` quando o link leva à página com todas as traduções do site, e não a uma página só deste jogo |
 | `fonte` / `verificado_em` | De onde veio a informação (nome ou link da fonte) e quando foi conferida |
 | `verificado` | `true` quando alguém conferiu a informação na fonte; `false` quando ela veio de uma lista da comunidade e ainda não foi conferida |
 | `observacoes` | Notas livres |

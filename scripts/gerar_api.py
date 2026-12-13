@@ -35,6 +35,7 @@ def limpar_traducao(t):
         "lancamento": texto_data(t.get("lancamento")),
         "descontinuada_em": texto_data(t.get("descontinuada_em")),
         "link": t.get("link"),
+        "link_pagina_geral": bool(t.get("link_pagina_geral")),
         "fonte": t.get("fonte"),
         "verificado_em": texto_data(t.get("verificado_em")),
         "verificado": bool(t.get("verificado_em")),

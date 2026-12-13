@@ -1,6 +1,6 @@
 // Permite instalar a página como app. Sempre busca a versão mais nova na
 // internet e só usa a cópia guardada quando está sem conexão.
-const CACHE = "umatic-v1";
+const CACHE = "umatic-v2";
 
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));

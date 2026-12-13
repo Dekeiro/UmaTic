@@ -179,7 +179,7 @@ function selosResumo(r) {
 
 async function carregar() {
   try {
-    const resp = await fetch("v1/jogos.json");
+    const resp = await fetch("v1/jogos.json", { cache: "no-cache" });
     if (!resp.ok) throw new Error(resp.status);
     const jogos = await resp.json();
     catalogo = jogos.map((j) => ({
@@ -314,7 +314,7 @@ function cartaoTraducao(t) {
   if (t.observacoes) cartao.append(el("p", { class: "obs" }, textoComLinks(t.observacoes)));
   const href = t.link && linkSeguro(t.link);
   if (href) {
-    cartao.append(el("a", { class: "botao", href, target: "_blank", rel: "noopener noreferrer nofollow", text: "Abrir página da tradução" }));
+    cartao.append(el("a", { class: "botao", href, target: "_blank", rel: "noopener noreferrer nofollow", text: t.link_pagina_geral ? "Abrir lista de traduções do site" : "Abrir página da tradução" }));
   }
   return cartao;
 }
@@ -323,7 +323,7 @@ async function mostrarJogo(id) {
   const tela = $("tela-jogo");
   tela.replaceChildren(el("a", { class: "voltar", href: "#", text: "← Voltar à busca" }), el("p", { class: "vazio", text: "Carregando…" }));
   try {
-    const resp = await fetch("v1/jogos/" + encodeURIComponent(id) + ".json");
+    const resp = await fetch("v1/jogos/" + encodeURIComponent(id) + ".json", { cache: "no-cache" });
     if (!resp.ok) throw new Error(resp.status);
     const j = await resp.json();
     document.title = `${j.titulo} — UmaTic`;

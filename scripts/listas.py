@@ -188,6 +188,8 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
                 "fonte": fonte,
                 "observacoes": obs or None,
             }
+            if usos.get(item.get("link"), 0) > 1:
+                nova["link_pagina_geral"] = True
             for campo in ("equipe", "versao", "lancamento"):
                 if item.get(campo):
                     nova[campo] = item[campo]
