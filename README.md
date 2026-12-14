@@ -182,6 +182,7 @@ Sites que já autorizaram:
 | Bit.Raiden (bitraiden.blogspot.com) | 13/12/2026 |
 | Turma STR Brasil (strbrgames.blogspot.com) | 13/12/2026 |
 | Solid One, do Fórum Unificado de Romhacking e Tradução (só as traduções dele) | 14/12/2026 |
+| Hawksd (W.Souza), do Fórum Unificado de Romhacking e Tradução (só as traduções dele) | 14/12/2026 |
 
 ## Licença
 

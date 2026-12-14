@@ -1,0 +1,537 @@
+{
+ "fonte": "romhacking.net.br/hawksd",
+ "url": "https://www.romhacking.net.br/index.php?action=profile;u=8356",
+ "coletado_em": "2026-12-14",
+ "verificado_em": "2026-12-14",
+ "nota": "Traduções do Hawksd (assina como W.Souza) no Fórum Unificado de Romhacking e Tradução, lidas à mão depois da autorização dele por MP (14/12/2026). Ficaram de fora, até os parceiros autorizarem, as feitas em parceria na tradução: Catrap e Solar Striker (com Patryck) e Ys V (com Uchorrasco).",
+ "jogos": [
+  {
+   "titulo": "Kaze no Klonoa: Moonlight Museum",
+   "nomes_alternativos": [
+    "Klonoa: Moonlight Museum"
+   ],
+   "ano": 1999,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "wonderswan"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3771.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-12-10",
+   "observacoes": "Segundo o autor, usou inteligência artificial como apoio para superar dificuldades técnicas da parte gráfica."
+  },
+  {
+   "titulo": "Rockman & Forte: Mirai kara no Chousensha",
+   "nomes_alternativos": [
+    "Mega Man & Bass: Challenger from the Future",
+    "Megaman & Bass - Challenger from the Future"
+   ],
+   "ano": 1999,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "wonderswan"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3757.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-12-07",
+   "observacoes": "Segundo o autor, usou inteligência artificial como apoio para achar e editar textos e gráficos de uma fase. Nomes de chefes e poderes ficaram em inglês."
+  },
+  {
+   "titulo": "Space Invaders",
+   "nomes_alternativos": [],
+   "ano": 1999,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "wonderswan"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3739.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-12-03"
+  },
+  {
+   "titulo": "Final Fantasy: The 4 Heroes of Light",
+   "nomes_alternativos": [],
+   "ano": 2009,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "nds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3734.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-11-30"
+  },
+  {
+   "titulo": "Daikatana",
+   "nomes_alternativos": [],
+   "ano": 2001,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gbc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3717.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-11-24"
+  },
+  {
+   "titulo": "Donkey Kong Land III",
+   "nomes_alternativos": [],
+   "ano": 1997,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gbc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3715.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-11-23",
+   "observacoes": "Feita a partir da tradução de fã para o inglês de Blaziken257 (versão japonesa)."
+  },
+  {
+   "titulo": "Umihara Kawase",
+   "nomes_alternativos": [],
+   "ano": 1994,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3703.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-11-18"
+  },
+  {
+   "titulo": "Ys IV: Mask of the Sun",
+   "nomes_alternativos": [],
+   "ano": 1993,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3692.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-11-16",
+   "observacoes": "Feita a partir da tradução de fã para o inglês da Aeon Genesis. Revisão: Eliza e P.Kauan."
+  },
+  {
+   "titulo": "Kid Dracula",
+   "nomes_alternativos": [
+    "Kid Drácula"
+   ],
+   "ano": 1993,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3675.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-11-13"
+  },
+  {
+   "titulo": "Rushing Beat Shura",
+   "nomes_alternativos": [
+    "The Peace Keepers"
+   ],
+   "ano": 1994,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3648.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-11-05",
+   "observacoes": "Feita a partir da tradução de fã para o inglês de DackR (versão japonesa). Revisão: Eliza e Viking Spirit."
+  },
+  {
+   "titulo": "Ys III: Wanderers from Ys",
+   "nomes_alternativos": [],
+   "ano": 1991,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3615.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-10-29",
+   "observacoes": "Revisão: P.Kauan e Eliza."
+  },
+  {
+   "titulo": "Ys II: Ancient Ys Vanished - The Final Chapter",
+   "nomes_alternativos": [
+    "Ys II"
+   ],
+   "ano": 1988,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "nes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3532.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-10-08",
+   "observacoes": "Versão de Famicom."
+  },
+  {
+   "titulo": "Scramble Spirits",
+   "nomes_alternativos": [],
+   "ano": 1989,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "mastersystem"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3507.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-09-29"
+  },
+  {
+   "titulo": "Ys I: Ancient Ys Vanished",
+   "nomes_alternativos": [
+    "Ys"
+   ],
+   "ano": 1988,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "nes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3494.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-09-18",
+   "observacoes": "Versão de Famicom."
+  },
+  {
+   "titulo": "RoboCop 3",
+   "nomes_alternativos": [],
+   "ano": 1993,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "mastersystem"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3476.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-09-04"
+  },
+  {
+   "titulo": "Fray: Shugyou Hen",
+   "nomes_alternativos": [
+    "Fray Shugyou Hen"
+   ],
+   "ano": 1991,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gamegear"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3475.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-09-03"
+  },
+  {
+   "titulo": "Gekisha Boy",
+   "nomes_alternativos": [],
+   "ano": 1992,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pcengine"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3461.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-08-25"
+  },
+  {
+   "titulo": "Bloody Wolf",
+   "nomes_alternativos": [],
+   "ano": 1990,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pcengine"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3454.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-08-18"
+  },
+  {
+   "titulo": "Son Son II",
+   "nomes_alternativos": [],
+   "ano": 1989,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pcengine"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3447.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-08-14"
+  },
+  {
+   "titulo": "Double Dragon",
+   "nomes_alternativos": [],
+   "ano": 1990,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3445.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-08-12",
+   "observacoes": "Versão de Game Boy."
+  },
+  {
+   "titulo": "Dangan GB2",
+   "nomes_alternativos": [],
+   "ano": 2023,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gbc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3440.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-08-07"
+  },
+  {
+   "titulo": "Retroid",
+   "nomes_alternativos": [],
+   "ano": 2016,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3438.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-08-05"
+  },
+  {
+   "titulo": "Dangan",
+   "nomes_alternativos": [],
+   "ano": 2019,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3434.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-08-03"
+  },
+  {
+   "titulo": "Lock n' Chase",
+   "nomes_alternativos": [],
+   "ano": 1990,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3420.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-07-24",
+   "observacoes": "Versão de Game Boy."
+  },
+  {
+   "titulo": "Dragon Slayer",
+   "nomes_alternativos": [
+    "Dragon Slayer I"
+   ],
+   "ano": 1990,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3418.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-07-22",
+   "observacoes": "Versão de Game Boy."
+  },
+  {
+   "titulo": "Mortal Kombat",
+   "nomes_alternativos": [],
+   "ano": 1993,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "parcial",
+   "link": "https://www.romhacking.net.br/index.php?topic=3415.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-07-20",
+   "observacoes": "Versão de Game Boy. Tradução em 80%, segundo o tópico."
+  },
+  {
+   "titulo": "Rolan's Curse",
+   "nomes_alternativos": [],
+   "ano": 1992,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "parcial",
+   "link": "https://www.romhacking.net.br/index.php?topic=3409.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-07-16",
+   "observacoes": "Tradução em 90%, segundo o tópico."
+  },
+  {
+   "titulo": "Sunsoft Grand Prix",
+   "nomes_alternativos": [],
+   "ano": 1990,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3405.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-07-13"
+  },
+  {
+   "titulo": "Wizards & Warriors Chapter X: The Fortress of Fear",
+   "nomes_alternativos": [],
+   "ano": 1990,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3404.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-07-13"
+  },
+  {
+   "titulo": "Super Breakout",
+   "nomes_alternativos": [],
+   "ano": 1996,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3403.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-07-10",
+   "observacoes": "Versão de Game Boy."
+  },
+  {
+   "titulo": "Zen: Intergalactic Ninja",
+   "nomes_alternativos": [],
+   "ano": 1993,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3402.0",
+   "equipe": "W.Souza",
+   "lancamento": "2026-07-10",
+   "observacoes": "Versão de Game Boy."
+  }
+ ]
+}

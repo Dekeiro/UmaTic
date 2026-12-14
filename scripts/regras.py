@@ -29,7 +29,7 @@ PLATAFORMAS = {
     "nes", "snes", "n64", "gamecube", "wii", "wiiu", "switch", "switch2",
     "gb", "gbc", "gba", "nds", "3ds",
     "mastersystem", "megadrive", "segacd", "saturn", "dreamcast",
-    "sg1000", "gamegear", "32x", "pcengine", "neogeo", "3do", "colecovision", "msx", "arcade",
+    "sg1000", "gamegear", "32x", "pcengine", "neogeo", "3do", "colecovision", "msx", "arcade", "wonderswan",
 }
 
 CAMPOS_JOGO = {"id", "titulo", "ano", "nomes_alternativos", "ids", "traducoes", "adulto", "capa"}
