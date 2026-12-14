@@ -183,6 +183,7 @@ Sites que já autorizaram:
 | Turma STR Brasil (strbrgames.blogspot.com) | 13/12/2026 |
 | Solid One, do Fórum Unificado de Romhacking e Tradução (só as traduções dele) | 14/12/2026 |
 | Hawksd (W.Souza), do Fórum Unificado de Romhacking e Tradução (só as traduções dele) | 14/12/2026 |
+| Epion16 (Setor 16), do Fórum Unificado de Romhacking e Tradução | 14/12/2026 |
 
 ## Licença
 

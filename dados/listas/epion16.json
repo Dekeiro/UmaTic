@@ -1,0 +1,104 @@
+{
+ "fonte": "romhacking.net.br/epion16",
+ "url": "https://www.romhacking.net.br/index.php?action=profile;u=9052",
+ "coletado_em": "2026-12-14",
+ "verificado_em": "2026-12-14",
+ "nota": "Traduções do Epion16 (grupo Setor 16) no Fórum Unificado de Romhacking e Tradução, lidas à mão depois da autorização dele no tópico público (14/12/2026).",
+ "jogos": [
+  {
+   "titulo": "Fire Emblem: Fuuin no Tsurugi",
+   "nomes_alternativos": [
+    "Fire Emblem: The Binding Blade",
+    "Fire Emblem: A Espada do Selo"
+   ],
+   "ano": 2002,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gba"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3786.0",
+   "equipe": "Epion (Setor 16)",
+   "lancamento": "2026-12-14",
+   "observacoes": "Traduzida direto do japonês. Feita com apoio de inteligência artificial (Claude e Gemini, segundo o tópico), com direção, revisão e testes da equipe."
+  },
+  {
+   "titulo": "Breath of Fire III",
+   "nomes_alternativos": [],
+   "ano": 1997,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "ps1"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3780.0",
+   "equipe": "Setor 16",
+   "lancamento": "2026-12-13",
+   "observacoes": "Completa a tradução parcial que o Vantrox começou em 2019; roteiro conferido com o original japonês. Feita com apoio de inteligência artificial (Claude e Gemini, segundo o tópico), com direção, revisão e testes da equipe.",
+   "baseada_em": "Vantrox (tradução parcial de 2019)"
+  },
+  {
+   "titulo": "Dragon Warrior Monsters",
+   "nomes_alternativos": [
+    "Dragon Quest Monsters",
+    "Dragon Quest Monsters: Terry no Wonderland"
+   ],
+   "ano": 1999,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gbc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3779.0",
+   "equipe": "Setor 16",
+   "lancamento": "2026-12-13",
+   "observacoes": "Todo o texto traduzido, menos os créditos finais. Feita com apoio de inteligência artificial (Claude e Gemini, segundo o tópico), com direção, revisão e testes da equipe."
+  },
+  {
+   "titulo": "Fire Emblem: Thracia 776",
+   "nomes_alternativos": [
+    "Nova Trácia"
+   ],
+   "ano": 1999,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3729.0",
+   "equipe": "Setor 16",
+   "lancamento": "2026-11-29",
+   "observacoes": "Versão Nova Trácia: parte da beta 5.1 da Famitino e confere todo o roteiro com o japonês original. Feita com apoio de inteligência artificial (Claude e Gemini, segundo o tópico), com direção, revisão e testes da equipe.",
+   "baseada_em": "Famitino (beta 5.1: Jadan, Chatterine Snuggles, Tsumi, Johannmikes, Miacis)"
+  },
+  {
+   "titulo": "Azure Dreams",
+   "nomes_alternativos": [],
+   "ano": 1997,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "ps1"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3722.0",
+   "equipe": "Epion (Setor 16)",
+   "lancamento": "2026-11-26",
+   "observacoes": "Para a versão americana (SLUS-00614). Revisão em 75% no lançamento. Feita com apoio de inteligência artificial (Claude e Gemini, segundo o tópico), com direção, revisão e testes da equipe."
+  }
+ ]
+}

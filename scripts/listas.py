@@ -26,7 +26,7 @@ AVISO_PAGINA_GERAL = ("O link leva à página com todas as traduções do site, 
                       "jogo. Procure o jogo nela.")
 
 PASTA_LISTAS = Path(__file__).resolve().parent.parent / "dados" / "listas"
-ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json", "phantasie.json", "bitraiden.json", "strbrasil.json", "hawksd.json"]
+ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json", "phantasie.json", "bitraiden.json", "strbrasil.json", "hawksd.json", "epion16.json"]
 # Listas de sites que barram robôs: ficam guardadas, mas fora da API até o site autorizar.
 # Quando um site autorizar, é só tirar o arquivo daqui.
 AGUARDANDO_PERMISSAO = {"outerspace.json", "mypst.json", "nerdmaldito.json"}
@@ -38,6 +38,7 @@ NOTAS = {
     "bitraiden.blogspot.com": "",
     "strbrgames.blogspot.com": "",
     "romhacking.net.br/hawksd": "",
+    "romhacking.net.br/epion16": "",
     "dubdb.fandom.com": "Dublagem brasileira registrada na The Dubbing Database.",
     "forum.outerspace.com.br": "Listada como dublada no fórum OuterSpace.",
     "forum.mypst.com.br": "",  # a observação de cada jogo já cita o fórum
@@ -191,7 +192,7 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
             }
             if usos.get(item.get("link"), 0) > 1:
                 nova["link_pagina_geral"] = True
-            for campo in ("equipe", "versao", "lancamento"):
+            for campo in ("equipe", "versao", "lancamento", "baseada_em"):
                 if item.get(campo):
                     nova[campo] = item[campo]
             if lista.get("verificado_em"):  # lista do site da própria equipe, com autorização
