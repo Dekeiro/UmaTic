@@ -55,6 +55,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add dados/steam/importados.json
           git commit -m "Atualiza jogos com PT-BR importados da Steam"
+          # Alguém pode ter mudado o repositório durante a importação (ela demora).
+          git pull --rebase
           git push
           echo "mudou=true" >> "$GITHUB_OUTPUT"
 
