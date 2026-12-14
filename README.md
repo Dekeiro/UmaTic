@@ -168,6 +168,8 @@ Veja [CONTRIBUTING.md](CONTRIBUTING.md). O jeito mais fácil é abrir uma [Issue
 
 Antes de divulgar a UmaTic, estou pedindo autorização a cada site e equipe de onde vêm os dados. **Enquanto isso, a API mostra só os jogos da Steam e os cadastrados à mão.** Os dados das outras fontes ficam guardados no repositório e cada site volta para a API quando autorizar; quem não quiser, os dados dele são apagados. A lista das fontes liberadas fica em `dados/fontes_liberadas.yaml`.
 
+Tradutores e equipes podem autorizar pelo formulário [Autorizar o UmaTic](https://github.com/Dekeiro/UmaTic/issues/new?template=autorizacao.yml) (precisa de conta no GitHub). Quem não tem conta pode autorizar por mensagem.
+
 Sites que já autorizaram:
 
 | Site | Desde |

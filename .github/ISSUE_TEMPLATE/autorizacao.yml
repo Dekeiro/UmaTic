@@ -1,0 +1,64 @@
+name: Autorizar o UmaTic a listar as minhas traduções
+description: Para tradutores e equipes que concordam em aparecer no UmaTic
+title: "[Autorização] "
+labels: ["autorização"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado! Antes de autorizar, veja como o UmaTic funciona:
+
+        - **É uma base aberta (API).** O nome do jogo, a equipe, o que foi traduzido, a plataforma e o link para a sua página ficam públicos com licença CC BY-SA 4.0. Outros apps e sites podem reutilizar esses dados, sempre com crédito.
+        - **Só link, nada hospedado.** O UmaTic não guarda patches nem jogos, e nunca aponta para ROMs ou ISOs.
+        - **Registro histórico.** Se um dia você pedir, o link sai, mas o nome do jogo e o seu crédito continuam listados, marcados como "sem link a pedido".
+        - **Sem fins lucrativos.**
+
+        **Este formulário é público.** Não coloque e-mail, telefone, endereço ou outros dados pessoais.
+  - type: input
+    id: nome
+    attributes:
+      label: Seu nome ou apelido
+      description: Como você quer aparecer nos créditos.
+    validations:
+      required: true
+  - type: input
+    id: equipe
+    attributes:
+      label: Equipe ou grupo
+      description: Deixe em branco se trabalha sozinho.
+  - type: dropdown
+    id: quais
+    attributes:
+      label: Quais traduções você autoriza
+      options:
+        - Todas as minhas (ou da minha equipe)
+        - Só as que eu listar abaixo
+    validations:
+      required: true
+  - type: textarea
+    id: lista
+    attributes:
+      label: Traduções
+      description: Se escolheu "só as que eu listar", coloque uma por linha (jogo e plataforma). Nas feitas em equipe, diga se as outras pessoas também concordam.
+  - type: input
+    id: pagina
+    attributes:
+      label: Página oficial das traduções
+      description: Site, blog, tópico de fórum ou perfil onde as traduções são publicadas.
+      placeholder: "https://"
+    validations:
+      required: true
+  - type: textarea
+    id: condicoes
+    attributes:
+      label: Condições (opcional)
+      description: "Ex.: só link para o meu site; não listar tal jogo."
+  - type: checkboxes
+    id: concordo
+    attributes:
+      label: Confirmação
+      options:
+        - label: Li como o UmaTic funciona (base aberta, só link, registro histórico, sem fins lucrativos) e autorizo a listagem.
+          required: true
+        - label: Sou autor(a) dessas traduções ou faço parte da equipe que as fez.
+          required: true
