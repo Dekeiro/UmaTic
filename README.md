@@ -73,6 +73,7 @@ Se um jogo não estiver no catálogo, o endereço retorna erro 404.
 | `ano` | Ano de lançamento do jogo (opcional). Serve para separar jogos de mesmo nome, como um original e o remake |
 | `nomes_alternativos` | Outros nomes e abreviações (ex.: `GTA V`, `GTA 5`), para apps acharem o jogo pelo nome |
 | `ids` | Identificadores em outros bancos: `igdb` (cobre todas as plataformas), `steam` e `gog`. Todos são opcionais |
+| `capa` | Endereço da capa do jogo na Steam (a mesma da biblioteca da Steam), quando o jogo está na Steam. Pode ser `null` |
 | `adulto` | `true` quando a Steam classifica o jogo com conteúdo sexual ou nudez frequente (+18). Apps devem esconder esses jogos até a pessoa pedir para ver |
 
 O UmaTic não depende de nenhuma loja: jogos de qualquer plataforma entram no catálogo, tenham ou não página na Steam. Para achar um jogo, os apps podem comparar o nome digitado com `titulo` e `nomes_alternativos` da lista `jogos.json`.

@@ -147,7 +147,8 @@ def pedir_itens(appids):
     entrada = {
         "ids": [{"appid": a} for a in appids],
         "context": {"language": "english", "country_code": "US"},
-        "data_request": {"include_supported_languages": True, "include_reviews": True, "include_release": True},
+        "data_request": {"include_supported_languages": True, "include_reviews": True, "include_release": True,
+                         "include_assets": True},
     }
     url = URL_ITENS + "?" + urllib.parse.urlencode({"input_json": json.dumps(entrada, separators=(",", ":"))})
     return json.loads(pedir(url)).get("response", {}).get("store_items", [])
@@ -198,6 +199,19 @@ DESCRITORES_ADULTOS = {3, 4}
 
 def adulto(item):
     return bool(DESCRITORES_ADULTOS & set(item.get("content_descriptorids") or []))
+
+
+URL_IMAGENS = "https://shared.akamai.steamstatic.com/store_item_assets/"
+
+
+def capa_de(item):
+    """A capa da biblioteca da Steam (vertical); se o jogo não tiver, a imagem da loja."""
+    assets = item.get("assets") or {}
+    formato = assets.get("asset_url_format")
+    arquivo = assets.get("library_capsule") or assets.get("header")
+    if not formato or not arquivo:
+        return None
+    return URL_IMAGENS + formato.replace("${FILENAME}", arquivo)
 
 
 def avaliacoes_de(item):
@@ -293,6 +307,7 @@ def main():
                 "avaliacoes": avaliacoes,
                 "ano": ano_de(item),
                 **({"adulto": True} if adulto(item) else {}),
+                **({"capa": capa_de(item)} if capa_de(item) else {}),
             })
         if (i // POR_LOTE) % 20 == 0:
             print(f"  {min(i + POR_LOTE, len(appids))}/{len(appids)} consultados, {len(jogos)} aceitos, recusados: {motivos}", flush=True)

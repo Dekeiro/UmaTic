@@ -44,6 +44,10 @@
   .item a { display: block; padding: 0.75rem 0.9rem; background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; color: inherit; text-decoration: none; }
   .item a:hover, .item a:focus { border-color: var(--verde); }
   .titulo { font-weight: 600; }
+  .item a.com-capa { display: flex; gap: 0.8rem; align-items: stretch; }
+  .item .capa { width: 54px; height: 81px; object-fit: cover; border-radius: 6px; flex: none; background: var(--borda); }
+  .item .corpo { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; }
+  .jogo .capa-grande { width: 180px; max-width: 45%; border-radius: 10px; float: right; margin: 0 0 0.8rem 0.8rem; }
   .ano { color: var(--suave); font-weight: 400; }
   .selos { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.35rem; }
   .rodape-item { display: flex; align-items: flex-end; justify-content: space-between; gap: 0.6rem; }
@@ -140,6 +144,14 @@ function el(tag, props = {}, ...filhos) {
 function normalizar(s) {
   return (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
     .replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+// Capa vinda da Steam. Só aceita endereço da própria Steam; se não carregar, some.
+function imagemCapa(url, classe) {
+  if (!url || !/^https:\/\/shared\.(akamai|fastly|cloudflare)\.steamstatic\.com\//.test(url)) return null;
+  const img = el("img", { class: classe, src: url, alt: "", loading: "lazy", referrerpolicy: "no-referrer" });
+  img.addEventListener("error", () => img.remove());
+  return img;
 }
 
 function nomePlataforma(p) { return PLATAFORMAS[p] || p; }
@@ -254,7 +266,11 @@ function mostrarResultados() {
       ? el("span", { class: "equipes", title: eqs.join(", "), text: eqs.slice(0, 2).join(", ") + (eqs.length > 2 ? ` +${eqs.length - 2}` : "") })
       : null;
     const rodape = el("div", { class: "rodape-item" }, selosResumo(r, j.adulto), equipes);
-    lista.append(el("li", { class: "item" }, el("a", { href: "#/jogo/" + encodeURIComponent(j.id) }, titulo, rodape)));
+    const href = "#/jogo/" + encodeURIComponent(j.id);
+    const capa = imagemCapa(j.capa, "capa");
+    lista.append(el("li", { class: "item" }, capa
+      ? el("a", { href, class: "com-capa" }, capa, el("div", { class: "corpo" }, titulo, rodape))
+      : el("a", { href }, titulo, rodape)));
   }
   $("mais").hidden = achados.length <= mostrando;
 }
@@ -338,7 +354,7 @@ async function mostrarJogo(id) {
     if (j.ano) sub.push(String(j.ano));
     if (j.nomes_alternativos && j.nomes_alternativos.length) sub.push("também conhecido como " + j.nomes_alternativos.join(", "));
     if (j.adulto) sub.push("+18: conteúdo adulto, segundo a classificação da Steam");
-    const partes = [voltar, el("h2", { text: j.titulo }), el("p", { class: "sub", text: sub.join(" · ") })];
+    const partes = [voltar, imagemCapa(j.capa, "capa-grande"), el("h2", { text: j.titulo }), el("p", { class: "sub", text: sub.join(" · ") })];
     if (j.ids && j.ids.steam) {
       partes.push(el("p", {}, linkExterno(`https://store.steampowered.com/app/${Number(j.ids.steam)}/`, "Ver na Steam")));
     }
@@ -346,7 +362,7 @@ async function mostrarJogo(id) {
     const trads = [...(j.traducoes || [])].sort((a, b) => ordem(a) - ordem(b));
     if (!trads.length) partes.push(el("p", { class: "vazio", text: "Nenhuma tradução cadastrada." }));
     for (const t of trads) partes.push(cartaoTraducao(t));
-    tela.replaceChildren(...partes);
+    tela.replaceChildren(...partes.filter(Boolean));
     window.scrollTo(0, 0);
   } catch (e) {
     tela.replaceChildren(el("a", { class: "voltar", href: "#", text: "← Voltar à busca" }), el("p", { class: "erro", text: "Não foi possível abrir este jogo." }));

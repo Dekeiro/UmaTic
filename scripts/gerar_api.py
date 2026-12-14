@@ -171,6 +171,7 @@ def main():
             "nomes_alternativos": bruto.get("nomes_alternativos") or [],
             "ids": bruto.get("ids") or {},
             "adulto": bool(bruto.get("adulto")),
+            "capa": bruto.get("capa"),
             "traducoes": [limpar_traducao(t) for t in bruto["traducoes"]],
         }
         jogo["resumo"] = resumo(jogo)
@@ -188,6 +189,7 @@ def main():
             "nomes_alternativos": j["nomes_alternativos"],
             "ids": j["ids"],
             "adulto": j["adulto"],
+            "capa": j["capa"],
             "resumo": j["resumo"],
         }
         for j in jogos
