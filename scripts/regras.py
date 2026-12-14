@@ -32,7 +32,7 @@ PLATAFORMAS = {
     "sg1000", "gamegear", "32x", "pcengine", "neogeo", "3do", "colecovision", "msx", "arcade",
 }
 
-CAMPOS_JOGO = {"id", "titulo", "ano", "nomes_alternativos", "ids", "traducoes"}
+CAMPOS_JOGO = {"id", "titulo", "ano", "nomes_alternativos", "ids", "traducoes", "adulto"}
 CAMPOS_IDS = {"steam", "igdb", "gog"}
 CAMPOS_TRADUCAO = {
     "tipo", "componentes", "plataformas", "estagio", "status",
@@ -262,6 +262,8 @@ def juntar_importados(jogos, importados):
                 por_steam[appid] = alvo
             if not alvo.get("ano") and ano_imp:
                 alvo["ano"] = ano_imp
+            if imp.get("adulto"):
+                alvo["adulto"] = True
             # Só a tradução oficial de PC já conferida tem prioridade. Uma vinda de
             # lista da comunidade (sem verificado_em) não esconde o dado da Steam.
             tem_pc_oficial = any(
@@ -287,6 +289,8 @@ def juntar_importados(jogos, importados):
                 "ids": {"steam": appid},
                 "traducoes": [traducao],
             }
+            if imp.get("adulto"):
+                novo["adulto"] = True
             jogos.append(novo)
             registrar(novo)
             novos += 1

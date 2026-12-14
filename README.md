@@ -73,6 +73,7 @@ Se um jogo não estiver no catálogo, o endereço retorna erro 404.
 | `ano` | Ano de lançamento do jogo (opcional). Serve para separar jogos de mesmo nome, como um original e o remake |
 | `nomes_alternativos` | Outros nomes e abreviações (ex.: `GTA V`, `GTA 5`), para apps acharem o jogo pelo nome |
 | `ids` | Identificadores em outros bancos: `igdb` (cobre todas as plataformas), `steam` e `gog`. Todos são opcionais |
+| `adulto` | `true` quando a Steam classifica o jogo com conteúdo sexual ou nudez frequente (+18). Apps podem usar para esconder esses jogos |
 
 O UmaTic não depende de nenhuma loja: jogos de qualquer plataforma entram no catálogo, tenham ou não página na Steam. Para achar um jogo, os apps podem comparar o nome digitado com `titulo` e `nomes_alternativos` da lista `jogos.json`.
 
@@ -151,6 +152,8 @@ Toda quarta-feira (depois da manutenção semanal da Steam, às terças), o GitH
 - A importação também pode ser rodada na hora, em **Actions → Importar da Steam → Run workflow**.
 
 Também entram, com qualquer número de avaliações, os jogos dos curadores da Steam [Jogos Dublados em Português](https://store.steampowered.com/curator/31463022/) e [Dublados em PTBR](https://store.steampowered.com/curator/7895438/), sempre conferindo na própria Steam que o jogo tem PT-BR.
+
+Jogos adultos também entram: a busca da Steam os esconde de quem não está logado, e o importador pede a lista completa. Eles vêm marcados com `adulto: true` e aparecem com o selo **+18** no site.
 
 ## Registro histórico
 

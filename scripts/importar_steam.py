@@ -113,6 +113,8 @@ def _buscar_em_ordem(ordem, appids, vistos, max_paginas=None):
             "count": POR_PAGINA,
             "supportedlang": "brazilian",
             "category1": 998,  # só jogos
+            # Sem isto, a busca esconde os jogos adultos de quem não está logado.
+            "ignore_preferences": 1,
             "infinite": 1,
             "cc": "us",
             "l": "english",
@@ -187,6 +189,15 @@ def ptbr_de(item):
                 componentes.append("dublagem")
             return componentes
     return []
+
+
+# Classificações de conteúdo da Steam que marcam o jogo como +18:
+# 3 = conteúdo sexual só para adultos, 4 = nudez ou conteúdo sexual frequente.
+DESCRITORES_ADULTOS = {3, 4}
+
+
+def adulto(item):
+    return bool(DESCRITORES_ADULTOS & set(item.get("content_descriptorids") or []))
 
 
 def avaliacoes_de(item):
@@ -281,6 +292,7 @@ def main():
                 "componentes": componentes,
                 "avaliacoes": avaliacoes,
                 "ano": ano_de(item),
+                **({"adulto": True} if adulto(item) else {}),
             })
         if (i // POR_LOTE) % 20 == 0:
             print(f"  {min(i + POR_LOTE, len(appids))}/{len(appids)} consultados, {len(jogos)} aceitos, recusados: {motivos}", flush=True)

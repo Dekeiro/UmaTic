@@ -164,8 +164,9 @@ function textoComLinks(texto) {
   return frag;
 }
 
-function selosResumo(r) {
+function selosResumo(r, adulto) {
   const selos = [];
+  if (adulto) selos.push(el("span", { class: "selo aviso", title: "Conteúdo adulto, segundo a classificação da Steam", text: "+18" }));
   const of = Object.keys(COMPONENTES).filter((c) => r.oficial && r.oficial[c]);
   const fa = Object.keys(COMPONENTES).filter((c) => r.fa && r.fa[c]);
   if (of.length) selos.push(el("span", { class: "selo oficial", text: "Oficial: " + of.join(", ") }));
@@ -249,7 +250,7 @@ function mostrarResultados() {
     const equipes = eqs.length
       ? el("span", { class: "equipes", title: eqs.join(", "), text: eqs.slice(0, 2).join(", ") + (eqs.length > 2 ? ` +${eqs.length - 2}` : "") })
       : null;
-    const rodape = el("div", { class: "rodape-item" }, selosResumo(r), equipes);
+    const rodape = el("div", { class: "rodape-item" }, selosResumo(r, j.adulto), equipes);
     lista.append(el("li", { class: "item" }, el("a", { href: "#/jogo/" + encodeURIComponent(j.id) }, titulo, rodape)));
   }
   $("mais").hidden = achados.length <= mostrando;
@@ -332,6 +333,7 @@ async function mostrarJogo(id) {
     const sub = [];
     if (j.ano) sub.push(String(j.ano));
     if (j.nomes_alternativos && j.nomes_alternativos.length) sub.push("também conhecido como " + j.nomes_alternativos.join(", "));
+    if (j.adulto) sub.push("+18: conteúdo adulto, segundo a classificação da Steam");
     const partes = [voltar, el("h2", { text: j.titulo }), el("p", { class: "sub", text: sub.join(" · ") })];
     if (j.ids && j.ids.steam) {
       partes.push(el("p", {}, linkExterno(`https://store.steampowered.com/app/${Number(j.ids.steam)}/`, "Ver na Steam")));
