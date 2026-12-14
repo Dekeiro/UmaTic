@@ -84,6 +84,7 @@
         <button class="chip" data-filtro="dublagem" aria-pressed="false">Com dublagem</button>
         <button class="chip" data-filtro="oficial" aria-pressed="false">Oficial</button>
         <button class="chip" data-filtro="fa" aria-pressed="false">De fã</button>
+        <button class="chip" data-filtro="adulto" aria-pressed="false" title="Mostra também os jogos com conteúdo adulto">+18</button>
         <select id="plataforma" aria-label="Plataforma"><option value="">Todas as plataformas</option></select>
       </div>
     </div>
@@ -125,7 +126,7 @@ const POR_PAGINA = 50;
 const $ = (id) => document.getElementById(id);
 let catalogo = null;
 let mostrando = POR_PAGINA;
-const filtros = { dublagem: false, oficial: false, fa: false };
+const filtros = { dublagem: false, oficial: false, fa: false, adulto: false };
 
 function el(tag, props = {}, ...filhos) {
   const e = document.createElement(tag);
@@ -205,6 +206,8 @@ function buscar() {
   const termos = q ? q.split(" ") : [];
   const achados = [];
   for (const j of catalogo) {
+    // Jogos +18 ficam escondidos, como se não existissem, até ativar o filtro.
+    if (j.adulto && !filtros.adulto) continue;
     const r = j.resumo || {};
     if (termos.length && !termos.every((t) => j._busca.includes(t))) continue;
     if (plat && !(r.plataformas || []).includes(plat)) continue;
@@ -233,10 +236,10 @@ function mostrarResultados() {
   if (!catalogo) return;
   const lista = $("resultados");
   const achados = buscar();
-  const temFiltro = $("q").value.trim() || $("plataforma").value || Object.values(filtros).some(Boolean);
+  const temFiltro = $("q").value.trim() || $("plataforma").value || Object.entries(filtros).some(([k, v]) => v && k !== "adulto");
   lista.replaceChildren();
   if (!temFiltro) {
-    $("contagem").textContent = `${catalogo.length.toLocaleString("pt-BR")} jogos no catálogo. Digite o nome de um jogo ou use os filtros.`;
+    $("contagem").textContent = `${catalogo.filter((j) => filtros.adulto || !j.adulto).length.toLocaleString("pt-BR")} jogos no catálogo. Digite o nome de um jogo ou use os filtros.`;
     $("mais").hidden = true;
     return;
   }
@@ -327,6 +330,7 @@ async function mostrarJogo(id) {
     const resp = await fetch("v1/jogos/" + encodeURIComponent(id) + ".json", { cache: "no-cache" });
     if (!resp.ok) throw new Error(resp.status);
     const j = await resp.json();
+    if (j.adulto && !filtros.adulto) throw new Error(404);
     document.title = `${j.titulo} — UmaTic`;
     const voltar = el("a", { class: "voltar", href: "#", text: "← Voltar à busca" });
     voltar.addEventListener("click", (e) => { if (history.length > 1 && sessionStorage.getItem("veioDaBusca")) { e.preventDefault(); history.back(); } });
