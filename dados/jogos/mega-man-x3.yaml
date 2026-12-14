@@ -1,0 +1,18 @@
+id: mega-man-x3
+titulo: "Mega Man X3"
+ano: 1995
+nomes_alternativos:
+  - "Megaman X3"
+  - "Rockman X3"
+
+traducoes:
+  - tipo: fa
+    componentes: [texto]
+    plataformas: [snes]
+    estagio: completa
+    status: lancada
+    equipe: Solid One
+    lancamento: 2019-10
+    link: "https://www.romhacking.net.br/index.php?topic=1307.0"
+    fonte: "Fórum Unificado de Romhacking e Tradução (autorização do Solid One por MP em 14/12/2026)"
+    verificado_em: 2026-12-14

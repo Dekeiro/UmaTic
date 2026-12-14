@@ -179,6 +179,7 @@ Sites que já autorizaram:
 | Phantasie Translate (phantasietranslate.com.br) | 12/12/2026 |
 | Bit.Raiden (bitraiden.blogspot.com) | 13/12/2026 |
 | Turma STR Brasil (strbrgames.blogspot.com) | 13/12/2026 |
+| Solid One, do Fórum Unificado de Romhacking e Tradução (só as traduções dele) | 14/12/2026 |
 
 ## Licença
 
