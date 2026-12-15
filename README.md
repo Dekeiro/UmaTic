@@ -191,6 +191,7 @@ Sites que já autorizaram:
 | Naruto Legacy Brasil (narutobrasil.vercel.app) | 15/12/2026 |
 | JeanKasoki, da XEX BRASIL | 15/12/2026 |
 | João13 (joao13traducoes.com), também como link sem login para posts originais que pedem login | 15/12/2026 |
+| XEX BRASIL (grupo no Telegram; as traduções aparecem pelo João13 e pelo JeanKasoki) | 15/12/2026 |
 
 ## Licença
 
