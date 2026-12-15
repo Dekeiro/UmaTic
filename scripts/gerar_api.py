@@ -94,6 +94,60 @@ def _nomes(t):
     return {re.sub(r"[^a-z0-9]", "", n.lower()) for n in equipes_de([t])} - {""}
 
 
+def _chave(titulo):
+    return re.sub(r"[^a-z0-9]", "", (titulo or "").lower())
+
+
+def _juntar(alvo, outro):
+    for t in outro["traducoes"]:
+        if t not in alvo["traducoes"]:
+            alvo["traducoes"].append(t)
+    for n in [outro["titulo"], *(outro.get("nomes_alternativos") or [])]:
+        if n != alvo["titulo"] and n not in (alvo.setdefault("nomes_alternativos", [])):
+            alvo["nomes_alternativos"].append(n)
+    for k, v in (outro.get("ids") or {}).items():
+        alvo.setdefault("ids", {}).setdefault(k, v)
+    for k in ("ano", "capa"):
+        if not alvo.get(k) and outro.get(k):
+            alvo[k] = outro[k]
+    alvo["adulto"] = bool(alvo.get("adulto") or outro.get("adulto"))
+
+
+def unificar_repetidos(jogos):
+    """Junta jogos que são o mesmo e ficaram separados: mesmo nome sem espaços e
+    pontuação (Rockman ZX / Rock Man ZX) e ano igual, vizinho (até 2 anos) ou ausente,
+    sem dois ids da Steam diferentes; e os pares listados em dados/unificar.yaml."""
+    arq = RAIZ / "dados" / "unificar.yaml"
+    manual = (yaml.safe_load(arq.read_text(encoding="utf-8")) or {}) if arq.exists() else {}
+    por_id = {j["id"]: j for j in jogos}
+    fora = set()
+    for de, para in manual.items():
+        if de in por_id and para in por_id and de != para:
+            _juntar(por_id[para], por_id[de])
+            fora.add(de)
+    grupos = {}
+    for j in jogos:
+        if j["id"] not in fora:
+            grupos.setdefault(_chave(j["titulo"]), []).append(j)
+    for lista in grupos.values():
+        lista.sort(key=lambda j: (not (j.get("ids") or {}).get("steam"), j["id"]))
+        for i, a in enumerate(lista):
+            if a["id"] in fora:
+                continue
+            for b in lista[i + 1:]:
+                if b["id"] in fora:
+                    continue
+                sa, sb = (a.get("ids") or {}).get("steam"), (b.get("ids") or {}).get("steam")
+                if sa and sb and sa != sb:
+                    continue
+                ya, yb = a.get("ano"), b.get("ano")
+                if ya and yb and abs(ya - yb) > 2:
+                    continue
+                _juntar(a, b)
+                fora.add(b["id"])
+    return [j for j in jogos if j["id"] not in fora], len(fora)
+
+
 def juntar_link_sem_login(jogos):
     """Quando a página original pede login (fórum, Discord, Telegram, WhatsApp) e um site
     autorizado tem a MESMA tradução (mesma plataforma e mesma equipe) numa página aberta,
@@ -203,6 +257,8 @@ def main():
     for fonte, (add, nov) in contagem.items():
         print(f"{fonte}: {add} tradução(ões) de fã, {nov} jogo(s) novo(s).")
 
+    todos, unidos = unificar_repetidos(todos)
+    print(f"Jogos repetidos unificados: {unidos}.")
     juntadas = juntar_link_sem_login(todos)
     print(f"Links sem login juntados ao post original: {juntadas}.")
 
