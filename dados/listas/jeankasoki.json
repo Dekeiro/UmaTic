@@ -1,0 +1,199 @@
+{
+ "fonte": "jeankasoki.github.io",
+ "url": "https://jeankasoki.github.io/traducoes/",
+ "coletado_em": "2026-12-15",
+ "verificado_em": "2026-12-15",
+ "nota": "Traduções do JeanKasoki (XEX BRASIL), lidas à mão depois da autorização dele pelo Telegram (15/12/2026). Listadas sem link. X-Men Legends ainda em desenvolvimento, fica de fora.",
+ "jogos": [
+  {
+   "titulo": "Naruto Shippuden: Ultimate Ninja Storm 2",
+   "nomes_alternativos": [
+    "Naruto Storm 2"
+   ],
+   "ano": 2010,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox360",
+    "ps3"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)",
+   "baseada_em": "Naruto Legacy Brasil"
+  },
+  {
+   "titulo": "Naruto Shippuden: Ultimate Ninja Storm Generations",
+   "nomes_alternativos": [
+    "Naruto Storm Generations"
+   ],
+   "ano": 2012,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox360",
+    "ps3"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)"
+  },
+  {
+   "titulo": "Prototype",
+   "nomes_alternativos": [],
+   "ano": 2009,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox360"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)"
+  },
+  {
+   "titulo": "Prototype 2",
+   "nomes_alternativos": [
+    "Prototype 2: Radnet Edition"
+   ],
+   "ano": 2012,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox360"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)"
+  },
+  {
+   "titulo": "Saints Row",
+   "nomes_alternativos": [],
+   "ano": 2006,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox360"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)"
+  },
+  {
+   "titulo": "Spider-Man: Edge of Time",
+   "nomes_alternativos": [],
+   "ano": 2011,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox360",
+    "ps3"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)"
+  },
+  {
+   "titulo": "Spider-Man: Shattered Dimensions",
+   "nomes_alternativos": [],
+   "ano": 2010,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox360",
+    "ps3"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)"
+  },
+  {
+   "titulo": "Spider-Man: Web of Shadows",
+   "nomes_alternativos": [],
+   "ano": 2008,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox360",
+    "ps3"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)"
+  },
+  {
+   "titulo": "The Amazing Spider-Man",
+   "nomes_alternativos": [],
+   "ano": 2012,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox360",
+    "ps3",
+    "psvita"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)"
+  },
+  {
+   "titulo": "Marvel: Ultimate Alliance",
+   "nomes_alternativos": [
+    "Marvel Ultimate Alliance Gold Edition"
+   ],
+   "ano": 2006,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox",
+    "xbox360",
+    "ps3"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)"
+  },
+  {
+   "titulo": "Star Wars: The Force Unleashed",
+   "nomes_alternativos": [
+    "Star Wars: The Force Unleashed - Ultimate Sith Edition"
+   ],
+   "ano": 2008,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox360"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)"
+  },
+  {
+   "titulo": "Star Wars: The Force Unleashed II",
+   "nomes_alternativos": [
+    "Star Wars: The Force Unleashed II - Collector's Edition"
+   ],
+   "ano": 2010,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "xbox360"
+   ],
+   "estagio": "completa",
+   "equipe": "JeanKasoki (XEX BRASIL)"
+  }
+ ]
+}
