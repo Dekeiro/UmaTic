@@ -89,7 +89,7 @@
         <button class="chip" data-filtro="dublagem" aria-pressed="false">Com dublagem</button>
         <button class="chip" data-filtro="oficial" aria-pressed="false">Oficial</button>
         <button class="chip" data-filtro="fa" aria-pressed="false">De fã</button>
-        <button class="chip" data-filtro="adulto" aria-pressed="false" title="Mostra também os jogos com conteúdo adulto">+18</button>
+        <button class="chip" data-filtro="adulto" aria-pressed="false" title="Clique para esconder de novo os jogos com conteúdo adulto" hidden>+18</button>
         <select id="plataforma" aria-label="Plataforma"><option value="">Todas as plataformas</option></select>
       </div>
     </div>
@@ -105,6 +105,7 @@
   <p><strong>Projeto pessoal</strong>: uma prova de conceito feita no tempo livre por uma pessoa que não é desenvolvedora; todo o código foi feito pelo Claude, a IA da Anthropic. Os dados são coletados de lojas e sites de tradução e podem ter erros.</p>
   <p><strong>O UmaTic não tem e nunca terá fins lucrativos.</strong> No momento, não aceita doações. Se um dia houver algum custo, como um domínio próprio, qualquer ajuda será usada só para isso, com prestação de contas pública. Se alguém pedir dinheiro em nome do UmaTic hoje, não sou eu.</p>
   <p>É de uma equipe de tradução e quer corrigir, tirar o link ou mudar o crédito? <a href="https://github.com/Dekeiro/UmaTic/issues/new?template=correcao.yml" rel="noopener">Abra um pedido de correção</a> (precisa de uma conta gratuita no GitHub).</p>
+  <p><a href="#" id="ativar-adulto">Mostrar jogos com conteúdo adulto (+18)</a></p>
   <p>Para desenvolvedores, a API está em <code>v1/</code>: <a href="v1/jogos.json">jogos.json</a>, <code>v1/jogos/{id}.json</code>, <code>v1/steam/{appid}.json</code>, <a href="v1/info.json">info.json</a>. Documentação: <a href="https://github.com/Dekeiro/UmaTic" rel="noopener">github.com/Dekeiro/UmaTic</a>.</p>
   <p>Dados sob a licença <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" rel="noopener license">CC BY-SA 4.0</a> (use à vontade, dando crédito à UmaTic e mantendo a mesma licença). Código sob a <a href="https://github.com/Dekeiro/UmaTic/blob/main/LICENSE" rel="noopener">GPL-3.0</a>.</p>
 </footer>
@@ -286,8 +287,28 @@ document.querySelectorAll(".chip[data-filtro]").forEach((b) => b.addEventListene
   const f = b.dataset.filtro;
   filtros[f] = !filtros[f];
   b.setAttribute("aria-pressed", String(filtros[f]));
+  if (f === "adulto") mostrarBotaoAdulto();
   mostrando = POR_PAGINA; guardarBusca(); mostrarResultados();
 }));
+
+// O botão +18 fica escondido; só aparece depois que a pessoa ativa pelo link do rodapé.
+function mostrarBotaoAdulto() {
+  $("ativar-adulto").parentElement.hidden = filtros.adulto;
+  document.querySelector('.chip[data-filtro="adulto"]').hidden = !filtros.adulto;
+}
+$("ativar-adulto").addEventListener("click", (e) => {
+  e.preventDefault();
+  if (!confirmarIdade()) return;
+  filtros.adulto = true;
+  document.querySelector('.chip[data-filtro="adulto"]').setAttribute("aria-pressed", "true");
+  mostrarBotaoAdulto();
+  mostrando = POR_PAGINA; guardarBusca();
+  if (location.hash.startsWith("#/jogo/")) location.hash = "#"; else mostrarResultados();
+  window.scrollTo(0, 0);
+});
+function confirmarIdade() {
+  return window.confirm("Esses jogos têm conteúdo sexual ou nudez, segundo a classificação da Steam. Você tem 18 anos ou mais?");
+}
 $("mais").addEventListener("click", () => { mostrando += POR_PAGINA; mostrarResultados(); });
 
 // A busca fica no endereço (#?q=...), para dar para compartilhar e voltar.
@@ -307,6 +328,7 @@ function lerBusca(params) {
     filtros[k] = params.get(k) === "1";
     document.querySelector(`.chip[data-filtro="${k}"]`).setAttribute("aria-pressed", String(filtros[k]));
   }
+  mostrarBotaoAdulto();
 }
 
 // ---------- página do jogo ----------
