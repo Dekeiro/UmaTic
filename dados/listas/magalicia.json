@@ -1,0 +1,171 @@
+{
+ "fonte": "romhacking.net.br/magalicia",
+ "url": "https://www.romhacking.net.br/index.php?action=profile;u=176",
+ "coletado_em": "2026-12-15",
+ "verificado_em": "2026-12-15",
+ "nota": "Traduções da Magalicia (assina como Magall) no Fórum Unificado de Romhacking e Tradução, lidas à mão depois da autorização no tópico público (14/12/2026). Entram só as feitas apenas por ela; as feitas com outras pessoas aguardam a autorização delas.",
+ "jogos": [
+  {
+   "titulo": "007: Quantum of Solace",
+   "nomes_alternativos": [],
+   "ano": 2008,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "nds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3785.0",
+   "equipe": "Magall",
+   "lancamento": "2026-12-13"
+  },
+  {
+   "titulo": "Shinobi III: Return of the Ninja Master",
+   "nomes_alternativos": [
+    "Super Shinobi II"
+   ],
+   "ano": 1993,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "megadrive"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3716.0",
+   "equipe": "Magall",
+   "lancamento": "2026-11-23",
+   "observacoes": "Tem também uma versão opcional que facilita o pulo duplo."
+  },
+  {
+   "titulo": "Tetris",
+   "nomes_alternativos": [],
+   "ano": 1989,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3699.0",
+   "equipe": "Magall",
+   "lancamento": "2026-11-17",
+   "observacoes": "Versão de Game Boy."
+  },
+  {
+   "titulo": "Barbie: Game Girl",
+   "nomes_alternativos": [
+    "Barbie Game Girl"
+   ],
+   "ano": 1992,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3666.0",
+   "equipe": "Magall",
+   "lancamento": "2026-11-10"
+  },
+  {
+   "titulo": "Aerostar",
+   "nomes_alternativos": [],
+   "ano": 1991,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3665.0",
+   "equipe": "Magall",
+   "lancamento": "2026-11-09",
+   "observacoes": "Releitura de um projeto antigo do Patryckpo.",
+   "baseada_em": "Patryckpo"
+  },
+  {
+   "titulo": "Batman: The Animated Series",
+   "nomes_alternativos": [],
+   "ano": 1993,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3654.0",
+   "equipe": "Magall",
+   "lancamento": "2026-11-06",
+   "observacoes": "Versão de Game Boy. Segundo o autor, usou inteligência artificial como apoio para documentar rotinas do jogo durante o romhacking."
+  },
+  {
+   "titulo": "Awaria",
+   "nomes_alternativos": [],
+   "ano": 2024,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=2928.0",
+   "equipe": "Magall",
+   "lancamento": "2024-12-21",
+   "observacoes": "O jogo é gratuito. Revisão em 80% no lançamento."
+  },
+  {
+   "titulo": "Mega Man: Dr. Wily's Revenge",
+   "nomes_alternativos": [
+    "Mega Man I",
+    "Rockman World"
+   ],
+   "ano": 1991,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=2666.0",
+   "equipe": "Magall",
+   "lancamento": "2024-02-05",
+   "observacoes": "Nomes de ataques e inimigos ficaram em inglês."
+  },
+  {
+   "titulo": "Mega Man: Dr. Wily's Revenge",
+   "nomes_alternativos": [
+    "Mega Man I",
+    "Rockman World"
+   ],
+   "ano": 1991,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gbc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=2667.0",
+   "equipe": "Magall",
+   "lancamento": "2024-02-05",
+   "observacoes": "Tradução aplicada sobre o hack colorido de Game Boy Color feito por Specialagentape."
+  }
+ ]
+}
