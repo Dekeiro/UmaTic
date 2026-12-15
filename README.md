@@ -186,6 +186,7 @@ Sites que já autorizaram:
 | Epion16 (Setor 16), do Fórum Unificado de Romhacking e Tradução | 14/12/2026 |
 | Magalicia (Magall), do Fórum Unificado de Romhacking e Tradução (só as traduções dela) | 14/12/2026 |
 | Central de Traduções (centraldetraducoes.net.br) | 14/12/2026 |
+| Naruto Legacy Brasil (narutobrasil.vercel.app) | 15/12/2026 |
 
 ## Licença
 

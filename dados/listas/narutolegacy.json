@@ -1,0 +1,29 @@
+{
+ "fonte": "narutobrasil.vercel.app",
+ "url": "https://narutobrasil.vercel.app/",
+ "coletado_em": "2026-12-15",
+ "verificado_em": "2026-12-15",
+ "nota": "Tradução do site da Naruto Legacy Brasil, lida à mão depois da autorização do grupo pelo Discord (15/12/2026). A adaptação para PS3 é da XEX BRASIL e fica de fora até eles autorizarem.",
+ "jogos": [
+  {
+   "titulo": "Naruto Shippuden: Ultimate Ninja Storm 2",
+   "nomes_alternativos": [
+    "Naruto Storm 2",
+    "NSUNS2"
+   ],
+   "ano": 2010,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc"
+   ],
+   "estagio": "completa",
+   "link": "https://narutobrasil.vercel.app/htmls/tradu%C3%A7ao-storm-2.html",
+   "equipe": "Naruto Legacy Brasil (Weguer), Immegax, Colet, Akinox10",
+   "versao": "1.0",
+   "observacoes": "Feita do inglês, usando como referência os termos da dublagem e das legendas oficiais e de Storm 3, 4 e Connections. Segundo o grupo, usou inteligência artificial para padronizar textos e fazer substituições repetidas, conferindo tudo depois no jogo. Testada na versão da Steam."
+  }
+ ]
+}
