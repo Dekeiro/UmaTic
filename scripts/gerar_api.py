@@ -35,7 +35,10 @@ def limpar_traducao(t):
         "lancamento": texto_data(t.get("lancamento")),
         "descontinuada_em": texto_data(t.get("descontinuada_em")),
         "link": t.get("link"),
+        "link_requer_login": precisa_login(t.get("link")),
         "link_pagina_geral": bool(t.get("link_pagina_geral")),
+        "link_original": t.get("link_original"),
+        "link_original_requer_login": precisa_login(t.get("link_original")),
         "fonte": t.get("fonte"),
         "verificado_em": texto_data(t.get("verificado_em")),
         "verificado": bool(t.get("verificado_em")),
@@ -74,6 +77,44 @@ def equipes_de(traducoes):
             if nome and nome.lower() not in (v.lower() for v in vistas):
                 vistas.append(nome)
     return vistas
+
+
+# Páginas que só mostram o download para quem tem conta ou entrou no grupo.
+RE_LOGIN = re.compile(
+    r"^https?://(www\.)?("
+    r"romhacking\.net\.br/|discord\.(gg|com)/|t\.me/|telegram\.me/|"
+    r"chat\.whatsapp\.com/|(www\.)?facebook\.com/groups/)", re.I)
+
+
+def precisa_login(link):
+    return bool(link) and bool(RE_LOGIN.match(link))
+
+
+def _nomes(t):
+    return {re.sub(r"[^a-z0-9]", "", n.lower()) for n in equipes_de([t])} - {""}
+
+
+def juntar_link_sem_login(jogos):
+    """Quando a página original pede login (fórum, Discord, Telegram, WhatsApp) e um site
+    autorizado tem a MESMA tradução (mesma plataforma e mesma equipe) numa página aberta,
+    as duas viram uma tradução só: o link aberto fica como principal e o post original
+    como link_original. Devolve quantas foram juntadas."""
+    juntadas = 0
+    for j in jogos:
+        trads = j["traducoes"]
+        for a in list(trads):
+            if a not in trads or a["tipo"] != "fa" or a.get("link_original") or not precisa_login(a.get("link")):
+                continue
+            for b in trads:
+                if (b is a or b["tipo"] != "fa" or not b.get("link") or precisa_login(b["link"])
+                        or not set(a["plataformas"]) & set(b["plataformas"]) or not _nomes(a) & _nomes(b)):
+                    continue
+                a["link_original"], a["link"] = a["link"], b["link"]
+                a["link_pagina_geral"] = bool(b.get("link_pagina_geral"))
+                trads.remove(b)
+                juntadas += 1
+                break
+    return juntadas
 
 
 ASSINATURA = "Dados da UmaTic - https://github.com/Dekeiro/UmaTic"
@@ -161,6 +202,9 @@ def main():
     todos, contagem = juntar_listas(todos, listas, tipos=("fa",))
     for fonte, (add, nov) in contagem.items():
         print(f"{fonte}: {add} tradução(ões) de fã, {nov} jogo(s) novo(s).")
+
+    juntadas = juntar_link_sem_login(todos)
+    print(f"Links sem login juntados ao post original: {juntadas}.")
 
     jogos = []
     for bruto in sorted(todos, key=lambda j: j["id"]):

@@ -37,7 +37,7 @@ CAMPOS_IDS = {"steam", "igdb", "gog"}
 CAMPOS_TRADUCAO = {
     "tipo", "componentes", "plataformas", "estagio", "status",
     "equipe", "versao", "versao_jogo", "baseada_em",
-    "lancamento", "descontinuada_em", "link",
+    "lancamento", "descontinuada_em", "link", "link_original",
     "fonte", "verificado_em", "observacoes", "link_pagina_geral",
 }
 

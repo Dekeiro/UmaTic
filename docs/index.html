@@ -44,6 +44,7 @@
   .item a { display: block; padding: 0.75rem 0.9rem; background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; color: inherit; text-decoration: none; }
   .item a:hover, .item a:focus { border-color: var(--verde); }
   .titulo { font-weight: 600; }
+  .botao.secundario { background: transparent; color: inherit; border: 1px solid var(--borda); margin-left: 0.5rem; }
   .item a.com-capa { display: flex; gap: 0.8rem; align-items: stretch; }
   .item .capa { width: 54px; height: 81px; object-fit: cover; border-radius: 6px; flex: none; background: var(--borda); }
   .item .corpo { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; }
@@ -334,7 +335,14 @@ function cartaoTraducao(t) {
   if (t.observacoes) cartao.append(el("p", { class: "obs" }, textoComLinks(t.observacoes)));
   const href = t.link && linkSeguro(t.link);
   if (href) {
-    cartao.append(el("a", { class: "botao", href, target: "_blank", rel: "noopener noreferrer nofollow", text: t.link_pagina_geral ? "Abrir lista de traduções do site" : "Abrir página da tradução" }));
+    const texto = t.link_requer_login ? "Abrir post original (precisa de login)"
+      : t.link_pagina_geral ? "Abrir lista de traduções do site" : "Abrir página da tradução";
+    cartao.append(el("a", { class: "botao", href, target: "_blank", rel: "noopener noreferrer nofollow", text: texto }));
+  }
+  const original = t.link_original && linkSeguro(t.link_original);
+  if (original) {
+    cartao.append(el("a", { class: "botao secundario", href: original, target: "_blank", rel: "noopener noreferrer nofollow",
+      text: t.link_original_requer_login ? "Post original (precisa de login)" : "Post original" }));
   }
   return cartao;
 }

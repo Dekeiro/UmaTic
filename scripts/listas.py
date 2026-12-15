@@ -195,7 +195,7 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
             }
             if usos.get(item.get("link"), 0) > 1:
                 nova["link_pagina_geral"] = True
-            for campo in ("equipe", "versao", "lancamento", "baseada_em"):
+            for campo in ("equipe", "versao", "lancamento", "baseada_em", "link_original"):
                 if item.get(campo):
                     nova[campo] = item[campo]
             if lista.get("verificado_em"):  # lista do site da própria equipe, com autorização
