@@ -26,7 +26,7 @@ AVISO_PAGINA_GERAL = ("O link leva à página com todas as traduções do site, 
                       "jogo. Procure o jogo nela.")
 
 PASTA_LISTAS = Path(__file__).resolve().parent.parent / "dados" / "listas"
-ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json", "phantasie.json", "bitraiden.json", "strbrasil.json", "hawksd.json", "epion16.json", "magalicia.json", "narutolegacy.json", "jeankasoki.json"]
+ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json", "phantasie.json", "bitraiden.json", "strbrasil.json", "hawksd.json", "epion16.json", "magalicia.json", "narutolegacy.json", "jeankasoki.json", "hyd.json"]
 # Listas de sites que barram robôs: ficam guardadas, mas fora da API até o site autorizar.
 # Quando um site autorizar, é só tirar o arquivo daqui.
 AGUARDANDO_PERMISSAO = {"outerspace.json", "mypst.json", "nerdmaldito.json"}
@@ -42,6 +42,7 @@ NOTAS = {
     "romhacking.net.br/magalicia": "",
     "narutobrasil.vercel.app": "",
     "jeankasoki.github.io": "",
+    "romhacking.net.br/hyd": "",
     "dubdb.fandom.com": "Dublagem brasileira registrada na The Dubbing Database.",
     "forum.outerspace.com.br": "Listada como dublada no fórum OuterSpace.",
     "forum.mypst.com.br": "",  # a observação de cada jogo já cita o fórum

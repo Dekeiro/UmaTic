@@ -1,0 +1,105 @@
+{
+ "fonte": "romhacking.net.br/hyd",
+ "url": "https://www.romhacking.net.br/index.php?action=profile;u=4980",
+ "coletado_em": "2026-12-16",
+ "verificado_em": "2026-12-16",
+ "nota": "Traduções do Hyd~ no Fórum Unificado de Romhacking e Tradução, lidas à mão depois da autorização dele no tópico público (16/12/2026).",
+ "jogos": [
+  {
+   "titulo": "The Amazing Spider-Man",
+   "nomes_alternativos": [
+    "Spider-Man"
+   ],
+   "ano": 1990,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3701.0",
+   "equipe": "Hyd~",
+   "lancamento": "2026-11-18",
+   "observacoes": "Versão de Game Boy. Segundo o autor, usou inteligência artificial (Claude) como apoio na edição de gráficos e numa ferramenta."
+  },
+  {
+   "titulo": "Kamen Rider",
+   "nomes_alternativos": [],
+   "ano": 1993,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3651.0",
+   "equipe": "Hyd~",
+   "lancamento": "2026-11-05",
+   "observacoes": "Segundo o autor, usou inteligência artificial para criar uma ferramenta de gráficos e para conferir o sentido de alguns textos."
+  },
+  {
+   "titulo": "Pokémon Trading Card Game",
+   "nomes_alternativos": [
+    "Pokémon TCG",
+    "Pokémon Estampas Ilustradas"
+   ],
+   "ano": 1998,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gbc"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3220.0",
+   "equipe": "Hyd~",
+   "lancamento": "2025-12-31",
+   "observacoes": "Textos das cartas a partir das cartas impressas em português lançadas no Brasil."
+  },
+  {
+   "titulo": "Kwirk",
+   "nomes_alternativos": [
+    "Puzzle Boy"
+   ],
+   "ano": 1989,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=2610.0",
+   "equipe": "Hyd~",
+   "lancamento": "2023-12-08"
+  },
+  {
+   "titulo": "Pokémon Red e Blue",
+   "nomes_alternativos": [
+    "Pokémon Red",
+    "Pokémon Blue",
+    "Pokémon Azul",
+    "Pokémon Vermelho"
+   ],
+   "ano": 1996,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=2490.0",
+   "equipe": "Hyd~",
+   "lancamento": "2023-07-06",
+   "observacoes": "Usa a desmontagem do jogo da equipe pret e recursos de ryubelle, sabra55/Yaki, Vortiene e Engezerstorung."
+  }
+ ]
+}
