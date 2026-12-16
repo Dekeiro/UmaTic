@@ -3,7 +3,7 @@
  "url": "https://www.romhacking.net.br/index.php?action=profile;u=8356",
  "coletado_em": "2026-12-14",
  "verificado_em": "2026-12-14",
- "nota": "Traduções do Hawksd (assina como W.Souza) no Fórum Unificado de Romhacking e Tradução, lidas à mão depois da autorização dele por MP (14/12/2026). Ficaram de fora, até os parceiros autorizarem, as feitas em parceria na tradução: Catrap e Solar Striker (com Patryck) e Ys V (com Uchorrasco).",
+ "nota": "Traduções do Hawksd (assina como W.Souza) no Fórum Unificado de Romhacking e Tradução, lidas à mão depois da autorização dele por MP (14/12/2026). Ys V fica de fora até o Uchorrasco, tradutor principal, autorizar.",
  "jogos": [
   {
    "titulo": "Kaze no Klonoa: Moonlight Museum",
@@ -532,6 +532,40 @@
    "equipe": "W.Souza",
    "lancamento": "2026-07-10",
    "observacoes": "Versão de Game Boy."
+  },
+  {
+   "titulo": "Catrap",
+   "nomes_alternativos": [],
+   "ano": 1990,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3400.0",
+   "equipe": "W.Souza, Patryck",
+   "lancamento": "2026-07-08"
+  },
+  {
+   "titulo": "Solar Striker",
+   "nomes_alternativos": [
+    "SolarStriker"
+   ],
+   "ano": 1989,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3456.0",
+   "equipe": "W.Souza, Patryck",
+   "lancamento": "2026-08-21"
   }
  ]
 }

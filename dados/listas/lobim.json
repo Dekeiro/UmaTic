@@ -1,0 +1,26 @@
+{
+ "fonte": "romhacking.net.br/lobim",
+ "url": "https://www.romhacking.net.br/index.php?action=profile;u=34",
+ "coletado_em": "2026-12-16",
+ "verificado_em": "2026-12-16",
+ "nota": "Tradução do Lobim no Fórum Unificado de Romhacking e Tradução, depois da autorização dele no tópico público (16/12/2026).",
+ "jogos": [
+  {
+   "titulo": "Picross DS",
+   "nomes_alternativos": [],
+   "ano": 2007,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "nds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=1455.0",
+   "equipe": "Lobim, Marvin Dalkiri, DiegoHH, Gambas, Killer_Skull, Kmikz, Lanford, Solid One, ZEMO, Edilson",
+   "lancamento": "2020-03-18",
+   "observacoes": "Faltam o texto dos créditos e alguns gráficos."
+  }
+ ]
+}

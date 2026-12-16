@@ -172,7 +172,7 @@ Antes de divulgar a UmaTic, estou pedindo autorização a cada site e equipe de 
 
 Tradutores e equipes podem autorizar pelo formulário [Autorizar o UmaTic](https://github.com/Dekeiro/UmaTic/issues/new?template=autorizacao.yml) (precisa de conta no GitHub). Quem não tem conta pode autorizar por mensagem.
 
-Sites que já autorizaram:
+Sites que já autorizaram (em traduções feitas em equipe, vale a autorização do tradutor principal, sempre com crédito para a equipe inteira):
 
 | Site | Desde |
 |---|---|
@@ -183,10 +183,10 @@ Sites que já autorizaram:
 | Phantasie Translate (phantasietranslate.com.br) | 12/12/2026 |
 | Bit.Raiden (bitraiden.blogspot.com) | 13/12/2026 |
 | Turma STR Brasil (strbrgames.blogspot.com) | 13/12/2026 |
-| Solid One, do Fórum Unificado de Romhacking e Tradução (só as traduções dele) | 14/12/2026 |
-| Hawksd (W.Souza), do Fórum Unificado de Romhacking e Tradução (só as traduções dele) | 14/12/2026 |
+| Solid One, do Fórum Unificado de Romhacking e Tradução | 14/12/2026 |
+| Hawksd (W.Souza), do Fórum Unificado de Romhacking e Tradução | 14/12/2026 |
 | Epion16 (Setor 16), do Fórum Unificado de Romhacking e Tradução | 14/12/2026 |
-| Magalicia (Magall), do Fórum Unificado de Romhacking e Tradução (só as traduções dela) | 14/12/2026 |
+| Magalicia (Magall), do Fórum Unificado de Romhacking e Tradução | 14/12/2026 |
 | Central de Traduções (centraldetraducoes.net.br) | 14/12/2026 |
 | Hyd~, do Fórum Unificado de Romhacking e Tradução | 16/12/2026 |
 | Lobim, do Fórum Unificado de Romhacking e Tradução | 16/12/2026 |

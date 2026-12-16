@@ -3,7 +3,7 @@
  "url": "https://www.romhacking.net.br/index.php?action=profile;u=176",
  "coletado_em": "2026-12-15",
  "verificado_em": "2026-12-15",
- "nota": "Traduções da Magalicia (assina como Magall) no Fórum Unificado de Romhacking e Tradução, lidas à mão depois da autorização no tópico público (14/12/2026). Entram só as feitas apenas por ela; as feitas com outras pessoas aguardam a autorização delas.",
+ "nota": "Traduções da Magalicia (assina como Magall) no Fórum Unificado de Romhacking e Tradução, lidas à mão depois da autorização no tópico público (14/12/2026). Inclui as feitas em equipe em que ela é a tradutora principal, com o crédito de todos.",
  "jogos": [
   {
    "titulo": "007: Quantum of Solace",
@@ -166,6 +166,247 @@
    "equipe": "Magall",
    "lancamento": "2024-02-05",
    "observacoes": "Tradução aplicada sobre o hack colorido de Game Boy Color feito por Specialagentape."
+  },
+  {
+   "titulo": "Comix Zone",
+   "nomes_alternativos": [],
+   "ano": 1995,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "megadrive"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3728.0",
+   "equipe": "Magall",
+   "lancamento": "2026-11-28",
+   "observacoes": "Testes e ferramenta de apoio: Eviltrainer."
+  },
+  {
+   "titulo": "Gargoyle's Quest",
+   "nomes_alternativos": [
+    "Red Arremer: Makaimura Gaiden"
+   ],
+   "ano": 1990,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3712.0",
+   "equipe": "Magall",
+   "lancamento": "2026-11-21",
+   "observacoes": "Usa a retradução do roteiro e a troca de fonte da Stardust Crusaders e o hack de sprites do Gargarin.",
+   "baseada_em": "Stardust Crusaders e Gargarin"
+  },
+  {
+   "titulo": "Batman: Vengeance",
+   "nomes_alternativos": [],
+   "ano": 2001,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gba"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3708.0",
+   "equipe": "Magall, Aleatoreo22",
+   "lancamento": "2026-11-20",
+   "observacoes": "Segundo o autor, usou inteligência artificial para um pequeno ajuste numa ferramenta."
+  },
+  {
+   "titulo": "Bart Simpson's Escape from Camp Deadly",
+   "nomes_alternativos": [],
+   "ano": 1991,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3696.0",
+   "equipe": "Magall, Sliter",
+   "lancamento": "2026-11-16"
+  },
+  {
+   "titulo": "Bugs Bunny",
+   "nomes_alternativos": [
+    "Pernalonga",
+    "The Bugs Bunny Crazy Castle"
+   ],
+   "ano": 1990,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3691.0",
+   "equipe": "Magall, Guiroshix",
+   "lancamento": "2026-11-15",
+   "observacoes": "Refaz a tradução de 2000 do Wolf.",
+   "baseada_em": "Wolf"
+  },
+  {
+   "titulo": "Battle Unit Zeoth",
+   "nomes_alternativos": [],
+   "ano": 1991,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3343.0",
+   "equipe": "Magall, Ajkmetiuk, Sliter",
+   "lancamento": "2026-05-04"
+  },
+  {
+   "titulo": "Barbie Super Model",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gamegear"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3300.0",
+   "equipe": "Magall, Ajkmetiuk",
+   "lancamento": "2026-04-01",
+   "observacoes": "Protótipo de Game Gear que nunca foi lançado."
+  },
+  {
+   "titulo": "Avenging Spirit",
+   "nomes_alternativos": [],
+   "ano": 1992,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3248.0",
+   "equipe": "Saty, Magall, Sliter, Ajkmetiuk (SatY Traduções)",
+   "lancamento": "2026-02-04"
+  },
+  {
+   "titulo": "Super Mario Land",
+   "nomes_alternativos": [],
+   "ano": 1989,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=2735.0",
+   "equipe": "Magall, Denim, Uão",
+   "lancamento": "2024-04-30"
+  },
+  {
+   "titulo": "RoboCop vs. The Terminator",
+   "nomes_alternativos": [],
+   "ano": 1994,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=2708.0",
+   "equipe": "Magall, Ajkmetiuk, Kosmus",
+   "lancamento": "2024-03-20"
+  },
+  {
+   "titulo": "Ninja Gaiden Shadow",
+   "nomes_alternativos": [],
+   "ano": 1991,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=2670.0",
+   "equipe": "Magall, Denim",
+   "lancamento": "2024-02-14"
+  },
+  {
+   "titulo": "Fatal Frame: Maiden of Black Water",
+   "nomes_alternativos": [
+    "Project Zero: Maiden of Black Water",
+    "Fatal Frame V"
+   ],
+   "ano": 2021,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "pc",
+    "switch"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=2544.0",
+   "equipe": "Magall, Linkmadao, Maypew (Brazil Alliance)",
+   "lancamento": "2023-09-12"
+  },
+  {
+   "titulo": "Trauma Center: Under the Knife",
+   "nomes_alternativos": [],
+   "ano": 2005,
+   "tipo": "fa",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "plataformas": [
+    "nds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=422.0",
+   "equipe": "Denim, Magall, Huskie, Solid One, Sliter, Kosmus",
+   "lancamento": "2017-12-22",
+   "observacoes": "Tem também algumas vozes dubladas por fãs."
+  },
+  {
+   "titulo": "Lufia & the Fortress of Doom",
+   "nomes_alternativos": [],
+   "ano": 1993,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=137.0",
+   "equipe": "Magalicia, Denim",
+   "lancamento": "2017-03-13"
   }
  ]
 }

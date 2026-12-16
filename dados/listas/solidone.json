@@ -1,0 +1,231 @@
+{
+ "fonte": "romhacking.net.br/solidone",
+ "url": "https://www.romhacking.net.br/index.php?action=profile;u=5",
+ "coletado_em": "2026-12-16",
+ "verificado_em": "2026-12-16",
+ "nota": "Traduções em equipe em que o Solid One é o tradutor principal, lidas à mão no Fórum Unificado de Romhacking e Tradução. Ele autorizou por MP em 14/12/2026; as feitas só por ele estão em dados/jogos.",
+ "jogos": [
+  {
+   "titulo": "Mega Man Zero",
+   "nomes_alternativos": [],
+   "ano": 2002,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gba"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3633.0",
+   "equipe": "MJay, Solid One, Joapeer, Breno, GDK, Gustavo Fraga, GreigaMaster",
+   "lancamento": "2026-11-01",
+   "observacoes": "Versão 1.1: o roteiro foi retraduzido pelo MJay para a coletânea e portado para o GBA; tradução original do Solid One."
+  },
+  {
+   "titulo": "Shantae Advance: Risky Revolution",
+   "nomes_alternativos": [
+    "Shantae Advance"
+   ],
+   "ano": 2024,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gba"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3495.0",
+   "equipe": "Solid One, Magall, Sliter, ajkmetiuk, Mysteriozo, Breno, Taihen, Nathan, MJay, Damin72",
+   "lancamento": "2026-09-20"
+  },
+  {
+   "titulo": "Kid Chameleon",
+   "nomes_alternativos": [],
+   "ano": 1992,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "megadrive"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3338.0",
+   "equipe": "Solid One, Anime_World, Ted",
+   "lancamento": "2026-04-28"
+  },
+  {
+   "titulo": "Super Metroid: X-Fusion",
+   "nomes_alternativos": [
+    "Super Metroid X-Fusion"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3270.0",
+   "equipe": "Solid One, lMRlAsura",
+   "lancamento": "2026-02-27",
+   "observacoes": "Tradução do hack de Super Metroid feito por Metaquarius."
+  },
+  {
+   "titulo": "Metroid II: Return of Samus",
+   "nomes_alternativos": [
+    "Metroid 2"
+   ],
+   "ano": 1991,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gb"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3254.0",
+   "equipe": "Solid One, Darkl0rd, Ted",
+   "lancamento": "2026-02-10",
+   "observacoes": "Inclui versões com colorização e mapa."
+  },
+  {
+   "titulo": "Metroid: Zero Mission",
+   "nomes_alternativos": [],
+   "ano": 2004,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gba"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3234.0",
+   "equipe": "Solid One, Ondinha, Darkl0rd, joapeer, Breno",
+   "lancamento": "2026-01-10"
+  },
+  {
+   "titulo": "Castlevania: Harmony of Dissonance",
+   "nomes_alternativos": [],
+   "ano": 2002,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gba"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3001.0",
+   "equipe": "Solid One, Anime_World, Odin, Darkl0rd, Neko Belmont, Breno, bMatSantos",
+   "lancamento": "2025-03-22"
+  },
+  {
+   "titulo": "Castlevania: Aria of Sorrow",
+   "nomes_alternativos": [],
+   "ano": 2003,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "gba"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=370.0",
+   "equipe": "Solid One, Fallen_Soul, spyblack, Neko Belmont, Breno, bMatSantos, kmikz, victoriemini",
+   "lancamento": "2017-11-11"
+  },
+  {
+   "titulo": "Metroid: Samus Returns",
+   "nomes_alternativos": [],
+   "ano": 2017,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "3ds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=297.0",
+   "equipe": "Solid One, djmatheusito, Magall",
+   "lancamento": "2017-09-21"
+  },
+  {
+   "titulo": "Mega Man ZX Advent",
+   "nomes_alternativos": [
+    "Rockman ZX Advent"
+   ],
+   "ano": 2007,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "nds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=224.0",
+   "equipe": "Solid One, Maverick Blue Warrior, DiegoHH, denim, Geo",
+   "lancamento": "2017-06-26"
+  },
+  {
+   "titulo": "Donkey Kong Country 2: Diddy's Kong Quest",
+   "nomes_alternativos": [],
+   "ano": 1995,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=173.0",
+   "equipe": "Solid One, denim, Magalícia, Spyblack, Killer, Sliter, bMatSantos",
+   "lancamento": "2017-04-24"
+  },
+  {
+   "titulo": "Mega Man ZX",
+   "nomes_alternativos": [
+    "Rockman ZX"
+   ],
+   "ano": 2006,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "nds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=8.0",
+   "equipe": "Solid One, Ondinha, DiegoHH, Geo",
+   "lancamento": "2016-10-29"
+  },
+  {
+   "titulo": "Chase: Cold Case Investigations - Distant Memories",
+   "nomes_alternativos": [
+    "Chase: Cold Case Investigations"
+   ],
+   "ano": 2016,
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "3ds"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=429.0",
+   "equipe": "Solid One, djmatheusito, Magalícia, Kosmus",
+   "lancamento": "2017-12-27"
+  }
+ ]
+}

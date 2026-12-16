@@ -26,7 +26,7 @@ AVISO_PAGINA_GERAL = ("O link leva à página com todas as traduções do site, 
                       "jogo. Procure o jogo nela.")
 
 PASTA_LISTAS = Path(__file__).resolve().parent.parent / "dados" / "listas"
-ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json", "phantasie.json", "bitraiden.json", "strbrasil.json", "hawksd.json", "epion16.json", "magalicia.json", "narutolegacy.json", "jeankasoki.json", "hyd.json"]
+ORDEM = ["outerspace.json", "mypst.json", "dubdb.json", "dubdb_fandom.json", "nerdmaldito.json", "triforce.json", "silentfandub.json", "phantasie.json", "bitraiden.json", "strbrasil.json", "hawksd.json", "epion16.json", "magalicia.json", "narutolegacy.json", "jeankasoki.json", "hyd.json", "solidone.json", "lobim.json"]
 # Listas de sites que barram robôs: ficam guardadas, mas fora da API até o site autorizar.
 # Quando um site autorizar, é só tirar o arquivo daqui.
 AGUARDANDO_PERMISSAO = {"outerspace.json", "mypst.json", "nerdmaldito.json"}
@@ -43,6 +43,8 @@ NOTAS = {
     "narutobrasil.vercel.app": "",
     "jeankasoki.github.io": "",
     "romhacking.net.br/hyd": "",
+    "romhacking.net.br/solidone": "",
+    "romhacking.net.br/lobim": "",
     "dubdb.fandom.com": "Dublagem brasileira registrada na The Dubbing Database.",
     "forum.outerspace.com.br": "Listada como dublada no fórum OuterSpace.",
     "forum.mypst.com.br": "",  # a observação de cada jogo já cita o fórum
@@ -156,7 +158,9 @@ def juntar_listas(jogos, listas, tipos=("oficial", "fa")):
                 if any(t.get("link") == item.get("link") for t in existentes):
                     continue
                 ia = _usa_ia(item)
-                faltam = [p for p in plats
+                # Sem equipe na lista (listas de dublagem), uma dublagem de fã na mesma
+                # plataforma seria a mesma repetida. Com equipe, a tradução é identificada.
+                faltam = plats if item.get("equipe") else [p for p in plats
                           if not any(t.get("tipo") == "fa" and "dublagem" in (t.get("componentes") or [])
                                      and p in (t.get("plataformas") or []) and _usa_ia(t) == ia
                                      for t in existentes)]
