@@ -171,6 +171,8 @@ Veja [CONTRIBUTING.md](CONTRIBUTING.md). O jeito mais fácil é abrir uma [Issue
 
 Antes de divulgar a UmaTic, estou pedindo autorização a cada site e equipe de onde vêm os dados. **Enquanto isso, a API mostra só os jogos da Steam e os cadastrados à mão.** Os dados das outras fontes ficam guardados no repositório e cada site volta para a API quando autorizar; quem não quiser, os dados dele são apagados. A lista das fontes liberadas fica em `dados/fontes_liberadas.yaml`.
 
+**Curadoria.** Traduções de fã novas, mesmo de sites autorizados, só entram na API depois de revisadas à mão. Até lá ficam em [`dados/fas/pendentes.md`](dados/fas/pendentes.md), com marcas para posts que falam de IA, traduções parciais e posts sem créditos. As já publicadas em 17/12/2026 são revisadas aos poucos.
+
 Tradutores e equipes podem autorizar pelo formulário [Autorizar o UmaTic](https://github.com/Dekeiro/UmaTic/issues/new?template=autorizacao.yml) (precisa de conta no GitHub). Quem não tem conta pode autorizar por mensagem.
 
 Sites que já autorizaram (em traduções feitas em equipe, vale a autorização do tradutor principal, sempre com crédito para a equipe inteira):

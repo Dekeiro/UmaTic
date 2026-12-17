@@ -60,6 +60,8 @@ jobs:
           name: coletados
           path: dados/fas/coletados.json
           retention-days: 7
+      - name: Lista de revisão (traduções novas aguardando aprovação)
+        run: python scripts/gerar_api.py /tmp/site-teste
       - name: Salvar no repositório
         id: commit
         if: github.event_name == 'schedule' || github.event.inputs.salvar == 'true'
@@ -71,7 +73,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dados/fas/coletados.json
+          git add dados/fas/coletados.json dados/fas/pendentes.md
           git commit -m "Atualiza traduções de fã coletadas dos sites"
           git pull --rebase
           git push

@@ -204,12 +204,52 @@ def esconder_manuais_de_fontes_fechadas(manuais, liberadas):
 
 
 def fas_liberadas(coletados, liberadas):
-    """Só os registros de fã cujo site foi liberado."""
+    """Só os registros de fã cujo site foi liberado E que já passaram pela curadoria
+    (dados/fas/aprovados.json). Os novos vão para dados/fas/pendentes.md."""
     if not coletados:
         return coletados
-    por_fonte = {k: [r for r in v if r.get("fonte") in liberadas]
-                 for k, v in (coletados.get("por_fonte") or {}).items()}
-    return {**coletados, "por_fonte": {k: v for k, v in por_fonte.items() if v}}
+    arq = RAIZ / "dados" / "fas" / "aprovados.json"
+    aprovados = set(json.loads(arq.read_text(encoding="utf-8"))["aprovados"]) if arq.exists() else None
+    pendentes = []
+    por_fonte = {}
+    for k, v in (coletados.get("por_fonte") or {}).items():
+        ok = []
+        for r in v:
+            if r.get("fonte") not in liberadas:
+                continue
+            if aprovados is not None and r.get("link") and r["link"] not in aprovados:
+                pendentes.append(r)
+                continue
+            ok.append(r)
+        if ok:
+            por_fonte[k] = ok
+    escrever_pendentes(pendentes)
+    return {**coletados, "por_fonte": por_fonte}
+
+
+RE_SUSPEITA_IA = re.compile(r"(?i)\b(IA|intelig[êe]ncia artificial|chatgpt|gemini|claude|deepl|google tradutor|tradu[çc][ãa]o autom[áa]tica)\b")
+
+
+def escrever_pendentes(pendentes):
+    """Lista de revisão: o que a coleta achou e ainda não foi aprovado."""
+    linhas = ["# Traduções de fã aguardando revisão", "",
+              "Coletadas de sites autorizados, mas ainda fora da API. Para aprovar, o link vai para",
+              "dados/fas/aprovados.json. Marcas: [IA] o post fala de IA; [parcial] algum item abaixo de 100%;",
+              "[sem equipe] o post não diz quem traduziu.", ""]
+    for r in sorted(pendentes, key=lambda r: (r.get("fonte") or "", r.get("titulo") or "")):
+        marcas = []
+        if r.get("ia"):
+            marcas.append("[IA]")
+        if any(v < 100 for v in (r.get("partes") or {}).values()) or r.get("estagio") not in (None, "completa"):
+            marcas.append("[parcial]")
+        if not r.get("equipe"):
+            marcas.append("[sem equipe]")
+        plats = ", ".join(r.get("plataformas") or [])
+        linhas.append(f"- {r.get('titulo')} ({plats}) | {r.get('equipe') or '?'} | {r.get('fonte')} {' '.join(marcas)}\n  {r.get('link')}")
+    if not pendentes:
+        linhas.append("Nada pendente.")
+    (RAIZ / "dados" / "fas" / "pendentes.md").write_text("\n".join(linhas) + "\n", encoding="utf-8")
+    print(f"Traduções de fã aguardando revisão: {len(pendentes)} (dados/fas/pendentes.md).")
 
 
 def escrever(caminho, dados, compacto=False):
