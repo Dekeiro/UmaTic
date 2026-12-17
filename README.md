@@ -94,6 +94,7 @@ O UmaTic não depende de nenhuma loja: jogos de qualquer plataforma entram no ca
 | `link` | Página da tradução. Fica `null` quando a equipe pediu para não ter link |
 | `link_requer_login` | `true` quando o link leva a uma página que pede conta ou entrada num grupo para baixar (fórum, Discord, Telegram, WhatsApp, grupo do Facebook) |
 | `link_original` / `link_original_requer_login` | O post original da equipe, quando o `link` principal é outra página aberta, sem login, com a mesma tradução |
+| `progresso` | Porcentagem de cada parte, como o post da tradução informa: `textos`, `acentos`, `graficos`, `videos`, `dublagem`, `revisao`. `null` quando o post não diz |
 | `link_pagina_geral` | `true` quando o link leva à página com todas as traduções do site, e não a uma página só deste jogo |
 | `fonte` / `verificado_em` | De onde veio a informação (nome ou link da fonte) e quando foi conferida |
 | `verificado` | `true` quando alguém conferiu a informação na fonte; `false` quando ela veio de uma lista da comunidade e ainda não foi conferida |

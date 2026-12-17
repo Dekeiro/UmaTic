@@ -351,6 +351,8 @@ function cartaoTraducao(t) {
   linha("Baseada em", t.baseada_em);
   linha("Lançamento", t.lancamento ? t.lancamento.split("-").reverse().join("/") : null);
   linha("Fonte", t.fonte);
+  const NOMES_PARTES = { textos: "Textos", acentos: "Acentos", graficos: "Gráficos", videos: "Vídeos", dublagem: "Dublagem", revisao: "Revisão" };
+  if (t.progresso) linha("Progresso", Object.entries(t.progresso).map(([k, v]) => `${NOMES_PARTES[k] || k} ${v}%`).join(" · "));
   linha("Conferida", t.verificado ? "sim, no site do grupo" : null);
 
   const cartao = el("article", { class: "trad" }, titulo, el("div", { class: "selos" }, ...selos), dl);

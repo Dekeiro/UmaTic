@@ -38,6 +38,7 @@ def limpar_traducao(t):
         "link_requer_login": precisa_login(t.get("link")),
         "link_pagina_geral": bool(t.get("link_pagina_geral")),
         "link_original": t.get("link_original"),
+        "progresso": t.get("progresso") if isinstance(t.get("progresso"), dict) else None,
         "link_original_requer_login": precisa_login(t.get("link_original")),
         "fonte": t.get("fonte"),
         "verificado_em": texto_data(t.get("verificado_em")),

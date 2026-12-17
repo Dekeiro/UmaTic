@@ -277,6 +277,39 @@ def percentuais(txt):
     return p
 
 
+CHAVES_PARTES = [
+    ("textos", r"^texto|^tradu|^di[áa]logo"), ("acentos", r"^acento"),
+    ("graficos", r"^gr[áa]fico|^textura|^imagen"), ("videos", r"^v[íi]deo|^legenda"),
+    ("dublagem", r"^dublag|^[áa]udio|^vozes"), ("revisao", r"^revis"),
+]
+
+
+def partes_de(perc):
+    """Normaliza {'Gráficos': 0, 'Textos': 100} em {'graficos': 0, 'textos': 100}."""
+    out = {}
+    for nome, valor in (perc or {}).items():
+        for chave, rx in CHAVES_PARTES:
+            if re.search(rx, nome) and chave not in out:
+                out[chave] = min(int(valor), 100)
+                break
+    return out or None
+
+
+def creditos_central(txt):
+    """Na Central, traduções de parceiros vêm com 'Créditos <Equipe>:' e 'Tradutor(es): ...'.
+    Devolve (equipe, é_parceiro). Nomes reais entre parênteses são retirados."""
+    m = re.search(r"(?im)^\s*Cr[ée]ditos\s+(?:d[aoe]s?\s+)?([^\n:]{2,50}?)\s*:?\s*$", txt)
+    grupo = m.group(1).strip() if m else None
+    if grupo and not re.search(r"central", grupo, re.I):
+        return grupo, True
+    trad = campo(txt, r"Tradutor\(es\)", "Tradutores", "Tradutor", "Tradução por")
+    if trad:
+        trad = re.sub(r"\s*\([^)]*\)", "", trad).strip(" ,.")
+        if trad and not re.search(r"central", trad, re.I):
+            return trad, True
+    return "Central de Traduções", False
+
+
 def componentes_de(perc, titulo="", dublagem=False):
     comp = []
     chaves = " ".join(perc)
@@ -316,7 +349,7 @@ def registro(**kw):
         "fonte": None, "link": None, "titulo": None, "ano": None, "plataformas": [],
         "equipe": None, "equipe_deduzida": False, "versao": None, "lancamento": None,
         "componentes": ["texto"], "estagio": "completa", "baseada_em": None,
-        "progresso": None, "ia": False, "apoiadores": None, "site_do_grupo": False,
+        "progresso": None, "partes": None, "ia": False, "apoiadores": None, "site_do_grupo": False,
         "notas": [],
         "secundaria": False,  # site que distribui o jogo já traduzido: nunca vira link
     }
@@ -391,7 +424,7 @@ def coletar_joao13(limite=None):
                 versao=versao, lancamento=lanc or p["date"][:10],
                 componentes=componentes_de(perc, titulo_post),
                 estagio=estagio_de(perc, titulo_post, versao or ""),
-                progresso=perc.get("textos"), baseada_em=baseada, ia=feita_com_ia(txt, p["link"]), notas=notas,
+                progresso=perc.get("textos"), partes=partes_de(perc), baseada_em=baseada, ia=feita_com_ia(txt, p["link"]), notas=notas,
             ))
         if total_paginas is None:
             log(f"joao13: página {pagina}…")
@@ -508,7 +541,7 @@ def coletar_hnnewgames(limite=None):
             equipe=", ".join(nomes) if nomes else "HNNEWGAMES", versao=m.group(2),
             lancamento=e["published"]["$t"][:10],
             componentes=componentes_de(perc, titulo_post), estagio=estagio_de(perc, titulo_post, m.group(2)),
-            progresso=perc.get("textos"), ia=feita_com_ia(txt, link), site_do_grupo=True,
+            progresso=perc.get("textos"), partes=partes_de(perc), ia=feita_com_ia(txt, link), site_do_grupo=True,
             baseada_em=baseada, notas=notas,
         ))
     return regs
@@ -532,15 +565,20 @@ def coletar_centraldetraducoes(limite=None):
         if re.search(r"texturas? (tamb[ée]m )?(foram )?traduzid", txt, re.I) and "texturas" not in comp and "texto" in comp:
             comp.append("texturas")
         dublador = campo(txt, r"Dublador\(es\)")
+        equipe, parceiro = creditos_central(txt)
+        perc = percentuais(re.sub(r"(?i)(Textos?|Acentos|Gr[áa]ficos|Texturas|Revis[ãa]o|Dublagem|V[íi]deos)\s*:", r"\n\1:", txt))
         baseada, notas = detalhes_de_port(txt)
+        if re.search(r"(?i)texturas?\s*(\(imagens\))?[^\n]{0,40}tradu[çc][ãa]o parcial", txt) and "texturas" in comp:
+            notas.append("Texturas traduzidas só em parte.")
         if not baseada and dublador and "oficial" in dublador.lower():
             baseada = "dublagem oficial de outra versão do jogo"
         regs.append(registro(
             fonte="centraldetraducoes.net.br", link=link, titulo=m.group(2).strip(),
-            plataformas=plats, equipe="Central de Traduções", versao=campo(txt, "Versão"),
+            plataformas=plats, equipe=equipe, versao=campo(txt, "Versão"),
             lancamento=data_br(campo(txt, "Lançamento")) or e["published"]["$t"][:10],
             componentes=comp, estagio=estagio_de({}, titulo_post, campo(txt, "Versão") or ""),
-            baseada_em=baseada, ia=feita_com_ia(txt, link), site_do_grupo=True, notas=notas,
+            baseada_em=baseada, ia=feita_com_ia(txt, link), site_do_grupo=not parceiro, notas=notas,
+            progresso=perc.get("textos") or perc.get("texto"), partes=partes_de(perc),
         ))
     return regs
 
@@ -568,10 +606,10 @@ def coletar_jumpman(limite=None):
         perc = percentuais(re.sub(r"(?i)(Textos|Acentos|Gr[áa]ficos|Revis[ãa]o(?: In-Game)?|Dublagem)\s*:", r"\n\1:", txt))
         regs.append(registro(
             fonte="jumpmanclubbrasil.com.br", link=link, titulo=nome, plataformas=plats,
-            equipe="JumpmanClub Brasil", versao=v.group(1) if v else None,
+            equipe="Jumpman Club Brasil", versao=v.group(1) if v else None,
             lancamento=pub.group(1)[:10] if pub else None,
             componentes=componentes_de(perc, titulo_post), estagio=estagio_de(perc, titulo_post),
-            progresso=perc.get("textos"), ia=feita_com_ia(txt, link), site_do_grupo=True,
+            progresso=perc.get("textos"), partes=partes_de(perc), ia=feita_com_ia(txt, link), site_do_grupo=True,
         ))
     return regs
 

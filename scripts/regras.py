@@ -38,7 +38,7 @@ CAMPOS_TRADUCAO = {
     "tipo", "componentes", "plataformas", "estagio", "status",
     "equipe", "versao", "versao_jogo", "baseada_em",
     "lancamento", "descontinuada_em", "link", "link_original",
-    "fonte", "verificado_em", "observacoes", "link_pagina_geral",
+    "fonte", "verificado_em", "observacoes", "link_pagina_geral", "progresso",
 }
 
 RE_ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
@@ -606,6 +606,11 @@ def juntar_fas(jogos, coletados):
         for c in ("texto", "legendas", "texturas", "dublagem"):
             if any(c in r["componentes"] for r in regs):
                 comps.append(c)
+        # O post diz 0% numa parte: ela não entra, mesmo que o site a anuncie.
+        partes = next((r["partes"] for r in regs if r.get("partes")), None) or {}
+        for comp, chave in (("texturas", "graficos"), ("dublagem", "dublagem"), ("legendas", "videos")):
+            if comp in comps and partes.get(chave) == 0:
+                comps.remove(comp)
 
         def primeiro(chave):
             for r in regs:
@@ -658,6 +663,7 @@ def juntar_fas(jogos, coletados):
             "equipe": primeiro("equipe"),
             "versao": p.get("versao") or primeiro("versao"),
             "baseada_em": primeiro("baseada_em"),
+            "progresso": primeiro("partes"),
             "lancamento": p.get("lancamento") or primeiro("lancamento"),
             "link": None if so_secundaria else p["link"],
             "fonte": "acervo secundário (sem link)" if so_secundaria else p["fonte"],
