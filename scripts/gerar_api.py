@@ -265,6 +265,64 @@ def escrever(caminho, dados, compacto=False):
             json.dump(dados, f, ensure_ascii=False, indent=2)
 
 
+ANTERIOR = RAIZ / "_anterior"  # cópia do que estava publicado, baixada pelo workflow
+MAX_NOVIDADES = 500
+
+
+def _chave_traducao(jogo, t):
+    return "|".join([jogo["id"], t["tipo"], (t.get("equipe") or "").lower(),
+                     ",".join(sorted(t.get("plataformas") or [])), t.get("link") or ""])
+
+
+def escrever_novidades(api, jogos):
+    """Compara com a versão publicada antes: tradução nova ou versão nova vira novidade.
+    Gera v1/estado.json (versão atual de cada tradução), v1/novidades.json e um feed RSS."""
+    def ler(nome, padrao):
+        arq = ANTERIOR / nome
+        try:
+            return json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else padrao
+        except ValueError:
+            return padrao
+
+    antes = ler("estado.json", None)
+    antigas = ler("novidades.json", {}).get("novidades", [])
+    agora = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    estado, novas = {}, []
+    for j in jogos:
+        for t in j["traducoes"]:
+            if t["tipo"] == "oficial":
+                continue  # as oficiais da Steam não têm versão de tradução
+            k = _chave_traducao(j, t)
+            estado[k] = t.get("versao") or ""
+            if antes is None:
+                continue  # primeira vez: só registra o estado, sem inundar de novidades
+            base = {"jogo": j["id"], "titulo": j["titulo"], "equipe": t.get("equipe"),
+                    "plataformas": t.get("plataformas"), "versao": t.get("versao"),
+                    "link": t.get("link"), "data": agora}
+            if k not in antes.get("traducoes", {}):
+                novas.append({**base, "tipo": "nova"})
+            elif estado[k] and estado[k] != antes["traducoes"][k]:
+                novas.append({**base, "tipo": "atualizada", "versao_anterior": antes["traducoes"][k] or None})
+    lista = (novas + antigas)[:MAX_NOVIDADES]
+    escrever(api / "estado.json", {"gerado_em": agora, "traducoes": estado}, compacto=True)
+    escrever(api / "novidades.json", {"gerado_em": agora, "novidades": lista})
+    from xml.sax.saxutils import escape
+    itens = []
+    for n in lista[:100]:
+        rotulo = "Nova tradução" if n["tipo"] == "nova" else f"Atualizada para a versão {n['versao']}"
+        titulo = f"{n['titulo']}: {rotulo}" + (f" ({n['equipe']})" if n.get("equipe") else "")
+        link = n.get("link") or f"https://dekeiro.github.io/UmaTic/#/jogo/{n['jogo']}"
+        itens.append(f"<item><title>{escape(titulo)}</title><link>{escape(link)}</link>"
+                     f"<guid isPermaLink=\"false\">{escape(n['jogo'] + '|' + n['data'] + '|' + (n.get('versao') or ''))}</guid>"
+                     f"<pubDate>{n['data']}</pubDate></item>")
+    rss = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
+           "<title>UmaTic: novidades</title><link>https://dekeiro.github.io/UmaTic/</link>"
+           "<description>Traduções PT-BR de fã novas e atualizadas</description>"
+           + "".join(itens) + "</channel></rss>")
+    (api / "novidades.xml").write_text(rss, encoding="utf-8")
+    print(f"Novidades nesta publicação: {len(novas)}.")
+
+
 def main():
     saida = Path(sys.argv[1]) if len(sys.argv) > 1 else RAIZ / "_site"
     if saida.exists():
@@ -353,6 +411,8 @@ def main():
         "total_traducoes": sum(len(j["traducoes"]) for j in jogos),
         "gerado_em": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     })
+
+    escrever_novidades(api, jogos)
 
     # A página de busca (app no navegador) e os arquivos dela.
     for arquivo in (RAIZ / "docs").iterdir():
