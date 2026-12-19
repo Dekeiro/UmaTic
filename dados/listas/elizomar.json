@@ -1,0 +1,65 @@
+{
+ "fonte": "romhacking.net.br/elizomar",
+ "url": "https://www.romhacking.net.br/index.php?action=profile;u=35",
+ "coletado_em": "2026-12-19",
+ "verificado_em": "2026-12-19",
+ "nota": "Traduções do Elizomar no Fórum Unificado de Romhacking e Tradução, depois da autorização no tópico público (18-19/12/2026).",
+ "jogos": [
+  {
+   "titulo": "Magic Sword",
+   "nomes_alternativos": [
+    "Magic Sword: Heroic Fantasy"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3688.0",
+   "equipe": "Elizomar",
+   "lancamento": "2026-11-15",
+   "ano": 1992,
+   "observacoes": "Textos 99%, revisão 98% no lançamento."
+  },
+  {
+   "titulo": "Lagoon",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3663.0",
+   "equipe": "Elizomar",
+   "lancamento": "2026-11-08",
+   "ano": 1991,
+   "observacoes": "Patch para a ROM base em espanhol (v1.0). Textos 99%."
+  },
+  {
+   "titulo": "Final Fantasy VI: T-Edition",
+   "nomes_alternativos": [
+    "FF6 T-Edition",
+    "Final Fantasy VI T-Edition MATO"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3721.0",
+   "equipe": "Elizomar",
+   "lancamento": "2026-11-26",
+   "observacoes": "Tradução da versão em inglês MATO (Tomato, Kain Stryder e NGPlus) do hack T-Edition, de Tsushiy. Versão 3.0.7 (Build A7).",
+   "baseada_em": "Tsushiy (hack) e MATO (tradução em inglês)"
+  }
+ ]
+}

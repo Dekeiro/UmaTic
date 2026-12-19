@@ -1,0 +1,27 @@
+{
+ "fonte": "romhacking.net.br/imperador_ajc",
+ "url": "https://www.romhacking.net.br/index.php?action=profile;u=2104",
+ "coletado_em": "2026-12-19",
+ "verificado_em": "2026-12-19",
+ "nota": "Traduções do Imperador_AJC no Fórum Unificado de Romhacking e Tradução, depois da autorização no tópico público (18-19/12/2026).",
+ "jogos": [
+  {
+   "titulo": "VP of Goof Troop",
+   "nomes_alternativos": [
+    "Goof Troop"
+   ],
+   "tipo": "fa",
+   "componentes": [
+    "texto"
+   ],
+   "plataformas": [
+    "snes"
+   ],
+   "estagio": "completa",
+   "link": "https://www.romhacking.net.br/index.php?topic=3791.0",
+   "equipe": "Imperador_AJC",
+   "lancamento": "2026-12-15",
+   "observacoes": "Tradução do hack VP of Goof Troop, de MoonLock. Segundo o autor, usou inteligência artificial (Codex) para extrair e reinserir textos e localizar gráficos; a tradução e a revisão são dele."
+  }
+ ]
+}

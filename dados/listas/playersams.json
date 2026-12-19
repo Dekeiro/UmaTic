@@ -1,0 +1,27 @@
+{
+ "fonte": "romhacking.net.br/playersams",
+ "url": "https://www.romhacking.net.br/index.php?action=profile;u=8701",
+ "coletado_em": "2026-12-19",
+ "verificado_em": "2026-12-19",
+ "nota": "Traduções do PlayerSams no Fórum Unificado de Romhacking e Tradução, depois da autorização no tópico público (18-19/12/2026).",
+ "jogos": [
+  {
+   "titulo": "Medal of Honor: Underground",
+   "nomes_alternativos": [],
+   "tipo": "fa",
+   "componentes": [
+    "texto",
+    "dublagem"
+   ],
+   "plataformas": [
+    "ps1"
+   ],
+   "estagio": "parcial",
+   "link": "https://www.romhacking.net.br/index.php?topic=3518.0",
+   "equipe": "PlayerSams",
+   "lancamento": "2026-10-04",
+   "ano": 2000,
+   "observacoes": "Versão 1.4, ainda em andamento: textos 100%, gráficos 98%, vídeos dublados 85%, legendas dos vídeos 0%. Segundo o autor, a dublagem foi feita com inteligência artificial (Kikivoice)."
+  }
+ ]
+}

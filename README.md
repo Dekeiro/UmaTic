@@ -194,6 +194,7 @@ Sites que já autorizaram (em traduções feitas em equipe, vale a autorização
 | Central de Traduções (centraldetraducoes.net.br) | 14/12/2026 |
 | Hyd~, do Fórum Unificado de Romhacking e Tradução | 16/12/2026 |
 | Lobim, do Fórum Unificado de Romhacking e Tradução | 16/12/2026 |
+| PlayerSams, Imperador_AJC e Elizomar, do Fórum Unificado de Romhacking e Tradução | 18-19/12/2026 |
 | Naruto Legacy Brasil (narutobrasil.vercel.app) | 15/12/2026 |
 | JeanKasoki, da XEX BRASIL | 15/12/2026 |
 | João13 (joao13traducoes.com), também como link sem login para posts originais que pedem login | 15/12/2026 |
