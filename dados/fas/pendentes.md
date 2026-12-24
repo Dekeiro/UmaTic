@@ -34,7 +34,7 @@ dados/fas/aprovados.json. Marcas: [IA] o post fala de IA; [parcial] algum item a
   https://joao13traducoes.com/2026/12/pc-kingdom-hearts-rechain-of-memories-lleogame/
 - Kingdom Hearts: Birth By Sleep – Final Mix (pc) | lleogame | joao13traducoes.com 
   https://joao13traducoes.com/2026/12/pc-kingdom-hearts-birth-by-sleep-final-mix-lleogame/
-- Persona 2: Tsumi – Innocent Sin (ps1) | BRSniperX | joao13traducoes.com [parcial]
+- Persona 2: Tsumi – Innocent Sin (ps1) | BRSniperX | joao13traducoes.com 
   https://joao13traducoes.com/2026/12/ps1-persona-2-tsumi-innocent-sin-brsniperx/
 - Persona 3 FES (ps2) | crisdebug, cia | joao13traducoes.com [parcial]
   https://joao13traducoes.com/2026/12/ps2-persona-3-fes-crisdebug-e-cia/
@@ -98,7 +98,7 @@ dados/fas/aprovados.json. Marcas: [IA] o post fala de IA; [parcial] algum item a
   https://www.jumpmanclubbrasil.com.br/post/mario-kart8
 - Mario vs. Donkey Kong (nes) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/mario-vs-dk
-- Mega Man 11 (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br [parcial]
+- Mega Man 11 (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/mario-3d-land
 - Mega Man 11 (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/mega-man-11
@@ -128,7 +128,7 @@ dados/fas/aprovados.json. Marcas: [IA] o post fala de IA; [parcial] algum item a
   https://www.jumpmanclubbrasil.com.br/post/yooka-layle
 - Yoshi's Woolly World (wiiu) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/yoshi-wolly-world
-- Yu-Gi-Oh! Legacy of the Duelist : Link Evolution (nes) | Jumpman Club Brasil | jumpmanclubbrasil.com.br [parcial]
+- Yu-Gi-Oh! Legacy of the Duelist : Link Evolution (nes) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/yugioh-legacy-evolution
 - Yu-Gi-Oh! The Duelists of The Roses (ps2) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/yu-gi-oh-the-duelists-of-the-roses

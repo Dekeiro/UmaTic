@@ -458,14 +458,34 @@ def juntar_dublagem_wiki(jogos, lista):
 PRIORIDADE_FONTES = ["joao13traducoes.com", "brgames.org"]
 
 
-ARQUIVO_ANOS = ARQUIVO_FAS.parent / "anos.yaml"
+ARQUIVO_CORRECOES = ARQUIVO_FAS.parent / "correcoes.yaml"
 
 
-def carregar_anos():
-    """Ano do jogo de traduções cujo post não informa (dados/fas/anos.yaml)."""
-    if not ARQUIVO_ANOS.exists():
+def carregar_correcoes():
+    """Dados que o post não informa ou informa errado (dados/fas/correcoes.yaml)."""
+    if not ARQUIVO_CORRECOES.exists():
         return {}
-    return yaml.safe_load(ARQUIVO_ANOS.read_text(encoding="utf-8")) or {}
+    return yaml.safe_load(ARQUIVO_CORRECOES.read_text(encoding="utf-8")) or {}
+
+
+# Empresas que aparecem como tradutoras: é a tradução oficial levada para outra versão
+# do jogo, e não uma equipe de fã.
+_EMPRESAS = {"telltale games", "ubisoft", "fromsoftware", "2k games", "insomniac games", "rockstar games",
+             "ea games", "electronic arts", "ea sports", "activision", "chris sawyer / frontier developments"}
+
+
+def separar_empresas(equipe):
+    """"GameVicio e EA Sports (Oficial)" -> ("GameVicio", ["EA Sports"])."""
+    fas, empresas = [], []
+    for nome in re.split(r",\s*|\s+e\s+", equipe or ""):
+        limpo = re.sub(r"(?i)\s*\(oficial\)|^oficial por\s+", "", nome).strip()
+        if limpo != nome.strip() or limpo.lower() in _EMPRESAS:
+            empresas.append(limpo)
+        else:
+            fas.append(nome)
+    if not empresas:
+        return equipe, []
+    return ", ".join(f for f in fas if f.strip()), empresas
 
 
 def arrumar_equipe(nome):
@@ -549,7 +569,7 @@ def juntar_fas(jogos, coletados):
     # 1) Agrupa os registros da mesma tradução. São a mesma tradução quando o
     #    jogo é o mesmo e: a equipe é a mesma; ou uma das fontes não diz a equipe
     #    e a plataforma bate; ou a data de lançamento (dia exato) e a plataforma batem.
-    anos = carregar_anos()
+    correcoes = carregar_correcoes()
     grupos = []  # [{"nome", "regs", "plats", "equipes", "datas"}]
     for regs in coletados.get("por_fonte", {}).values():
         for r in regs:
@@ -557,9 +577,13 @@ def juntar_fas(jogos, coletados):
                 continue
             r = dict(r)
             r["titulo"] = arrumar_maiusculas(r["titulo"].strip())
-            if r.get("link") in anos:
-                r["ano"] = anos[r["link"]]
-            equipe = re.sub(r"\s*\([^)]*\)", "", arrumar_equipe(r.get("equipe"))).strip(" ,")
+            r.update(correcoes.get(r.get("link")) or {})
+            equipe = arrumar_equipe(r.get("equipe"))
+            if r.get("fonte") == "centraldetraducoes.net.br":
+                equipe, empresas = separar_empresas(equipe)
+                if empresas:
+                    r["notas"] = [*(r.get("notas") or []), f"O post credita a tradução oficial ({', '.join(empresas)})."]
+            equipe = re.sub(r"\s*\([^)]*\)", "", equipe or "").strip(" ,")
             r["equipe"] = None if equipe.lower() in _EQUIPE_VAZIA else equipe
             nome = normalizar_nome(r["titulo"])
             plats = set(r["plataformas"])
@@ -613,6 +637,7 @@ def juntar_fas(jogos, coletados):
             for t in jogo["traducoes"]
         )
 
+    criados = set()
     adicionadas = novos = 0
     for nome, regs in grupos:
         regs.sort(key=ordem)
@@ -709,8 +734,8 @@ def juntar_fas(jogos, coletados):
             alvo = cand
             break
         if alvo is not None:
-            if not alvo.get("ano") and primeiro("ano"):
-                alvo["ano"] = primeiro("ano")
+            if primeiro("ano") and (not alvo.get("ano") or (alvo["id"] in criados and primeiro("ano") < alvo["ano"])):
+                alvo["ano"] = primeiro("ano")  # o ano do jogo é o da primeira versão
             # O jogo já tem PT-BR oficial nessas plataformas: a de fã é uma alternativa
             # (ex.: legendas em PT-BR com o áudio original em inglês).
             oficiais = [t for t in alvo["traducoes"] if t.get("tipo") == "oficial"
@@ -743,6 +768,7 @@ def juntar_fas(jogos, coletados):
             }
             jogos.append(alvo)
             ids_usados.add(jid)
+            criados.add(jid)
             por_titulo.setdefault(nome, []).append(alvo)
             por_qualquer_nome.setdefault(nome, []).append(alvo)
             novos += 1

@@ -4,6 +4,7 @@ Uso: python scripts/gerar_api.py [pasta_de_saida]
 Padrão de saída: _site/
 """
 
+import hashlib
 import json
 import re
 import shutil
@@ -247,7 +248,7 @@ def escrever_pendentes(pendentes):
         marcas = []
         if r.get("ia"):
             marcas.append("[IA]")
-        if any(v < 100 for v in (r.get("partes") or {}).values()) or r.get("estagio") not in (None, "completa"):
+        if any(v < 100 for k, v in (r.get("partes") or {}).items() if k not in ("acentos", "revisao")) or r.get("estagio") not in (None, "completa"):
             marcas.append("[parcial]")
         if not r.get("equipe"):
             marcas.append("[sem equipe]")
@@ -281,6 +282,10 @@ def _data_rss(iso):
     return format_datetime(datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc))
 
 
+def _resumo_link(link):
+    return hashlib.sha1(link.encode()).hexdigest()[:12]
+
+
 def _chave_traducao(jogo, t):
     return "|".join([jogo["id"], t["tipo"], (t.get("equipe") or "").lower(),
                      ",".join(sorted(t.get("plataformas") or [])), t.get("link") or ""])
@@ -303,6 +308,11 @@ def escrever_novidades(api, jogos):
     # Correção de crédito, de plataforma ou de jogo muda a chave, mas não é tradução nova:
     # se o link já estava publicado, vale a versão que estava lá.
     antes_trad = (antes or {}).get("traducoes", {})
+    # Links de fã já aprovados na publicação anterior: se um deles vira o link principal
+    # porque duas páginas foram juntadas ou separadas, também não é tradução nova.
+    arq = RAIZ / "dados" / "fas" / "aprovados.json"
+    aprovados = {_resumo_link(l) for l in json.loads(arq.read_text(encoding="utf-8"))["aprovados"]} if arq.exists() else set()
+    vistos = set((antes or {}).get("aprovados") or aprovados)
     por_link = {}
     for chave, versao in antes_trad.items():
         if chave.rsplit("|", 1)[-1]:
@@ -322,12 +332,16 @@ def escrever_novidades(api, jogos):
                 velhas = {antes_trad[k]}
             else:
                 velhas = por_link.get(t.get("link") or "")
+            if velhas is None and _resumo_link(t.get("link") or "") in vistos:
+                continue
             if velhas is None:
                 novas.append({**base, "tipo": "nova"})
             elif estado[k] and estado[k] not in velhas and any(velhas):
                 novas.append({**base, "tipo": "atualizada", "versao_anterior": next(v for v in velhas if v)})
+    # Em 24/12/2026, entre 3h e 4h30, uma recoleta marcou traduções antigas como novas.
+    antigas = [n for n in antigas if not (n["tipo"] == "nova" and "2026-12-24T06" <= n["data"] < "2026-12-24T07:30")]
     lista = (novas + antigas)[:MAX_NOVIDADES]
-    escrever(api / "estado.json", {"gerado_em": agora, "traducoes": estado}, compacto=True)
+    escrever(api / "estado.json", {"gerado_em": agora, "traducoes": estado, "aprovados": sorted(aprovados)}, compacto=True)
     escrever(api / "novidades.json", {"gerado_em": agora, "novidades": lista})
     from xml.sax.saxutils import escape
     itens = []

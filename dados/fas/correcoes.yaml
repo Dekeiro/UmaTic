@@ -1,0 +1,20 @@
+# Correções de traduções coletadas, quando o post não informa um dado ou informa errado.
+# link da tradução: campos corrigidos (titulo, ano, plataformas, equipe)
+
+# O post não diz o ano, e o original e o remake têm o mesmo nome.
+https://www.centraldetraducoes.net.br/2018/03/traducao-do-dead-space-x360.html:
+  ano: 2008
+https://www.centraldetraducoes.net.br/2012/11/traducao-do-dead-space-ps3.html:
+  ano: 2008
+https://www.centraldetraducoes.net.br/2011/02/traducao-do-dead-space-pc.html:
+  ano: 2008
+https://www.centraldetraducoes.net.br/2009/03/traducao-do-resident-evil-4-pc.html:
+  ano: 2005
+https://www.centraldetraducoes.net.br/2006/10/traducao-do-prey-pc.html:
+  ano: 2006
+https://www.centraldetraducoes.net.br/2004/04/traducao-do-painkiller-pc.html:
+  ano: 2004
+
+# A ficha do post foi copiada da do Mega Man 11 (Switch); o título é Super Mario 3D Land, do 3DS.
+https://www.jumpmanclubbrasil.com.br/post/mario-3d-land:
+  plataformas: [3ds]

@@ -376,10 +376,17 @@ def nome_confere(nome, link):
     return not palavras or any(p in slug for p in palavras)
 
 
+def plataformas_no_fim(s):
+    """"Captain Toad Treasure Tracker Wii U" -> ["wiiu"]."""
+    m = re.search(r"(?i)\b(wii ?u|3ds|switch|gamecube|wii|gba|nds|ps\d|snes)\s*$", s or "")
+    return plataformas(m.group(1)) if m else []
+
+
 def nome_do_titulo(t):
     """"Mario Kart Wii v1.0 (Fulano)" -> "Mario Kart Wii"."""
     t = re.sub(r"\s+v(?:Beta|Final|\d)[\w.]*\b.*$", "", t, flags=re.I)
     t = re.sub(r"\s*[\[(](?:traduzid|dublad)[^\])]*[\])]", "", t, flags=re.I)
+    t = re.sub(r"[\s–-]+(?:traduzid[oa]|dublad[oa])(?: e dublad[oa])?\s*$", "", t, flags=re.I)
     return re.sub(r"\s*\([^()]*\)\s*$", "", t).strip()
 
 
@@ -627,6 +634,14 @@ def coletar_jumpman(limite=None):
             nome = re.split(r"Plataforma\s*:", nome)[0].strip()
         plats_txt = campo(txt, "Plataforma")
         plats = plataformas(re.split(r"Formato\s*:", plats_txt or "")[0])
+        if plats == ["nes"] and re.search(r"(?i)La?ye?redFS", txt):
+            plats = ["switch"]  # a ficha diz só "Nintendo", mas o formato é do Switch
+        # As fichas às vezes são copiadas de outro post: título e endereço valem mais.
+        titulo_limpo = nome_do_titulo(re.sub(r"^\s*(\[[^\]]*\]\s*)+", "", titulo_post))
+        no_titulo = plataformas_no_fim(titulo_limpo) or plataformas_no_fim(link.split("/post/")[-1].replace("-", " "))
+        plats = no_titulo or plats
+        if nome and titulo_limpo and not nome_confere(nome, link):
+            nome = titulo_limpo
         if not nome or not plats:
             continue
         v = re.search(r"\bv(\d+(?:\.\d+)*)", titulo_post)
