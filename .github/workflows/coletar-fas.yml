@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       fontes:
-        description: "\"autorizadas\" (só os sites liberados em dados/fontes_liberadas.yaml) ou fontes separadas por vírgula: joao13, brgames, hnnewgames, jumpman, central, pkg, romhackers, pstraduz, retrojogos, romsportugues, jogostraduzidos, gamevicio, tribogamer (triforce, jumpman e nerdmaldito recusam acesso automático)"
+        description: "\"autorizadas\" (só os sites liberados em dados/fontes_liberadas.yaml) ou fontes separadas por vírgula: joao13, brgames, hnnewgames, jumpman, central, pkg, romhackers, pstraduz, retrojogos, romsportugues, jogostraduzidos, gamevicio, tribogamer (triforce e nerdmaldito recusam acesso automático; jumpman às vezes também)"
         default: "autorizadas"
       limite:
         description: "Teste: no máximo N traduções por fonte (vazio = todas)"

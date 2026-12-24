@@ -32,7 +32,13 @@ jobs:
         run: |
           mkdir -p _anterior
           for f in estado.json novidades.json; do
-            curl -fsSL "https://dekeiro.github.io/UmaTic/v1/$f" -o "_anterior/$f" || rm -f "_anterior/$f"
+            codigo=$(curl -sSL --retry 5 --retry-all-errors -w '%{http_code}' "https://dekeiro.github.io/UmaTic/v1/$f" -o "_anterior/$f" || true)
+            if [ "$codigo" = "404" ]; then
+              rm -f "_anterior/$f"   # ainda não existe
+            elif [ "$codigo" != "200" ]; then
+              echo "Não consegui baixar $f (código $codigo). Parando para não apagar o histórico de novidades."
+              exit 1
+            fi
           done
       - run: python scripts/gerar_api.py _site
       - uses: actions/configure-pages@v5

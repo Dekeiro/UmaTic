@@ -19,6 +19,7 @@ import json
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -363,6 +364,25 @@ def log(msg):
 
 # ---------------------------------------------------------------- fontes
 
+def _compacto(s):
+    s = unicodedata.normalize("NFD", (s or "").lower())
+    return re.sub(r"[^a-z0-9 ]", "", "".join(c for c in s if unicodedata.category(c) != "Mn"))
+
+
+def nome_confere(nome, link):
+    """Alguma palavra (4+ letras) do nome do jogo aparece no endereço do post?"""
+    slug = link.rstrip("/").split("/")[-1].replace("-", "")
+    palavras = [p for p in _compacto(re.sub(r"[-:/]", " ", nome)).split() if len(p) > 3]
+    return not palavras or any(p in slug for p in palavras)
+
+
+def nome_do_titulo(t):
+    """"Mario Kart Wii v1.0 (Fulano)" -> "Mario Kart Wii"."""
+    t = re.sub(r"\s+v(?:Beta|Final|\d)[\w.]*\b.*$", "", t, flags=re.I)
+    t = re.sub(r"\s*[\[(](?:traduzid|dublad)[^\])]*[\])]", "", t, flags=re.I)
+    return re.sub(r"\s*\([^()]*\)\s*$", "", t).strip()
+
+
 def coletar_joao13(limite=None):
     """WordPress: usa a API REST pública (/wp-json/wp/v2/posts)."""
     regs, pagina, total_paginas = [], 1, None
@@ -388,6 +408,14 @@ def coletar_joao13(limite=None):
             plats = plataformas(campo(txt, "Plataforma") or m.group(1))
             if not plats:
                 continue
+            # Às vezes o post foi copiado de outro e o "Nome do Jogo" ficou o do jogo
+            # antigo. Se nenhuma palavra dele está no endereço, vale o título do post.
+            ano_jogo = ano(campo(txt, "Lançamento"))
+            if not nome_confere(nome, p["link"]):
+                log(f"  joao13: nome '{nome}' não bate com {p['link']}; usando o título do post")
+                nome = nome_do_titulo(m.group(2))
+                plats = plataformas(m.group(1)) or plats
+                ano_jogo = None
             versoes = re.findall(r"(?im)^\s*Vers[ãa]o\s*:\s*([\w.\-]+)\s*\(([^)]*)\)", txt)
             versao = versoes[0][0] if versoes else None
             lanc = data_br(versoes[0][1]) if versoes else None
@@ -420,7 +448,7 @@ def coletar_joao13(limite=None):
             perc = percentuais(estado.group(1) if estado else "")
             regs.append(registro(
                 fonte="joao13traducoes.com", link=p["link"], titulo=nome,
-                ano=ano(campo(txt, "Lançamento")), plataformas=plats, equipe=equipe,
+                ano=ano_jogo, plataformas=plats, equipe=equipe,
                 versao=versao, lancamento=lanc or p["date"][:10],
                 componentes=componentes_de(perc, titulo_post),
                 estagio=estagio_de(perc, titulo_post, versao or ""),
@@ -1057,12 +1085,16 @@ DOMINIOS = {
 }
 
 
+# Autorizaram, mas o site recusa robôs: a lista é lida à mão (dados/listas/).
+SO_A_MAO = {"triforce"}
+
+
 def fontes_autorizadas():
     """Coletores cujos sites autorizaram (dados/fontes_liberadas.yaml)."""
     import yaml
     arq = Path(__file__).resolve().parent.parent / "dados" / "fontes_liberadas.yaml"
     liberadas = set((yaml.safe_load(arq.read_text(encoding="utf-8")) or {}).get("liberadas") or [])
-    return [nome for nome in FONTES if DOMINIOS.get(nome) in liberadas]
+    return [nome for nome in FONTES if DOMINIOS.get(nome) in liberadas and nome not in SO_A_MAO]
 
 
 def main():
@@ -1109,7 +1141,10 @@ def main():
             log("  " + t)
     total = sum(len(v) for v in por_fonte.values())
     log(f"Total: {total} registros em {SAIDA}")
-    return 1 if falhas and len(falhas) == len(args.fontes.split(",")) else 0
+    # Só é erro se nenhuma fonte respondeu; as que falharam ficam com os dados anteriores.
+    if falhas:
+        log(f"Fontes que falharam: {', '.join(falhas)}")
+    return 1 if nomes and len(falhas) == len(nomes) else 0
 
 
 if __name__ == "__main__":

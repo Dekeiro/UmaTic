@@ -287,11 +287,17 @@ document.querySelectorAll(".chip[data-filtro]").forEach((b) => b.addEventListene
   const f = b.dataset.filtro;
   filtros[f] = !filtros[f];
   b.setAttribute("aria-pressed", String(filtros[f]));
-  if (f === "adulto") mostrarBotaoAdulto();
+  if (f === "adulto") { lembrarAdulto(filtros.adulto); mostrarBotaoAdulto(); }
   mostrando = POR_PAGINA; guardarBusca(); mostrarResultados();
 }));
 
 // O botão +18 fica escondido; só aparece depois que a pessoa ativa pelo link do rodapé.
+function lembrarAdulto(valor) {
+  try {
+    if (valor !== undefined) sessionStorage.setItem("adulto", valor ? "1" : "");
+    return sessionStorage.getItem("adulto") === "1";
+  } catch { return filtros.adulto; }
+}
 function mostrarBotaoAdulto() {
   $("ativar-adulto").parentElement.hidden = filtros.adulto;
   document.querySelector('.chip[data-filtro="adulto"]').hidden = !filtros.adulto;
@@ -300,6 +306,7 @@ $("ativar-adulto").addEventListener("click", (e) => {
   e.preventDefault();
   if (!confirmarIdade()) return;
   filtros.adulto = true;
+  lembrarAdulto(true);
   document.querySelector('.chip[data-filtro="adulto"]').setAttribute("aria-pressed", "true");
   mostrarBotaoAdulto();
   mostrando = POR_PAGINA; guardarBusca();
@@ -316,7 +323,7 @@ function guardarBusca() {
   const p = new URLSearchParams();
   if ($("q").value.trim()) p.set("q", $("q").value.trim());
   if ($("plataforma").value) p.set("plataforma", $("plataforma").value);
-  for (const [k, v] of Object.entries(filtros)) if (v) p.set(k, "1");
+  for (const [k, v] of Object.entries(filtros)) if (v && k !== "adulto") p.set(k, "1");
   const hash = p.toString() ? "#?" + p : "#";
   history.replaceState(null, "", hash === "#" ? location.pathname : hash);
 }
@@ -325,7 +332,8 @@ function lerBusca(params) {
   $("q").value = params.get("q") || "";
   $("plataforma").value = params.get("plataforma") || "";
   for (const k of Object.keys(filtros)) {
-    filtros[k] = params.get(k) === "1";
+    // O +18 nunca vem do endereço: só vale depois da confirmação de idade nesta aba.
+    filtros[k] = k === "adulto" ? lembrarAdulto() : params.get(k) === "1";
     document.querySelector(`.chip[data-filtro="${k}"]`).setAttribute("aria-pressed", String(filtros[k]));
   }
   mostrarBotaoAdulto();
@@ -378,7 +386,7 @@ async function mostrarJogo(id) {
     const resp = await fetch("v1/jogos/" + encodeURIComponent(id) + ".json", { cache: "no-cache" });
     if (!resp.ok) throw new Error(resp.status);
     const j = await resp.json();
-    if (j.adulto && !filtros.adulto) throw new Error(404);
+    if (j.adulto && !(filtros.adulto || lembrarAdulto())) throw new Error(404);
     document.title = `${j.titulo} — UmaTic`;
     const voltar = el("a", { class: "voltar", href: "#", text: "← Voltar à busca" });
     voltar.addEventListener("click", (e) => { if (history.length > 1 && sessionStorage.getItem("veioDaBusca")) { e.preventDefault(); history.back(); } });

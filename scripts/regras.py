@@ -458,6 +458,23 @@ def juntar_dublagem_wiki(jogos, lista):
 PRIORIDADE_FONTES = ["joao13traducoes.com", "brgames.org"]
 
 
+ARQUIVO_ANOS = ARQUIVO_FAS.parent / "anos.yaml"
+
+
+def carregar_anos():
+    """Ano do jogo de traduções cujo post não informa (dados/fas/anos.yaml)."""
+    if not ARQUIVO_ANOS.exists():
+        return {}
+    return yaml.safe_load(ARQUIVO_ANOS.read_text(encoding="utf-8")) or {}
+
+
+def arrumar_equipe(nome):
+    """O BR Games corta nomes longos no meio de um código de acento
+    ("Central de Traduç&#2"); aqui o fim da palavra volta."""
+    nome = re.sub(r"(?i)(tradu)[çc]&#227;?$", r"\1ção", nome or "")
+    return re.sub(r"(?i)(tradu)[çc]&#2(45;?)?$", r"\1ções", nome)
+
+
 def carregar_fas():
     """Lê dados/fas/coletados.json (gerado por coletar_fas.py), se existir."""
     if not ARQUIVO_FAS.exists():
@@ -532,6 +549,7 @@ def juntar_fas(jogos, coletados):
     # 1) Agrupa os registros da mesma tradução. São a mesma tradução quando o
     #    jogo é o mesmo e: a equipe é a mesma; ou uma das fontes não diz a equipe
     #    e a plataforma bate; ou a data de lançamento (dia exato) e a plataforma batem.
+    anos = carregar_anos()
     grupos = []  # [{"nome", "regs", "plats", "equipes", "datas"}]
     for regs in coletados.get("por_fonte", {}).values():
         for r in regs:
@@ -539,7 +557,9 @@ def juntar_fas(jogos, coletados):
                 continue
             r = dict(r)
             r["titulo"] = arrumar_maiusculas(r["titulo"].strip())
-            equipe = re.sub(r"\s*\([^)]*\)", "", r.get("equipe") or "").strip(" ,")
+            if r.get("link") in anos:
+                r["ano"] = anos[r["link"]]
+            equipe = re.sub(r"\s*\([^)]*\)", "", arrumar_equipe(r.get("equipe"))).strip(" ,")
             r["equipe"] = None if equipe.lower() in _EQUIPE_VAZIA else equipe
             nome = normalizar_nome(r["titulo"])
             plats = set(r["plataformas"])
@@ -611,6 +631,8 @@ def juntar_fas(jogos, coletados):
         for comp, chave in (("texturas", "graficos"), ("dublagem", "dublagem"), ("legendas", "videos")):
             if comp in comps and partes.get(chave) == 0:
                 comps.remove(comp)
+        if not comps:  # o post só listou partes em 0%: é uma tradução, então tem texto
+            comps = ["texto"]
 
         def primeiro(chave):
             for r in regs:

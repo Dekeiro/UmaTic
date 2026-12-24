@@ -107,15 +107,15 @@ Todo arquivo da API que é um objeto (info.json, jogos/{id}.json e steam/{appid}
 
 ## Jogos de Switch com português (Coelho News)
 
-Toda segunda, à meia-noite, a UmaTic lê o catálogo do [Coelho News](https://coelhonews.com/jogos) e importa os jogos de Switch e Switch 2 já lançados marcados com "Idioma Português: Sim". O site não diz se o português é do Brasil ou de Portugal nem se tem dublagem, então essas traduções entram como **não verificadas**, só com texto e com uma observação. A eShop da Nintendo não é lida automaticamente: o robots.txt dela exige autorização por escrito para coleta de dados.
+**Fora da API até o site autorizar** (ver "Fontes em consulta"). Toda segunda, à meia-noite, a UmaTic lê o catálogo do [Coelho News](https://coelhonews.com/jogos) e importa os jogos de Switch e Switch 2 já lançados marcados com "Idioma Português: Sim". O site não diz se o português é do Brasil ou de Portugal nem se tem dublagem, então essas traduções entram como **não verificadas**, só com texto e com uma observação. A eShop da Nintendo não é lida automaticamente: o robots.txt dela exige autorização por escrito para coleta de dados.
 
 ## Dublagens brasileiras (Dublagem Wiki)
 
-Também toda segunda, a UmaTic lê pela API pública as categorias "Jogos para <plataforma>" da [Dublagem Wiki](https://dublagem.fandom.com/) e registra a dublagem oficial brasileira de cada jogo, com o estúdio. A wiki lista as plataformas do jogo, e não de cada versão dublada, então essas dublagens entram como **não verificadas**. No PC, quando o jogo já está na Steam, vale o que a Steam diz. Jogos para celular ficam de fora, porque a wiki não diz se é Android ou iOS. O conteúdo da wiki é CC BY-SA, e cada dublagem aponta para a página dela.
+**Fora da API até o site autorizar** (ver "Fontes em consulta"). Também toda segunda, a UmaTic lê pela API pública as categorias "Jogos para <plataforma>" da [Dublagem Wiki](https://dublagem.fandom.com/) e registra a dublagem oficial brasileira de cada jogo, com o estúdio. A wiki lista as plataformas do jogo, e não de cada versão dublada, então essas dublagens entram como **não verificadas**. No PC, quando o jogo já está na Steam, vale o que a Steam diz. Jogos para celular ficam de fora, porque a wiki não diz se é Android ou iOS. O conteúdo da wiki é CC BY-SA, e cada dublagem aponta para a página dela.
 
 ## Traduções de fã coletadas automaticamente
 
-Toda quinta-feira, o GitHub Actions lê os sites brasileiros de tradução abaixo e junta as traduções e dublagens de fã ao catálogo (`dados/fas/coletados.json`):
+Toda quinta-feira, o GitHub Actions lê os sites **que já autorizaram** e guarda as traduções e dublagens de fã em `dados/fas/coletados.json`; as novas passam pela curadoria antes de entrar na API. Os coletores que existem são estes (os de sites que ainda não autorizaram não rodam, e o que foi lido antes fica fora da API):
 
 | Site | Como é lido |
 | --- | --- |
@@ -129,8 +129,9 @@ Toda quinta-feira, o GitHub Actions lê os sites brasileiros de tradução abaix
 | retro-jogos.com | API pública do WordPress (só as categorias de tradução) |
 | gamevicio.com | página única com as traduções antigas de PC do grupo |
 | tribogamer.com | lista de traduções e página de cada uma |
+| jumpmanclubbrasil.com.br | mapa do site e página de cada tradução (às vezes o site recusa o robô, e aí ficam os dados anteriores) |
 
-Fica de fora enquanto recusar acesso automático: jumpmanclubbrasil.com.br. A Triforce Heroes autorizou, mas o site bloqueia robôs, então a lista dela foi lida à mão (dados/listas/triforce.json).
+A Triforce Heroes autorizou, mas o site bloqueia robôs, então a lista dela foi lida à mão (dados/listas/triforce.json).
 
 **Acervo secundário.** Dois sites que distribuem os jogos já traduzidos (romsportugues.com e jogostraduzidos.com) são lidos só para completar dados (equipe, ano) e achar traduções que não aparecem em outro lugar. Eles **nunca** viram link nem são citados nas observações. Uma tradução encontrada só neles aparece com `link: null`, `fonte: "acervo secundário (sem link)"` e uma observação explicando. Traduções oficiais listadas nesses sites são ignoradas.
 
@@ -170,7 +171,7 @@ Veja [CONTRIBUTING.md](CONTRIBUTING.md). O jeito mais fácil é abrir uma [Issue
 
 ## Fontes em consulta
 
-Antes de divulgar a UmaTic, estou pedindo autorização a cada site e equipe de onde vêm os dados. **Enquanto isso, a API mostra só os jogos da Steam e os cadastrados à mão.** Os dados das outras fontes ficam guardados no repositório e cada site volta para a API quando autorizar; quem não quiser, os dados dele são apagados. A lista das fontes liberadas fica em `dados/fontes_liberadas.yaml`.
+Antes de divulgar a UmaTic, estou pedindo autorização a cada site e equipe de onde vêm os dados. **A API mostra só a Steam, os jogos cadastrados à mão e as fontes que já autorizaram.** Os dados das outras fontes ficam guardados no repositório e cada site volta para a API quando autorizar; quem não quiser, os dados dele são apagados. A lista das fontes liberadas fica em `dados/fontes_liberadas.yaml`.
 
 **Curadoria.** Traduções de fã novas, mesmo de sites autorizados, só entram na API depois de revisadas à mão. Até lá ficam em [`dados/fas/pendentes.md`](dados/fas/pendentes.md), com marcas para posts que falam de IA, traduções parciais e posts sem créditos. As já publicadas em 17/12/2026 são revisadas aos poucos.
 

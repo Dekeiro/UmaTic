@@ -9,6 +9,7 @@ import re
 import shutil
 import sys
 from datetime import datetime, timezone
+from email.utils import format_datetime
 from pathlib import Path
 
 import yaml
@@ -188,16 +189,22 @@ def fontes_liberadas():
         return set((yaml.safe_load(f) or {}).get("liberadas") or [])
 
 
+# Só nas traduções de fã: as oficiais citam notícias desses sites, não listas deles.
+FONTES_FA_EM_MANUAIS = ("nexusmods.com", "gamevicio.com")
+
+
 def esconder_manuais_de_fontes_fechadas(manuais, liberadas):
     """Tira as traduções de jogos feitos à mão que vieram de fontes não liberadas.
 
     Jogos que ficam sem nenhuma tradução saem da API.
     """
     fechadas = [d for d in FONTES_EM_MANUAIS if d not in liberadas]
+    fechadas_fa = [d for d in FONTES_FA_EM_MANUAIS if d not in liberadas]
     saida = []
     for j in manuais:
         trads = [t for t in j.get("traducoes") or []
-                 if not any(d in str(t.get("fonte") or "") for d in fechadas)]
+                 if not any(d in str(t.get("fonte") or "")
+                            for d in fechadas + (fechadas_fa if t.get("tipo") == "fa" else []))]
         if trads:
             saida.append({**j, "traducoes": trads})
     return saida
@@ -269,6 +276,11 @@ ANTERIOR = RAIZ / "_anterior"  # cópia do que estava publicado, baixada pelo wo
 MAX_NOVIDADES = 500
 
 
+def _data_rss(iso):
+    """Data no formato que os leitores de RSS exigem (RFC 822)."""
+    return format_datetime(datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc))
+
+
 def _chave_traducao(jogo, t):
     return "|".join([jogo["id"], t["tipo"], (t.get("equipe") or "").lower(),
                      ",".join(sorted(t.get("plataformas") or [])), t.get("link") or ""])
@@ -288,6 +300,13 @@ def escrever_novidades(api, jogos):
     antigas = ler("novidades.json", {}).get("novidades", [])
     agora = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     estado, novas = {}, []
+    # Correção de crédito, de plataforma ou de jogo muda a chave, mas não é tradução nova:
+    # se o link já estava publicado, vale a versão que estava lá.
+    antes_trad = (antes or {}).get("traducoes", {})
+    por_link = {}
+    for chave, versao in antes_trad.items():
+        if chave.rsplit("|", 1)[-1]:
+            por_link.setdefault(chave.rsplit("|", 1)[-1], set()).add(versao)
     for j in jogos:
         for t in j["traducoes"]:
             if t["tipo"] == "oficial":
@@ -299,10 +318,14 @@ def escrever_novidades(api, jogos):
             base = {"jogo": j["id"], "titulo": j["titulo"], "equipe": t.get("equipe"),
                     "plataformas": t.get("plataformas"), "versao": t.get("versao"),
                     "link": t.get("link"), "data": agora}
-            if k not in antes.get("traducoes", {}):
+            if k in antes_trad:
+                velhas = {antes_trad[k]}
+            else:
+                velhas = por_link.get(t.get("link") or "")
+            if velhas is None:
                 novas.append({**base, "tipo": "nova"})
-            elif estado[k] and estado[k] != antes["traducoes"][k]:
-                novas.append({**base, "tipo": "atualizada", "versao_anterior": antes["traducoes"][k] or None})
+            elif estado[k] and estado[k] not in velhas and any(velhas):
+                novas.append({**base, "tipo": "atualizada", "versao_anterior": next(v for v in velhas if v)})
     lista = (novas + antigas)[:MAX_NOVIDADES]
     escrever(api / "estado.json", {"gerado_em": agora, "traducoes": estado}, compacto=True)
     escrever(api / "novidades.json", {"gerado_em": agora, "novidades": lista})
@@ -314,7 +337,7 @@ def escrever_novidades(api, jogos):
         link = n.get("link") or f"https://dekeiro.github.io/UmaTic/#/jogo/{n['jogo']}"
         itens.append(f"<item><title>{escape(titulo)}</title><link>{escape(link)}</link>"
                      f"<guid isPermaLink=\"false\">{escape(n['jogo'] + '|' + n['data'] + '|' + (n.get('versao') or ''))}</guid>"
-                     f"<pubDate>{n['data']}</pubDate></item>")
+                     f"<pubDate>{_data_rss(n['data'])}</pubDate></item>")
     rss = ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel>'
            "<title>UmaTic: novidades</title><link>https://dekeiro.github.io/UmaTic/</link>"
            "<description>Traduções PT-BR de fã novas e atualizadas</description>"
