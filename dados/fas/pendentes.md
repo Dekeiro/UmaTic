@@ -64,11 +64,11 @@ dados/fas/aprovados.json. Marcas: [IA] o post fala de IA; [parcial] algum item a
   https://www.jumpmanclubbrasil.com.br/post/bloodborne
 - Bravely Default (3ds) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/bravely-default
-- Captain Toad Treasure Tracker (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
+- Captain Toad Treasure Tracker (3ds) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/captain-toad-3ds
 - Captain Toad Treasure Tracker (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/captain-toad-switch
-- Captain Toad Treasure Tracker (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
+- Captain Toad Treasure Tracker (wiiu) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/captain-toad-wiiu
 - Castlevania Advance Collection (switch, pc) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/castlevania-advance-collection
@@ -76,7 +76,7 @@ dados/fas/aprovados.json. Marcas: [IA] o post fala de IA; [parcial] algum item a
   https://www.jumpmanclubbrasil.com.br/post/demons-souls
 - Donkey Kong Tropical Freeze (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/donkey-kong-freeze
-- Forgotton Anne (nes) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
+- Forgotton Anne (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/forgotton-anne
 - Ghost 'n Goblins Resurrection for Nintendo Switch (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/ghosts-goblins
@@ -84,9 +84,9 @@ dados/fas/aprovados.json. Marcas: [IA] o post fala de IA; [parcial] algum item a
   https://www.jumpmanclubbrasil.com.br/post/high-on-life
 - Kirby And The Amazing Mirror (gba) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/kirby-amazing-mirror
-- Luigi Mansions 2 HD (nes) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
+- Luigi Mansions 2 HD (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/luigi-mansions-2-hd
-- Luigi Mansions 3 (nes) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
+- Luigi Mansions 3 (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/luigi-mansions-3
 - Luigi's Mansion (gamecube) | Jumpman Club Brasil | jumpmanclubbrasil.com.br [parcial]
   https://www.jumpmanclubbrasil.com.br/post/luigi-mansion-gamecube
@@ -96,13 +96,11 @@ dados/fas/aprovados.json. Marcas: [IA] o post fala de IA; [parcial] algum item a
   https://www.jumpmanclubbrasil.com.br/post/mario-kart-wiiu
 - Mario Kart 8 Deluxe (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/mario-kart8
-- Mario vs. Donkey Kong (nes) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
+- Mario vs. Donkey Kong (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/mario-vs-dk
 - Mega Man 11 (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
-  https://www.jumpmanclubbrasil.com.br/post/mario-3d-land
-- Mega Man 11 (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/mega-man-11
-- Metroid Dread (nes) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
+- Metroid Dread (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/metroid-dread
 - Metroid Prime Remastered (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/metroid-prime
@@ -110,6 +108,8 @@ dados/fas/aprovados.json. Marcas: [IA] o post fala de IA; [parcial] algum item a
   https://www.jumpmanclubbrasil.com.br/post/price-of-persia-shadow-flame
 - South Park: The Stick of Truth (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/south-park-stick-of-truth
+- Super Mario 3D Land (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
+  https://www.jumpmanclubbrasil.com.br/post/mario-3d-land
 - Super Mario 3D World + Bowser's Fury (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/mario-3d-bowser
 - Super Mario Odyssey (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
@@ -128,7 +128,7 @@ dados/fas/aprovados.json. Marcas: [IA] o post fala de IA; [parcial] algum item a
   https://www.jumpmanclubbrasil.com.br/post/yooka-layle
 - Yoshi's Woolly World (wiiu) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/yoshi-wolly-world
-- Yu-Gi-Oh! Legacy of the Duelist : Link Evolution (nes) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
+- Yu-Gi-Oh! Legacy of the Duelist : Link Evolution (switch) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/yugioh-legacy-evolution
 - Yu-Gi-Oh! The Duelists of The Roses (ps2) | Jumpman Club Brasil | jumpmanclubbrasil.com.br 
   https://www.jumpmanclubbrasil.com.br/post/yu-gi-oh-the-duelists-of-the-roses
