@@ -1,0 +1,12 @@
+{
+ "fonte": "jacutemsabao.bitbucket.io",
+ "url": "https://jacutemsabao.bitbucket.io/download.html",
+ "coletado_em": "2026-12-25",
+ "verificado_em": "2026-12-25",
+ "nota": "Versões que só aparecem no site da equipe, lidas à mão depois da autorização (25/12/2026). As de DS, 3DS e PC entram pelo João13, com página própria e porcentagens. O site distribui só patches.",
+ "jogos": [
+  {"titulo": "Phoenix Wright: Ace Attorney Trilogy", "nomes_alternativos": ["Advogados de Primeira: A Trilogia"], "ano": 2019, "tipo": "fa", "componentes": ["texto"], "plataformas": ["switch", "ps4"], "estagio": "completa", "link": "https://jacutemsabao.bitbucket.io/download.html", "equipe": "Jacutem Sabão"},
+  {"titulo": "Ghost Trick: Phantom Detective", "ano": 2023, "tipo": "fa", "componentes": ["texto"], "plataformas": ["switch", "ps4", "android"], "estagio": "completa", "link": "https://jacutemsabao.bitbucket.io/download.html", "equipe": "Jacutem Sabão", "observacoes": "No Android, funciona só na versão 1.0 do jogo."},
+  {"titulo": "Phoenix Wright: Ace Attorney", "nomes_alternativos": ["Advogados de Primeira: Fênix Veríssimo"], "ano": 2005, "tipo": "fa", "componentes": ["texto"], "plataformas": ["wii"], "estagio": "completa", "link": "https://jacutemsabao.bitbucket.io/download.html", "equipe": "Jacutem Sabão"}
+ ]
+}
