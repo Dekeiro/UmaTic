@@ -204,6 +204,7 @@ Sites que já autorizaram (em traduções feitas em equipe, vale a autorização
 | Brazilian Warriors (grupo no Telegram) | 19/12/2026 |
 | Retro Jogos (retro-jogos.com) | 17/12/2026 |
 | Jacutem Sabão (jacutemsabao.bitbucket.io) | 25/12/2026 |
+| HNNEWGAMES (hnnewgamesofficial.blogspot.com) | 25/12/2026 |
 
 ## Licença
 

@@ -6,7 +6,7 @@
 #
 # Domínios que esperam resposta:
 #   romhackers.org,
-#   tribogamer.com, gamevicio.com, pkgtraducoes.com.br, hnnewgamesofficial.blogspot.com,
+#   tribogamer.com, gamevicio.com, pkgtraducoes.com.br,
 #   pstraduz.blogspot.com, romsportugues.com, jogostraduzidos.com,
 #   coelhonews.com, dublagem.fandom.com, romhacking.net.br, dubdb.com.br,
 #   dubdb.fandom.com, forum.outerspace.com.br, forum.mypst.com.br, nerdmaldito.com,
@@ -39,5 +39,6 @@ liberadas:
   - joao13traducoes.com # João13, autorizou pelo Telegram em 15/12/2026, inclusive como link sem login para posts originais que pedem login
   - retro-jogos.com # Retro Jogos, autorizou em 17/12/2026
   - jacutemsabao.bitbucket.io # Jacutem Sabão, autorizou pelo Instagram em 25/12/2026
+  #- hnnewgamesofficial.blogspot.com # HNNEWGAMES, autorizou pelo Discord em 25/12/2026
   # Brazilian Warriors autorizou pelo Telegram em 19/12/2026 (votação do grupo); não tem site
   # próprio, as traduções entram com crédito à equipe pelos sites que as publicam.

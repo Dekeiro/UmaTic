@@ -352,6 +352,7 @@ def registro(**kw):
         "componentes": ["texto"], "estagio": "completa", "baseada_em": None,
         "progresso": None, "partes": None, "ia": False, "apoiadores": None, "site_do_grupo": False,
         "notas": [],
+        "indica_jogo": False,  # o post aponta onde baixar a ISO/ROM: entra, mas sem link
         "secundaria": False,  # site que distribui o jogo já traduzido: nunca vira link
     }
     base.update(kw)
@@ -541,6 +542,20 @@ def _blogger(base, limite=None):
     return entradas
 
 
+RE_INDICA_JOGO = re.compile(
+    r"(?is)(?:recomendo|indico|sugiro)[^.\n]{0,80}\bsite\b.{0,200}?\b(?:isos?|roms?|jogos?|games?)\b"
+    r"|(?:isos?|roms?)\W{1,3}(?:download|link)|(?:baix\w+|download d[aeo]s?)\s+(?:a |o |da |do )?(?:isos?|roms?)\b")
+
+
+def indica_jogo(conteudo):
+    """O post diz onde baixar o jogo (não só o patch)? Devolve o trecho, ou None."""
+    m = RE_INDICA_JOGO.search(re.sub(r"\s+", " ", texto(conteudo)))
+    if m:
+        return m.group(0)
+    m = re.search(r"(?i)href=[\"']([^\"']*(?:fullparadise|romsmania|vimm\.net|coolrom|emuparadise|cdromance|-iso-|/roms?/)[^\"']*)", conteudo)
+    return m.group(1) if m else None
+
+
 def coletar_hnnewgames(limite=None):
     regs = []
     for e in _blogger("https://hnnewgamesofficial.blogspot.com", limite):
@@ -568,6 +583,8 @@ def coletar_hnnewgames(limite=None):
                         if n and n not in nomes:
                             nomes.append(n)
         baseada, notas = detalhes_de_port(txt)
+        trecho = indica_jogo(e["content"]["$t"])
+        log(f"  hnnewgames: {'INDICA' if trecho else 'ok'} {link} {(trecho or '')[:160]!r}")
         status = re.search(r"(?is)Status da Tradu[çc][ãa]o\s*\n(.+?)\n(?:Equipe|Imagens|Link)", txt)
         perc = percentuais(status.group(1) if status else "")
         regs.append(registro(
@@ -577,7 +594,7 @@ def coletar_hnnewgames(limite=None):
             lancamento=e["published"]["$t"][:10],
             componentes=componentes_de(perc, titulo_post), estagio=estagio_de(perc, titulo_post, m.group(2)),
             progresso=perc.get("textos"), partes=partes_de(perc), ia=feita_com_ia(txt, link), site_do_grupo=True,
-            baseada_em=baseada, notas=notas,
+            baseada_em=baseada, notas=notas, indica_jogo=bool(trecho),
         ))
     return regs
 

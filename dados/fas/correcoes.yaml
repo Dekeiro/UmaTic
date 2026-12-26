@@ -18,3 +18,9 @@ https://www.centraldetraducoes.net.br/2004/04/traducao-do-painkiller-pc.html:
 # A ficha do post foi copiada da do Mega Man 11 (Switch); o título é Super Mario 3D Land, do 3DS.
 https://www.jumpmanclubbrasil.com.br/post/mario-3d-land:
   plataformas: [3ds]
+
+# HNNEWGAMES: a ficha foi copiada de outro post; vale o título do post.
+https://hnnewgamesofficial.blogspot.com/2018/10/need-for-speed-carbon-v10-portugues-ps2.html:
+  titulo: "Need for Speed: Carbon"
+https://hnnewgamesofficial.blogspot.com/2020/12/medievil-v10-portugues-ps1.html:
+  titulo: MediEvil

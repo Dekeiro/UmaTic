@@ -583,7 +583,11 @@ def juntar_fas(jogos, coletados):
                 equipe, empresas = separar_empresas(equipe)
                 if empresas:
                     r["notas"] = [*(r.get("notas") or []), f"O post credita a tradução oficial ({', '.join(empresas)})."]
-            equipe = re.sub(r"\s*\([^)]*\)", "", equipe or "").strip(" ,")
+            # Textos oficiais levados para outra plataforma: o port é do HNNEWGAMES.
+            if r.get("fonte") == "hnnewgamesofficial.blogspot.com" and re.match(r"(?i)(oficial|gradiente)\b", equipe or ""):
+                r["notas"] = [*(r.get("notas") or []), "Usa a tradução oficial de outra versão do jogo, adaptada pelo HNNEWGAMES."]
+                equipe = "HNNEWGAMES"
+            equipe = re.sub(r"\s*\([^)]*(?:\)|$)", "", equipe or "").strip(" ,")
             r["equipe"] = None if equipe.lower() in _EQUIPE_VAZIA else equipe
             nome = normalizar_nome(r["titulo"])
             plats = set(r["plataformas"])
@@ -615,6 +619,8 @@ def juntar_fas(jogos, coletados):
     def ordem(r):
         if r.get("secundaria"):
             return 99  # nunca é a fonte principal quando há outra
+        if r.get("indica_jogo"):
+            return 50  # vale a página de outro site, se houver
         if r.get("site_do_grupo"):
             return 0
         f = r.get("fonte")
@@ -697,7 +703,8 @@ def juntar_fas(jogos, coletados):
         if outras:
             notas.append("Também listada em: " + ", ".join(outras) + ".")
         # Mesma fonte com páginas separadas por plataforma (ex.: PS3 e X360).
-        extras = [r["link"] for r in regs[1:] if r["fonte"] == p["fonte"] and r.get("link") and r["link"] != p["link"]]
+        extras = [r["link"] for r in regs[1:] if r["fonte"] == p["fonte"] and r.get("link") and r["link"] != p["link"]
+                  and not r.get("indica_jogo")]
         if extras:
             notas.append("Outras páginas: " + " ".join(extras[:3]))
 
@@ -712,7 +719,7 @@ def juntar_fas(jogos, coletados):
             "baseada_em": primeiro("baseada_em"),
             "progresso": primeiro("partes"),
             "lancamento": p.get("lancamento") or primeiro("lancamento"),
-            "link": None if so_secundaria else p["link"],
+            "link": None if so_secundaria or p.get("indica_jogo") else p["link"],
             "fonte": "acervo secundário (sem link)" if so_secundaria else p["fonte"],
             "verificado_em": coletado_em if any(r.get("site_do_grupo") for r in regs) else None,
             "observacoes": " ".join(notas) or None,
