@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-24",
+ "coletado_em": "2026-12-26",
  "por_fonte": {
   "brgames": [
    {
@@ -19302,10 +19302,19 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": 100,
+    "partes": {
+     "textos": 100,
+     "graficos": 100,
+     "acentos": 100,
+     "videos": 100,
+     "revisao": 100
+    },
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19327,10 +19336,19 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": 100,
+    "partes": {
+     "textos": 100,
+     "graficos": 100,
+     "acentos": 100,
+     "videos": 100,
+     "revisao": 100
+    },
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19352,10 +19370,19 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": 100,
+    "partes": {
+     "textos": 100,
+     "graficos": 100,
+     "acentos": 100,
+     "videos": 100,
+     "revisao": 100
+    },
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19377,10 +19404,19 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": 100,
+    "partes": {
+     "textos": 100,
+     "graficos": 100,
+     "acentos": 100,
+     "videos": 100,
+     "revisao": 100
+    },
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19402,10 +19438,19 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": 100,
+    "partes": {
+     "textos": 100,
+     "graficos": 100,
+     "acentos": 100,
+     "videos": 100,
+     "revisao": 100
+    },
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19427,10 +19472,19 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": 100,
+    "partes": {
+     "textos": 100,
+     "graficos": 100,
+     "acentos": 100,
+     "videos": 100,
+     "revisao": 100
+    },
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19452,10 +19506,19 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": 100,
+    "partes": {
+     "textos": 100,
+     "graficos": 100,
+     "acentos": 100,
+     "videos": 100,
+     "revisao": 100
+    },
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19477,10 +19540,19 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": 100,
+    "partes": {
+     "textos": 100,
+     "graficos": 100,
+     "acentos": 100,
+     "videos": 100,
+     "revisao": 100
+    },
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19502,10 +19574,19 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": 100,
+    "partes": {
+     "textos": 100,
+     "graficos": 100,
+     "acentos": 100,
+     "videos": 100,
+     "revisao": 100
+    },
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19528,10 +19609,20 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": 100,
+    "partes": {
+     "textos": 100,
+     "graficos": 100,
+     "acentos": 100,
+     "videos": 100,
+     "dublagem": 100,
+     "revisao": 100
+    },
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19552,12 +19643,15 @@
     "estagio": "completa",
     "baseada_em": "tradução oficial em Português Brasileiro lançada exclusivamente para o Playstation 4",
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
     "notas": [
      "Revisão ou correção da tradução oficial."
-    ]
+    ],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19577,10 +19671,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19600,10 +19697,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19623,10 +19723,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19646,10 +19749,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19669,10 +19775,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19692,10 +19801,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19715,10 +19827,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19738,10 +19853,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19762,10 +19880,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19786,10 +19907,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19810,10 +19934,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19834,10 +19961,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19857,10 +19987,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19881,10 +20014,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19904,10 +20040,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19927,10 +20066,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19951,12 +20093,15 @@
     "estagio": "completa",
     "baseada_em": "tradução oficial em Português Brasileiro lançada exclusivamente para o Playstation 4",
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
     "notas": [
      "Revisão ou correção da tradução oficial."
-    ]
+    ],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -19976,10 +20121,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20000,10 +20148,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20023,10 +20174,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20048,10 +20202,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20071,10 +20228,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20094,10 +20254,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20117,10 +20280,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20140,10 +20306,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20163,10 +20332,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20186,10 +20358,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20209,10 +20384,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20232,13 +20410,16 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
     "notas": [
      "Revisão ou correção da tradução oficial.",
      "A dublagem é a de Portugal (PT-PT)."
-    ]
+    ],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20258,10 +20439,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20281,10 +20465,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20304,10 +20491,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20329,10 +20519,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20352,10 +20545,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20375,10 +20571,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20398,10 +20597,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20421,10 +20623,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20444,10 +20649,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20467,10 +20675,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20490,10 +20701,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20513,10 +20727,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20536,10 +20753,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20559,10 +20779,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20582,10 +20805,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20605,10 +20831,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20628,10 +20857,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20651,10 +20883,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20674,10 +20909,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20697,10 +20935,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20720,10 +20961,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20743,10 +20987,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20766,10 +21013,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20789,10 +21039,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20812,10 +21065,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20835,10 +21091,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20858,10 +21117,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20881,10 +21143,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20904,10 +21169,13 @@
     "estagio": "completa",
     "baseada_em": "tradução feita oficialmente pro PC",
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20927,10 +21195,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20950,10 +21221,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20973,10 +21247,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -20996,10 +21273,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21019,10 +21299,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21042,10 +21325,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21065,10 +21351,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21088,10 +21377,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21111,10 +21403,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21134,10 +21429,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21157,10 +21455,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21180,10 +21481,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21203,10 +21507,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21226,10 +21533,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21249,10 +21559,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21272,10 +21585,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21295,10 +21611,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21318,10 +21637,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21341,10 +21663,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21364,10 +21689,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21387,10 +21715,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21411,12 +21742,15 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
     "notas": [
      "Revisão ou correção da tradução oficial."
-    ]
+    ],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21436,10 +21770,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21460,10 +21797,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21484,10 +21824,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21507,10 +21850,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21530,10 +21876,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21553,10 +21902,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21576,10 +21928,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21600,10 +21955,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21623,10 +21981,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21646,10 +22007,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21669,10 +22033,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21692,10 +22059,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21715,10 +22085,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21738,10 +22111,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21761,10 +22137,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21784,10 +22163,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21807,10 +22189,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21830,10 +22215,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21853,10 +22241,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21876,10 +22267,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21899,10 +22293,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21922,10 +22319,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21945,10 +22345,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21968,10 +22371,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -21991,10 +22397,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22014,10 +22423,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22037,10 +22449,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22060,10 +22475,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22083,10 +22501,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22106,10 +22527,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22129,10 +22553,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22152,10 +22579,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": true,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22175,10 +22605,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22198,10 +22631,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22221,10 +22657,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22244,10 +22683,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22267,10 +22709,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22290,10 +22735,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22313,10 +22761,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22336,10 +22787,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22359,10 +22813,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22382,10 +22839,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22405,10 +22865,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22428,10 +22891,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22451,10 +22917,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22474,10 +22943,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    },
    {
     "fonte": "hnnewgamesofficial.blogspot.com",
@@ -22497,10 +22969,13 @@
     "estagio": "completa",
     "baseada_em": null,
     "progresso": null,
+    "partes": null,
     "ia": false,
     "apoiadores": null,
     "site_do_grupo": true,
-    "notas": []
+    "notas": [],
+    "indica_jogo": false,
+    "secundaria": false
    }
   ],
   "central": [
